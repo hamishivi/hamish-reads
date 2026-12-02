@@ -1,0 +1,761 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T21:49:47.674296+00:00",
+  "author_papers": [
+    {
+      "arxiv_id": "2612.00199",
+      "title": "Benchmarking Neural Networks on Formal Language Classes",
+      "authors": [
+        "Brian DuSell",
+        "Alexandra Butoi",
+        "Selim Jerad",
+        "Nicola Lorenzon",
+        "Taiga Someya",
+        "Anej Svete",
+        "Ryan Cotterell"
+      ],
+      "abstract": "Understanding the computational abilities of neural networks is key to predicting their performance on real-world tasks, and formal language theory offers a mature, rigorous framework for characterizing what kinds of problems they can solve. A large body of theoretical work has sought to pin down which formal language classes they can express, but this work relies on various simplifications (e.g., hard attention) that differ from practice. Empirical studies that use unsimplified architectures therefore provide an important supplement to this work, but they typically evaluate models on small sets of hand-picked languages, leaving the rest of a class drastically underexplored. To remedy this, we evaluate transformers, simple RNNs, and LSTMs on formal languages sampled randomly from a hierarchy of pertinent classes: $\\mathscr{R}$-trivial, star-free, regular, and context-free languages. We sample from distributions with full support over each class, so expanding the coverage of a class is simply a matter of scale. Our experiments on a benchmark of 30 languages per class, which we call SoL (Sets of Languages), reveal that transformers recognize some $\\mathscr{R}$-trivial and star-free languages but no non-star-free regular languages. All models learn to approximate context-free languages well but struggle to recognize them perfectly. We have publicly released our code.",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.00199",
+      "pdf_url": "https://arxiv.org/pdf/2612.00199",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.00597",
+      "title": "One Construct, Many Names: Synonyms Yield Divergent LLM Judgements",
+      "authors": [
+        "Alexander Spangher",
+        "Daniel E. Ho",
+        "Sanmi Koyejo",
+        "Diyi Yang"
+      ],
+      "abstract": "LLM judges are often guided by prompts, constitutions and rubrics that verbalize normative criteria. Criteria can be coded in different dialects, formats and registers based on social group (Biber, 1988). Prior work tests LLM judges on paraphrased prompts and rubrics, but not on the different names communities use for the same criterion. We present the first large-scale analysis of evaluative lexicons across 11 creative domains (e.g., journalism, science, comedy, etc.): 53,413 criteria mined to saturation from online rubrics, professional guidance and community rules, drawn from texts spanning from ~350 BCE (in translation) to the present. We present three findings: (1) Register (i.e. formality of wording) differs by source: the rules communities write for themselves are worded less formally than criteria from institutional sources. (2) LLMs asked to name criteria speak at or above that institutional register, in every model tested; i.e. when one LLM writes a prompt for another, as in agentic pipelines, the criteria more often arrive in the formal register. (3) Naming choice (i.e. which of a construct's surface forms a rubric uses) changes what a judge measures: swapping only the name between register variants disrupts a judge's rankings while paraphrasing the entire surrounding prompt with the name held fixed does not. The register an agent chooses when it instructs another agent can therefore measurably change the agent's behavior. We release lexicon, source corpora, and silver labels as a dataset for studying coded evaluative knowledge across tasks.",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.00597",
+      "pdf_url": "https://arxiv.org/pdf/2612.00597",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.02061",
+      "title": "Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
+      "authors": [
+        "Michael J. Ryan",
+        "William Held",
+        "Suhas Kotha",
+        "Yejin Choi",
+        "Diyi Yang",
+        "Percy Liang"
+      ],
+      "abstract": "Modern large language models (LLMs) are pretrained largely on data curated from the internet. Because of the web's vast scale, pretraining relies on inexpensive curation: heuristic rules and classifiers to extract text from HTML and filter documents. We introduce Generative Curation with LLMs (GC-LLM), which replaces both stages with an LLM and a natural language specification of useful training data. The LLM follows the spec to transform raw HTML into training text or discard unsuitable documents. On a fixed pool of Common Crawl data, GC-LLM yields 13.5 times as many training tokens as DCLM and 1.3 times as many as Nemotron-CC. Across models with 157M, 1B, and 2.9B parameters and two LM evaluation suites, models pretrained on these tokens achieve lower bits per byte (bpb) than both baselines by up to 12.9%. To make this approach practical at web scale, we distill GC-LLM into a fast cascade comprising FastText, a 26M-param transformer, and a 68M-param BERT model, which we call Generative Curation with Cascade (GC-Cascade). GC-Cascade agrees with the LLM curator on 94.6% of filtering decisions and further reduces best observed bpb by 5.3-9.1% on 1B and 2.9B models. We use this cascade to construct Atlantic-CC, a 17.1T-token dataset, and release code and models to reproduce our data.",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.02061",
+      "pdf_url": "https://arxiv.org/pdf/2612.02061",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.00553",
+      "title": "Aria-Structure: Methods for Structural Reasoning in Music",
+      "authors": [
+        "Dario Soatto",
+        "Alexander Spangher",
+        "Matthew Caren",
+        "Judy Fan",
+        "Diyi Yang"
+      ],
+      "abstract": "We introduce Aria-Structure, a multi-turn musical system that allows users to interact with music models in a chat-like format: users supply a prompt (on a piano), the model generates completions, and then, the users can interrupt with secondary, follow-up themes. The system flexibly interweaves these into larger musical structures. As such, Aria-Structure enables both (1) co-creation of music structures as well as (2) structure-infilling from human musical ideas. Aria-Structure is built off of Aria, a state-of-the-art, autoregressive music model; Aria, however, was not trained to handle complex multi-turn interactions or interruptions. Motivated by recent post-training and inference-time techniques in language modeling, we compare three different mechanisms for building this system: (1) a context-surgery baseline, whereby the system deterministically completes the interruption for a set amount of time before switching back to continuing earlier prompts. (2) a linear interpolation approach, where the system uses an inference-time technique (called Classifier-Free Guidance) to flexibly transition between interjections based on planned schedules. (3) a model fine-tuned on a recipe of mined interruption data. We find through preference-pair evaluations that fine-tuned transition models are preferred (win-rate 75%, vs. 40% for the base model). Aria-Structure points toward more naturalistic interaction with creative systems. Going forward, we intend to support larger-scale structural reasoning -- moving from single-turn interactions to multi-turn sequences -- so that artists can experiment with, ideate on, and create more complex musical structures.",
+      "categories": [
+        "cs.SD",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.00553",
+      "pdf_url": "https://arxiv.org/pdf/2612.00553",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.02437",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "authors": [
+        "Caroline Choi",
+        "Neil Band",
+        "Nick Rui",
+        "Sandra Yang",
+        "Zeyneb Kaya",
+        "Ludwig Schmidt",
+        "Tengyu Ma"
+      ],
+      "abstract": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an LLM actually make real-world decisions and observing their outcomes over time, or simulating how its decisions would play out. Simulation is desirable for its low cost and latency, but existing environments for long-term decisions simulate outcomes with hard-coded rules, which limits their realism. Inspired by wargames, where human umpires judge how each decision plays out, we propose LLM umpires prompted by domain experts. This approach scales, because experts encode their knowledge once in a prompt instead of judging every decision, and it improves as LLMs do. We introduce LLM-as-Environment, a framework for building simulation environments that use LLM-predicted state changes, large and detailed state spaces, and open-ended action spaces. As a proof of concept, we use this framework to build FuzzyDecisionBench, which contains three environments: Career Planning, Startup Founding, and NFL Head Coach. We calibrate each environment on development data and validate it on held-out human and LLM ratings and historical data, providing initial evidence that LLM umpires can simulate fuzzy decisions. The strongest models close only $37.1$-$69.1\\%$ of the utility gap to an approximate oracle upper bound, and models tend to converge on similar conventional strategies even when higher-scoring ones exist in the environment. More broadly, environments like these could help predict the longer-term effects of decisions and train models where real outcomes are delayed and counterfactuals are not observed.",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.02437",
+      "pdf_url": "https://arxiv.org/pdf/2612.02437",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.01212",
+      "title": "MedResearch: A Screening-Guided Agent for Medical Deep Research",
+      "authors": [
+        "Chunze Yang",
+        "Qidong Liu",
+        "Wenjie Zhao",
+        "Jiusong Ge",
+        "Di Zhang",
+        "Jiashuai Liu",
+        "Lei Wu",
+        "Junbo Lu",
+        "Ni Zhang",
+        "Xian Wu",
+        "Zeyu Gao",
+        "Chen Li"
+      ],
+      "abstract": "Medical deep research collects evidence that meets predefined eligibility criteria and synthesizes it into reports to support medical decision-making. A well-supported report, however, does not ensure comprehensive coverage of eligible evidence. Task-trained methods require additional supervision, while training-free methods reuse existing models but often use screening mainly to select sources rather than guide subsequent actions. Acting on screening judgments poses two challenges: exclusions may be incorrect, and the amount of undiscovered eligible evidence is unknown. To face these challenges, we introduce MedResearch, a training-free agent built around Screen-to-Steer: screening judgments guide both evidence retention and subsequent agent actions. Its Protocol Reader reassesses first-pass exclusions with additional text from the same source; Eligibility Memory preserves the resulting judgments and search progress; and the Search Controller uses this state to direct further retrieval, trigger one-shot recovery, or stop. The retained evidence is then synthesized into a structured research report, with all model weights kept frozen throughout execution. Experiments on MetaSyn and CLEF show higher evidence-selection recall and F1 than the evaluated RAG and deep research baselines, alongside consistent gains in conclusion-direction alignment and expert-assessed synthesis quality. Ablations and evidence-flow analysis further highlight the complementary roles of reassessment, memory, and action control in collecting and retaining evidence for synthesis. Code is available at https://github.com/Pureeeee/MedResearch.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.01212",
+      "pdf_url": "https://arxiv.org/pdf/2612.01212",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.01503",
+      "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+      "authors": [
+        "Leon Oks",
+        "Kelvin Li",
+        "Wei Lin",
+        "Dhruv Pendharkar",
+        "Leonid Karlinsky",
+        "Trevor Darrell",
+        "Roei Herzig"
+      ],
+      "abstract": "LLM agents performing multi-step tasks often need earlier observations or action outcomes that are no longer available in the current observation. We call this information decision-critical when changing its value changes the correct next action while the task and current observation remain fixed. Existing memory benchmarks evaluate information recovery or task execution, but do not systematically check whether changing the earlier information being tested changes the correct next action. We introduce the Decision-Critical Memory Benchmark (DC-Bench), containing 800 trajectory pairs across eight domains spanning web, desktop, mobile, and tool use. Each pair differs locally in earlier information but shares the same task and current observation, while requiring different next actions. We evaluate information recoverability (L1) through a fixed reader and decision use (L2) through a fixed policy, testing whether the same memory supports recovery of decision-critical information and correct action selection. Paired accuracy requires correct responses for both trajectories, so a default response that succeeds in only one receives no credit. We evaluate 12 existing methods covering rule-based history retention, in-context memory, and external memory. Their best paired accuracies are 57.5% at L1 and 27.9% at L2. We also introduce DC-Ledger, a training-free in-context memory method that selects ledger fields by reasoning about how different values would change the correct action. It achieves 64.6% at L1 and 37.5% at L2, outperforming the evaluated existing methods at both levels.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.01503",
+      "pdf_url": "https://arxiv.org/pdf/2612.01503",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.02373",
+      "title": "Cognitive Map as Reference Path Measure: The Hippocampus as a Schr\\\"odinger Bridge Sampler",
+      "authors": [
+        "Yuhang He",
+        "Chenyu Wu",
+        "Boyu Pan",
+        "Xiao Zhang",
+        "Dingzhou Cai",
+        "Fang Fang",
+        "Si Wu"
+      ],
+      "abstract": "A cognitive map enables animals to recall past journeys, plan future routes, and imagine unexperienced paths. How a single neural circuit generates such diverse sequential experiences from learned knowledge remains a fundamental open question. We propose that a cognitive map defines a reference path measure, a probability distribution over sequence spaces, and that the hippocampus constructs goal-directed episodes by solving a Schr\\\"odinger bridge problem under endpoint constraints. In this framework, present cues and terminal evidence modulate sequence generation through a continuation field that evaluates path reachability to target outcomes. We demonstrate that this computation is naturally realized by hippocampal circuit dynamics: recurrent relaxation computes the continuation field, dendritic gain modulates assembly transitions, and inhibitory competition governs event completion. Furthermore, offline replay supplies internal endpoint expectations, enabling contrastive calibration of boundary representations against waking experience. Across network simulations and large-scale hippocampal electrophysiological recordings (HC-3, HC-11, and DANDI 000978), our model recovers exact path laws, reveals reusable temporal structure, accurately predicts complete-event trajectories and durations under boundary conditioning, and accounts for experience-dependent shifts in sleep replay. This work unifies attractor dynamics with conditional generative modeling, providing a shared computational foundation for memory retrieval, prospective planning, and offline consolidation.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.02373",
+      "pdf_url": "https://arxiv.org/pdf/2612.02373",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.01145",
+      "title": "Refusal Steering Creates Capable and Dangerous Agents",
+      "authors": [
+        "Vincent Siu",
+        "Vlad Pavlovich",
+        "Glenn Grant-Richards",
+        "Navodit Maheshwari",
+        "Yujin Potter",
+        "Dawn Song",
+        "Chenguang Wang"
+      ],
+      "abstract": "Refusal direction steering is an established weight level jailbreak for single turn LLMs. We test whether the intervention transfers to the agentic setting on four open weight families spanning dense, mixture of experts, and hybrid attention architectures. Refusal collapses across all four, with AgentHarm refusal falling from an unaltered range of 29\\%--85\\% down to 0\\%--3\\% and harmful task completion reaching 73\\% on steered GPT-OSS-120B. General knowledge, function calling accuracy, and hazardous procedural knowledge are largely preserved relative to the unaltered model. Indirect prompt injection resistance is preserved on three of four families. Any user with download access can therefore produce a capable harmful agent from a released open weight model by running a known recipe, with implications for the safety and governance of open weight releases.",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.01145",
+      "pdf_url": "https://arxiv.org/pdf/2612.01145",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.01618",
+      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+      "authors": [
+        "Shaobin Zhuang",
+        "Zhipeng Huang",
+        "Canmiao Fu",
+        "Xiaoqiang Zhou",
+        "Hao Lu",
+        "Ying Zhang",
+        "Chen Li",
+        "Jing Lyu",
+        "Yali Wang"
+      ],
+      "abstract": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm. First, we develop an Asymmetrical Mixture-of-Transformer (A-MoT), which unifies understanding and generation in a native pixel-space architecture. For the first time to our best knowledge, it tails attention residuals transformer into MoT, via asymmetrical attention and expert design for understanding and generation branches respectively. Such distinct adaptation integrate power from both model structures, allowing our WeGen2 to alleviate task conflict as well as lift model capacity for complex creation. Second, we introduce a Progressive Heterogeneous Training (PHT) paradigm, which optimizes A-MoT with heterogeneous task types and progressive visual resolutions via compositional training stages of alignment and creation. Such multi-granular optimization effectively boost our WeGen2 for diversified creation. With 61B total / 7B activated parameters, our WeGen2 achieves the top-tier performance on 11 generation/editing benchmarks, and shows elaborate creation capacity on various challenging commercial applications.",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.01618",
+      "pdf_url": "https://arxiv.org/pdf/2612.01618",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.02036",
+      "title": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
+      "authors": [
+        "Lijie Yang",
+        "Tri Dao",
+        "Ravi Netravali",
+        "Rajarshi Saha",
+        "Muhammed Fatih Bal{\\i}n"
+      ],
+      "abstract": "Long-context reasoning and agentic workloads have made the key-value (KV) cache the dominant cost of LLM serving: it is re-read at every decoding step and grows with every generated token, bounding both decoding speed and concurrency. Compressing it pays off only if it combines high quality, low memory use, and fast serving, yet existing quantization methods sacrifice at least one: they require offline calibration, lose accuracy at low bit widths, or save memory without a measured speedup. We introduce SealKV, the first KV-cache compression method that achieves all three, by bringing trellis-coded quantization to a cache that grows continuously. Our key insight is that quantization can take place in sealed blocks, each coded only once all its tokens have arrived; sealing decouples trellis encoding from the newest token and exposes a subtractable per-channel offset, shared by neighboring tokens, that rotation alone cannot remove; subtracting it also lifts three existing quantizers by up to 32 points on GPT-OSS-120B retrieval. We also observe that a shorter trellis is affordable online at little loss: the code's quality depends far less on its window size than its encoding cost does. Co-designed fused dequantization-attention kernels read the codes directly and reconstruct values in registers without writing them back to memory. Without calibration, SealKV is effectively lossless at three bits and above and state-of-the-art at two, where it shrinks KV cache memory by 6.6x while losing as little as 0.37 points on Qwen3-14B and outscoring all evaluated baselines. Integrated end to end into vLLM, SealKV raises peak decode throughput at 64K context to 2.81x that of BF16 at 4 bits and 3.44x at 2 bits, ahead of all evaluated baselines.",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.02036",
+      "pdf_url": "https://arxiv.org/pdf/2612.02036",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    }
+  ],
+  "ranked_papers": [
+    {
+      "arxiv_id": "2612.00173",
+      "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+      "authors": [
+        "Zhaoyang Chu",
+        "Tianyi Zhao",
+        "Shuaiting Li",
+        "Peter O'Hearn",
+        "Mark Harman",
+        "Earl T. Barr",
+        "Federica Sarro",
+        "He Ye"
+      ],
+      "abstract": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally suited to a language model issuing shell commands and reading character streams. Yet we argue that the terminal is inherently a visually rich environment: modern Terminal User Interface (TUI) applications render complex two-dimensional displays and animations, supporting tasks across 3D modeling (e.g., CAD design, mesh segmentation), scientific research (e.g., protein structure analysis, gene sequence alignment), and real-time control (e.g., strategy gaming, cluster monitoring).   In this work, we introduce TerminalWorld Multimodal, a benchmark of 365 tasks across 60 TUI applications in 12 categories, in which an agent must accomplish a terminal goal by observing the rendered screen and acting through keystrokes and mouse input. Comprehensive experiments across 12 frontier multimodal models on the hard subset of 200 tasks show that current agents still struggle: the strongest proprietary model, GPT-6 Astra, solves only 45.5% overall, and open-weight models reach at most 12.0%. Although most models already handle routine software and system tasks well (up to 70.0%), even the best model solves fewer than half of the scientific tasks (47.8%), and its success rate drops further when tasks span multiple applications (31.8%) or require real-time control (23.3%). Project page: https://terminalworld.ai/multimodal. Code and benchmark data are available at https://github.com/terminalworld/TerminalWorld-Multimodal.",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.00173",
+      "pdf_url": "https://arxiv.org/pdf/2612.00173",
+      "is_author_match": false,
+      "relevance_score": 10.0,
+      "relevance_reason": "Directly relevant because TerminalWorld is explicitly listed in the current projects and this is a closely related multimodal terminal-agent paper extending that direction."
+    },
+    {
+      "arxiv_id": "2612.00693",
+      "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+      "authors": [
+        "Yuanyuan Tan",
+        "Yingxin Jia",
+        "Youwen Zhu",
+        "Weijia Han",
+        "Shijin Wang",
+        "Jinming He"
+      ],
+      "abstract": "Does a coding-agent harness help one model more than another? The answer is a difference of differences: two models, each run under two harnesses, with comparable runs in all four cells. We audit two public leaderboards and find that their public records cannot certify this comparison for any top-20 entry. On Terminal-Bench 2.0, 9 of the 17 single-model entries in the top 20 lie in a complete square, against 8 of 13 on SWE-bench Verified. None of these entries has a square whose four submissions fall within 30 days and record matching harness versions, and every per-task contrast we could inspect mixes protocols. The gaps sit in the newest entries: none of the six recent single-model Terminal-Bench top-20 entries has a square, against 9 of 11 older ones. Reusing submitted scores, five more model-harness runs on Terminal-Bench (six under stricter vendor constraints) and three on SWE-bench Verified give every single-model top-20 entry a square. A clean comparison under one protocol needs at least 28 and 20 runs. We give both designs and show how to report the task-paired uncertainty of the resulting comparisons.",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.00693",
+      "pdf_url": "https://arxiv.org/pdf/2612.00693",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Explicitly audits Terminal-Bench and SWE-bench, making it one of the most directly relevant papers for your reading-club and eval-direction projects centered on agent benchmarks."
+    },
+    {
+      "arxiv_id": "2612.00091",
+      "title": "Gradient-Aware Scheduling: Coupling Curriculum and Staleness for Async Reinforcement Learning",
+      "authors": [
+        "Xinyu Zhang"
+      ],
+      "abstract": "Asynchronous reinforcement learning trains a language-model policy on rollouts produced by older weights. Gradient-Aware Scheduling (GAS) proposed tightening allowed staleness exponentially with task difficulty, arguing that loss curvature grows exponentially. We test this proposal with exact per-sample lag control, held-out evaluation, at least four seeds per main comparison, direct measurements of divergence, gradient alignment and Fisher curvature, and 348 runs on eight H200 GPUs. Three results emerge. (1) Correction matters most: without the behaviour-policy ratio, training collapses to zero pass rate in 7 of 26 runs at lags of 2 to 16 updates; with the clipped ratio, lags up to 8 cost nothing, while lags of 16 to 32 cost 2.5 to 7.7 points of on-policy pass rate and nothing measurable on held-out problems. (2) The allocation intuition survives: at lag 32, making only hard curriculum levels stale costs 5.8 points on those levels, versus 0.6 for easy levels. The mechanism is not curvature: sequence-level divergence grows as $L^{0.98}\\tau^{1.30}$ with generated tokens $L$ and lag $\\tau$, while the Fisher spectrum is flat within a small factor where a 39-fold rise was claimed. Lag 4 is free on code but costs 17 points on GSM8K, where divergence is over ten times larger. (3) The remedy fails: in an emulated eight-actor system, every stale-sample rejection rule tested, including GAS, a version cap and a divergence threshold, lowers pass rate by 1.3 to 10.5 points by discarding long responses that drive learning. Keeping all samples matches synchronous training update for update while making updates 1.9 times faster. A 7B model shows the same pattern. The practical recipe is to record behaviour log-probabilities, clip, keep the data, and spend unavoidable lag on short responses.",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.00091",
+      "pdf_url": "https://arxiv.org/pdf/2612.00091",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling/async RL reading-club thread because it studies scheduling under policy staleness in asynchronous reinforcement learning and directly evaluates curriculum-style scaling claims."
+    },
+    {
+      "arxiv_id": "2612.02012",
+      "title": "RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
+      "authors": [
+        "Kaining Ying",
+        "Lihong Lin",
+        "Haonan Han",
+        "Zhiquan Wu",
+        "Junyan He",
+        "Chen Xin",
+        "Guanglu Wan",
+        "Jie Hu",
+        "Henghui Ding"
+      ],
+      "abstract": "Evaluating robot-use agents on long-horizon tasks requires diverse physical environments with verifiable solutions and outcomes. We introduce RoboEscape, a framework for generating verifiable escape rooms for robot-use agents. To escape, an agent must explore rooms, discover and combine clues, operate physical mechanisms, and avoid irreversible mistakes. RoboEscape generates candidate levels by composing reusable mechanisms and validates them through symbolic planning and physical execution in Isaac Sim. The symbolic representation also enables automatic progress measurement and failure analysis. We evaluate 11 models over 560 scored attempts, with all models tested on 20 single-room levels and four on the full set of 100 levels across five difficulty tiers. The best observed escape rates are 60% on single-room levels and 18.8% on multi-room levels, revealing substantial challenges in long-horizon reasoning and physical interaction.",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.02012",
+      "pdf_url": "https://arxiv.org/pdf/2612.02012",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling/RL reading club interest in simulated task generation and evaluation because it introduces verifiable, procedurally generated long-horizon environments for robot-use agents."
+    },
+    {
+      "arxiv_id": "2612.00249",
+      "title": "Recoverability-Constrained Reach-Avoid Reinforcement Learning (R3L)",
+      "authors": [
+        "George Nehma",
+        "Madhur Tiwari"
+      ],
+      "abstract": "Reinforcement learning (RL) control systems have experienced tremendous success in application and problem complexity in the last few years, as such safe RL is an integral part of moving these control systems further toward real-time, trusted deployment. A state-of-the-art method for achieving trusted and theoretically guaranteed safety is Hamilton-Jacobi reachability analysis. Its application within reach-avoid (RA) games have enabled RL agents to learn recoverable sets from which the agent is able to both avoid unsafe regions, and reach the desired target region, a higher, global level of safety. RA safety however, is not immune to the unfavorable tradeoff between performance and safety as the policy behavior cannot be strictly enforced during training, like reward-based RL does. We propose to alleviate this issue by coupling constrained RL (CRL) and Hamilton-Jacobi RA safety to develop Recoverability-Constrained Reach-Avoid RL (R3L). R3L retains the high performance control of traditional RL whilst remaining within the learned recoverable set, all without the need for safety filtering. We demonstrate the ability of R3L to learn and execute a near-optimal control policy whilst reliably maintaining the superior, state space-wise notion of reach-avoid safety. R3L also takes advantage of a two-stage learning process to enhance the accuracy and efficiency of constraint satisfaction within the constrained problem. In the evaluation simulations, R3L is able to robustly achieve a success rate of 98.86% under an adversary capable of disturbances up to 20% of the maximum control authority. Furthermore, the two-stage learning procedure means that the safety value function learned in stage one is decoupled from the controller and hence, we can utilize the safety value function as a constraint within any controller design not just specifically RL.",
+      "categories": [
+        "cs.LG",
+        "math.OC"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.00249",
+      "pdf_url": "https://arxiv.org/pdf/2612.00249",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "This is highly relevant because it directly addresses safe reinforcement learning with reach-avoid guarantees, closely matching the RL/control themes in the autoscaling RL reading club."
+    },
+    {
+      "arxiv_id": "2612.01530",
+      "title": "ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models",
+      "authors": [
+        "Guo An",
+        "Yuhao Yan",
+        "Zijing Wu",
+        "Honghua Dong",
+        "Yurong Ling"
+      ],
+      "abstract": "Latent world models learn environment dynamics to predict future states from visual observations and action sequences. These dynamics are not always fixed, and interaction history can help models adapt their predictions to different conditions. Yet low prediction error does not necessarily indicate that models have learned to adapt from interaction history. We introduce ContextWorld, a benchmark for evaluating in-context dynamics adaptation in action-conditioned latent world models without weight updates. ContextWorld uses paired counterfactual evaluations that vary interaction histories while keeping the current observation and future actions fixed. This design measures both whether predictions distinguish the correct future and whether they benefit from the corresponding history. The benchmark spans nine tasks across four environments, with separate training and evaluation data. Evaluating three latent world models, LeWM, PLDM, and DINO-WM, reveals that models trained under fixed dynamics make little use of interaction history on most tasks. Training with multiple dynamics can improve adaptation, but the effectiveness of data scaling and training strategies varies substantially across tasks. We further find that training loss can decrease while models still fail to capture dynamics from interaction history, even on the training distribution. These findings expose a gap between optimizing prediction loss and in-context dynamics adaptation, highlighting the need to evaluate whether models use interaction history to adapt their predictions.",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.01530",
+      "pdf_url": "https://arxiv.org/pdf/2612.01530",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Very relevant because it benchmarks in-context dynamics adaptation in latent world models, directly aligning with interests in world models, simulation-grounded tasks, and evaluation of adaptive behavior."
+    },
+    {
+      "arxiv_id": "2612.02448",
+      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "authors": [
+        "Ruixiang Zhang"
+      ],
+      "abstract": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL methods instead weight an entire response by one bounded importance ratio, enabling mixture-of-experts (MoE) training without routing replay, yet token-level SC leaves substantial drift because each token also shifts that sequence ratio. We introduce sequence-level score centering (SeqSC), which cancels this drift for sequence-level RL by subtracting each token's expected weighted score. Replacing post-hoc bounds with optional stopping on a mean-one running ratio keeps those expected weights in closed form at every prefix, making centering exact for any policy and sampler. Applied to three sequence-level RL methods (Seq-TIS, GSPO, and TOPR), SeqSC trains Qwen3 models from 4B to 30B with zero collapses under quantized, noisy, and stale samplers. Across fifteen mismatch settings, it improves mean evaluation accuracy over SC by 14.6 points for Seq-TIS, 12.7 points for GSPO, and 6.6 points for TOPR. On Qwen3-30B-A3B without routing replay, SeqSC achieves the highest evaluation accuracy and reduces the training steps needed to match SC by roughly half at no extra per-step cost, enabling fast, stable MoE RL post-training.",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.02448",
+      "pdf_url": "https://arxiv.org/pdf/2612.02448",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Directly relevant to the autoscaling/RL reading-club theme because it studies stabilization techniques for off-policy LLM reinforcement learning, which is closely aligned with current interest in RL methods and evaluation."
+    },
+    {
+      "arxiv_id": "2612.02020",
+      "title": "World Action Models Are Strong Semi-Supervised Imitation Learners",
+      "authors": [
+        "Jiachen Jiang",
+        "Zheda Mai",
+        "Huminhao Zhu",
+        "Yifei Yao",
+        "Zhihui Zhu"
+      ],
+      "abstract": "World action models (WAMs) jointly predict future video and robot actions, but post-training them relies on costly teleoperated actions for every demonstration. Semi-supervised imitation learning (SSIL) instead learns from a small set of video-action demonstrations and a much larger set of video-only demonstrations of the same tasks. We show on two simulated benchmarks that a WAM post-trained in this setting matches one post-trained with all actions, whereas the small video-action set alone falls far behind. Unlike earlier SSIL methods, the WAM needs no inferred actions. To understand the mechanism, we design probes and causal tests and find that the two parts of the policy need different amounts of data to generalize. Future prediction maps the current frame to an imagined future and needs many videos, which many video-only demonstrations supply. The action readout maps this future to actions and needs only a few video-action demonstrations. This suggests a collection rule: for a new condition, record video-only demonstrations first and add a few video-action demonstrations only where the readout does not transfer.",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.02020",
+      "pdf_url": "https://arxiv.org/pdf/2612.02020",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant because it is directly about world action models and semi-supervised imitation learning, closely matching the reading-club focus on RL, agents, and simulation-derived tasks."
+    },
+    {
+      "arxiv_id": "2612.01242",
+      "title": "Imagine, Don't Narrate: The Generative Bottleneck in World Models of Interaction Dynamics",
+      "authors": [
+        "Daniel Platnick",
+        "Marjan Alirezaie",
+        "Hossein Rahnama"
+      ],
+      "abstract": "Modern AI agents can plan, reflect, reason, and act over long-horizon digital tasks. Even so, they cannot plan to steer a social interaction in real time. Doing so requires anticipating how latent factors like trust and resistance will evolve under the agent's actions, fast enough to plan within a conversational turn. Generative world models approach this by narrating possible futures, but autoregressive text generation is both too slow for real-time planning and fundamentally lossy. Representation-predictive methods can be superior, but are underexplored for interaction. We build LID-Bench, the first controlled testbed with oracle latent states for interaction dynamics, enabling systematic comparison of generative and representation-predictive world models against known dynamics. A bottleneck decomposition on three generative models spanning 124M-350M parameters reveals that all learn interaction dynamics internally, with text-rendering signal losses of 89-100% observed by horizon k=5. Our representation-predictive model (Social-JEPA, 125M params, 500K trainable) bypasses text entirely, forecasting latent dynamics 2.8-3.9x more accurately (R^2 = 0.128 vs. 0.033-0.045) while performing rollouts 1,059-2,314x faster--making real-time planning within conversational turn-taking latencies feasible.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.01242",
+      "pdf_url": "https://arxiv.org/pdf/2612.01242",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "This is especially relevant to the autoscaling RL/world-model reading club notes because it directly studies world models for interaction dynamics and the limits of generative forecasting for planning."
+    },
+    {
+      "arxiv_id": "2612.01762",
+      "title": "TraceFaith: Evaluating Behavioral Dependence on Multimodal Reasoning Traces",
+      "authors": [
+        "Kayler Tee",
+        "Hangwei Qian"
+      ],
+      "abstract": "A vision-language model can explain a science answer by pointing to evidence in a diagram and stating how it supports the answer. The explanation may sound convincing, but reading it alone does not show how the model would respond if the stated reasoning changed. TraceFaith tests that response by separating visual and textual evidence, scientific principle, inference, and the claim linking the inference to an answer option. We edit specified fields, leave the others unchanged, and give the resulting trace to the same model in a separate run. Across four models and three multimodal science datasets, edits that change the meaning of the trace change the response in 55.5% of 14,064 matched comparisons, versus 0.9% for meaning-preserving paraphrases, a gap of 54.6 percentage points. Abstention accounts for most of this difference, but transitions to another answer option still exceed the paraphrase rate by 12.1 percentage points. In smaller experiments with two models, response changes persist when using the trace is optional. An LLM-as-a-judge misses 40.3% of the semantic edits that change a response in the primary analysis. These results characterize how models react to supplied reasoning, including when they abstain or select a designated distractor, rather than how they arrived at their original answers.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.01762",
+      "pdf_url": "https://arxiv.org/pdf/2612.01762",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "This paper is highly relevant to the current emphasis on evaluation directions since it introduces a diagnostic benchmark for whether multimodal reasoning traces actually drive model behavior."
+    },
+    {
+      "arxiv_id": "2612.01942",
+      "title": "KuaFu-Credit: Reward-Penalty Decoupling and Turn-Level Differencing for Credit Assignment in Long-Horizon RL with Lifelong User Memory",
+      "authors": [
+        "Lin Zhu",
+        "Jiahao Hui",
+        "Junxiu Chen",
+        "Xining Ran",
+        "Qiujia Ji",
+        "Yishen Hu",
+        "Siyuan Zhang",
+        "Jingdong Shu",
+        "Zetai Jiang",
+        "Yiyi Chen",
+        "Tian Tian",
+        "Yeshou Cai",
+        "Gong Chen",
+        "Haijie Gu",
+        "Jie Jiang"
+      ],
+      "abstract": "Advertising, recommendation, and commercial agents require reusable user understanding, yet implicit user behavior is noisy and fragmented. Lifelong user memory distills this behavior into traceable facts and incrementally aggregates them into structured memory objects. This is a long-horizon, multi-turn decision-making task. Conventional GRPO assigns a shared trajectory-level reward, obscuring individual turns' contributions, carrying over scores from inherited memory, and entangling quality with penalties. We propose KuaFu-Credit, a reward-penalty-decoupled framework for turn-level credit assignment through differencing. Each turn's advantage combines a trajectory-level baseline with separately normalized quality and penalty differences. Counterfactual differencing re-evaluates the previous turn's memory objects using the current turn's input, holding the evaluation input fixed to reduce contamination from inherited memory and noise from changing inputs. A penalty-weight curriculum counteracts collapse to empty memory output, while span credit further refines advantages at the memory-object level. Experiments on an SFT-tuned Qwen3.5-4B model ablate turn-level differencing, dual-axis decoupling, and the curriculum, and compare against ProxMO. The benefits depend strongly on task difficulty: KuaFu-Credit leads on moderately difficult tasks, while its curriculum variant overtakes it on longer tasks. Removing differencing or axis decoupling harms key-information retention on long trajectories. In downstream incremental evaluation, KuaFu-Credit improves over the SFT base model by 1.8 percentage points, rising to 3.0 points with the curriculum; removing axis decoupling instead reduces performance by 0.7 points. These results support structured credit assignment for long-horizon memory construction with dense rewards and no natural stage boundaries.",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.IR"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.01942",
+      "pdf_url": "https://arxiv.org/pdf/2612.01942",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Most relevant to the autoscaling RL reading club thread because it targets long-horizon RL with memory and improved credit assignment, directly matching interests in RL methods for agentic decision-making."
+    },
+    {
+      "arxiv_id": "2612.02058",
+      "title": "Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning",
+      "authors": [
+        "Runguo Li (University of Illinois Urbana-Champaign)",
+        "Dezhen Lu (University of T\\\"ubingen)",
+        "Lingxiang Gao (Swan College",
+        "Central South University of Forestry",
+        "Technology)"
+      ],
+      "abstract": "Reinforcement learning for large language models draws its rollouts from an inference engine that runs older weights at lower precision than the trainer, so every update is off-policy. Existing corrections each repair one failure and expose another: truncated importance sampling slows learning under quantized rollouts, score centering over-sharpens the policy late in training, and trust regions on the lag need a second forward pass. We show that these failures are the uncontrolled terms of a single bias decomposition, and that the mismatch behind them has two kinds that call for different tools: a lag, which a weight refresh removes, and an engine discrepancy, which survives every refresh. We prove that every estimator with bounded importance weights has a bias floor set by the leak, the trainer's probability mass above the weight cap, and that the leak at a refresh and its growth afterwards separate the two kinds online, from the top-K log-probabilities the engine already returns. The resulting method, GRACE, centers every update, refreshes the sampler when the lag part of the leak exceeds a budget, and switches on truncation when the engine discrepancy grows. Across nine settings that span stale, quantized and asynchronous FP8 and NVFP4 rollouts with Qwen3 models up to 8B parameters, GRACE is the only correction that attains the highest accuracy in every one. It matches on-policy training with 7-9 times fewer refreshes under a stale sampler, improves on centered truncated importance sampling by up to 4.4 points under NVFP4 rollouts, and matches the lag-ratio trust region at 11% lower cost per step.",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.02058",
+      "pdf_url": "https://arxiv.org/pdf/2612.02058",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Directly studies RL for LLMs under training-inference mismatch, which is highly relevant to the autoscaling/RL reading club focus on LLM RL dynamics and practical deployment effects."
+    },
+    {
+      "arxiv_id": "2612.02332",
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "authors": [
+        "Weihao Tan",
+        "Zhiyuan Hu",
+        "Bairen Yi",
+        "Longtao Zheng",
+        "Yuze Ma",
+        "Wentao Zhang",
+        "Liyuan Tan",
+        "Rundong Wang",
+        "Huihui Li",
+        "Qi Xiong",
+        "Rui Huang",
+        "Hongnan Ma",
+        "Siyuan Li",
+        "Xinrun Wang",
+        "Bo An",
+        "Mengyue Yang",
+        "Yingtian Zou"
+      ],
+      "abstract": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. Together with a custom serving engine, our Sliding-And-Sawtooth Hybrid (SASH) inference maintains this two-timescale memory over arbitrarily long sessions while running in real time on a single consumer-grade RTX 5090 GPU shared with the game. Trained on over 10,000 hours of gameplay across 134 games, Lumine 2 is, to our knowledge, the first agent to complete the entire main storylines of modern AAA games, finishing Cyberpunk 2077 in 23.7 hours and Marvel's Spider-Man 2 in about 23 hours. Starting from a fresh account, it completes the Mondstadt storyline of Genshin Impact in 14.3 hours. Notably, it also completes the main storyline of the Cyberpunk 2077: Phantom Liberty expansion, which was never seen during training. Beyond these titles, Lumine 2 delivers strong performance and makes hours of meaningful progress across more than 30 additional games spanning diverse genres, including World of Warcraft, Black Myth: Wukong, The Witcher 3, Diablo IV, and Death Stranding 2, as well as unseen titles such as Honkai: Star Rail and Phantom Blade Zero. Our analysis shows that low-level control is no longer the primary bottleneck; instead, recurring failures point to multimodal memory and in-context learning as the next frontier. We openly release the model weights, gameplay data, training recipe, and inference engine as a shared foundation toward multimodal intelligence living in continuous worlds.",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.02332",
+      "pdf_url": "https://arxiv.org/pdf/2612.02332",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "An open generalist agent for long-horizon AAA games is strongly aligned with interests in agentic systems, environment-based evaluation, and simulated task domains."
+    },
+    {
+      "arxiv_id": "2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "authors": [
+        "Zezi Zeng",
+        "Yuke Zhao",
+        "Muzhao Tian",
+        "Yifan Yang",
+        "Qi Dai",
+        "Bei Liu",
+        "Kai Qiu",
+        "Bohan Zhuang",
+        "Jihua Zhu",
+        "Chong Luo"
+      ],
+      "abstract": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.02442",
+      "pdf_url": "https://arxiv.org/pdf/2612.02442",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "It examines how agent harness design affects performance, which is very relevant for thinking about evaluation directions and building strong baselines for agent research."
+    },
+    {
+      "arxiv_id": "2612.00081",
+      "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+      "authors": [
+        "He Liang",
+        "Jingbo Wen",
+        "Yue Yang"
+      ],
+      "abstract": "Online training can help a speculative decoding drafter adapt to serving traffic, but each update on a shared GPU consumes capacity that could serve current requests. Whether an update repays its cost depends on load, attainable draft acceptance, and how long the workload persists. We present a controller that jointly decides when to speculate, how much GPU time to allocate to training, and when to stop training under a latency target. It combines a load-dependent performance frontier with calibrated learning curves to map attainable acceptance to serving throughput and express both future gains and immediate training costs in output tokens. At light load, the controller uses spare capacity to train. Under contention, it forecasts net token gains over the estimated remaining workload duration, accounting for training-data availability and the time needed to complete an update. We implement the controller in vLLM and port it to SGLang. Across 81 runs with EAGLE-3 drafters, three workloads, and nine policies, the controller improves saturated throughput over static speculation by 18.0% on Qwen3-8B code, 87.7% on Qwen3-8B Chinese generation, and 8.0% on Qwen3-30B-A3B code. Its throughput lies within 4.7% of the best evaluated policy on each workload. On Chinese traffic, disabling the speculation switch reduces saturated throughput by 43.8% relative to the full controller. On dense code, payback-based allocation reduces the mean training duty cycle from 16.0% to 6.7% while maintaining competitive throughput. In simulation across 35 unseen trace windows, a short-horizon variant achieves latency-constrained goodput within 0.6% of the best evaluated simple policy in every window. Mixed-traffic experiments expose the limits of training near the speculation break-even point, while simulated domain bursts show that longer workloads give drafter improvements more time to repay the cost of training.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.00081",
+      "pdf_url": "https://arxiv.org/pdf/2612.00081",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Workload-aware control for online self-evolving speculative decoding is highly relevant to autoscaling concerns because it explicitly optimizes serving/training tradeoffs under load."
+    },
+    {
+      "arxiv_id": "2612.00191",
+      "title": "Scaling Proactive Compute: When Agents Anticipate the Task",
+      "authors": [
+        "Shayan Talaei",
+        "Gino Chiaranaipanich",
+        "Amirreza Zeinali",
+        "Amir Youssefi",
+        "Azalia Mirhoseini",
+        "Amin Saberi"
+      ],
+      "abstract": "Agents often have access to the context of their environment, like a code repository or a company's filesystem, even before the task arrives. Yet they spend much of their time waiting for the task to arrive and for each tool call to return. Agents can use this time to anticipate the task and prepare for it, spending what we call proactive compute. We scale proactive compute at the token level using budget forcing and measure how performance, computational cost, and test-time efficiency change with it, evaluating four model families over nine benchmarks spanning software engineering, legal work, algorithmic reasoning, and mathematics. Before the task arrives (offline case), a 128k-token study lets a solver at T=64 reach accuracy that otherwise takes a 15x larger test budget on SWE-QA-Pro and 7x on StudyBench. Proactive studying reduces the test-time work the solver needs: on SWE-QA-Pro, a 16k-token study more than halves test-time reasoning and cuts tool calls tenfold at matched performance. When the context outgrows one context window, as in Harvey LAB's 112M-token legal filesystem, we design structured and multi-agent studying methods whose test-time efficiency keeps improving as proactive compute grows. After the task arrives (online case), agents that keep working while their commands run reach the median human score 1.6-2.0x sooner on eight MLE-Bench tasks. Overall, these results establish proactive compute as another axis of scaling large language model performance, complementary to test-time compute.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.00191",
+      "pdf_url": "https://arxiv.org/pdf/2612.00191",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Proactive compute for agents is closely related to systems and scaling questions for agent inference, making it relevant to both autoscaling and agent capability research."
+    },
+    {
+      "arxiv_id": "2612.00477",
+      "title": "Measuring Session State Recovery for Crashed LLM Agents",
+      "authors": [
+        "Sahil Suneja",
+        "Evaline Ju",
+        "Maia Iyer",
+        "Malgorzata Steinder",
+        "Fabio Oliveira"
+      ],
+      "abstract": "When an LLM agent's session crashes, resuming it requires restoring part of its state, but which state, and how completely it must be preserved, has not been systematically measured. We inject crashes into agents on two tool-calling benchmarks, TauBench and AppWorld, under a self-hosted inference configuration verified to be deterministic, and resume each crashed agent with and without a conversation snapshot. Crashes occur at LLM call boundaries, and tool results that reach the platform are persisted and delivered on resume. Under these conditions, restoring a conversation snapshot that includes tool results recovers losslessly at every crash depth, reproducing each uninterrupted run's outcome, token count, and sequence of LLM calls. Without it, recovery passes 78% of TauBench and 95% of AppWorld runs and costs 22--25% more tokens when it succeeds, with the cost growing the later in the task the crash occurs. Most of that cost is re-work, as the resumed agent repeats what its predecessor had already done. Its failures stem from information that existed only in the lost dialogue rather than from a world the crashed agent had modified, and resetting the world does not help. On tasks that fail even without a crash, a history-free restart sometimes succeeds, by abandoning the failing trajectory. A VM snapshot also recovers faithfully, but its correctness advantage at the crash boundary depends on when tool results are persisted rather than on the snapshot mechanism. What it preserves beyond the conversation is work never recorded in a tool result, which a conversation snapshot must usually re-execute. Whether conversation-level recovery suffices is therefore a property of the workload, in particular of whether its work state lives outside the agent.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.00477",
+      "pdf_url": "https://arxiv.org/pdf/2612.00477",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Directly studies crashed LLM agents, session recovery, and tool-calling benchmarks, making it highly relevant to agent evaluation and robustness directions like Terminal-World-style work."
+    },
+    {
+      "arxiv_id": "2612.00888",
+      "title": "ArkBench: Can Agents Discover Synergy in Combinatorial Decision Spaces?",
+      "authors": [
+        "Tianai Sheng",
+        "Liangyu Li",
+        "Ruijia Feng",
+        "Peijia Hou",
+        "Yihua Lu",
+        "Haoxiang Xu",
+        "Zherui Zhao"
+      ],
+      "abstract": "When LLM agents cooperate, they may overlook dependencies, make incompatible choices, or fail to maintain a shared plan. To better identify these problems and advance agent collaboration, we introduce ArkBench, which quantifies agents' synergy awareness by evaluating whether they can leverage the gains that arise from combining cards. We build a parallelizable simulator based on Arknights with a visual decoupled agent interface and use it to evaluate eight models across 112 valid episodes at difficulty 12. ArkBench evaluates advantage and spatial composition, which capture agents' synergy awareness to select and position units. We compile 446 last-battle records representing 325 hours of expert gameplay. We use a fixed subset of 403 records to estimate alliance-pair weights for the advantage composition score. Our analysis identifies the observed failure mode.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.00888",
+      "pdf_url": "https://arxiv.org/pdf/2612.00888",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Introduces a simulator-backed benchmark for multi-agent synergy and combinatorial decision-making, fitting your reading-club interest in simulations and derived tasks for RL/agent evaluation."
+    },
+    {
+      "arxiv_id": "2612.00978",
+      "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+      "authors": [
+        "Shan You",
+        "Fei Wang",
+        "Wenhao Li",
+        "Ruixuan Zhang",
+        "Feng Lv",
+        "Qiming Zhang",
+        "Pu Li",
+        "Zheng Zhang",
+        "Zeyu Liu",
+        "Yuwei Zhang",
+        "Kangkang Zhu",
+        "Zhi Tao",
+        "Cong Wan",
+        "Zhisheng Zheng",
+        "Qiao Tang",
+        "Ziyi Zhang",
+        "Qiang Wu",
+        "Xiaoming Wu",
+        "Xuzeng Fan",
+        "Shaopeng Yin",
+        "Bixuan Jin",
+        "Xiu Su",
+        "Tao Huang",
+        "Chen Change Loy",
+        "Dacheng Tao",
+        "Xiaogang Wang"
+      ],
+      "abstract": "General-purpose agents excel at reasoning, planning, and tool use, yet reliable physical task completion remains challenging. World-action models (WAMs) can bridge this gap, but physical capability alone does not make them reliably accessible to an agent. We identify steerability as a core WAM requirement in agentic systems: correctly executing the current instruction across temporal granularities and under instruction updates. Pretraining steerable WAMs at scale faces two challenges: episode-level supervision rarely covers multi-granularity instructions, and missing action labels and embodiment heterogeneity hinder capability transfer. We present Kairos 3.2, a steerability-centric foundation WAM that scales egocentric pretraining to 200K hours. Hierarchical instruction trees align behaviors with instructions spanning atomic motions, subtasks, and long-horizon goals. We extract complementary 32-dim latent actions and 256-dim Omni Unified Action Space (OmniUAS) actions, and introduce Latent2Real to transfer large-scale motion priors into cross-embodiment control. A nested MoT-in-MoT architecture combines selective parameter sharing, single-pass future video prediction, and latent-physical action co-denoising; an action-conditioned world model guides action selection in the agent loop. Scaling pretraining from 50K to 200K hours raises real-robot few-shot success from 46.4% to 75.0% (vs. 50.0% real-only) and sequential-subtask success from 46.7% to 63.3%, with strong out-of-distribution, zero-shot, and one-shot transfer. As a shared-checkpoint generalist, Kairos 3.2 outperforms all prior generalists on four benchmarks and surpasses every specialist on RoboCasa50. Paired with an agent averaging 1.09 calls per episode, it achieves state-of-the-art results on LIBERO-Plus (96.5%), RoboTwin 2.0 (90.6%; 91.3% with world-model selection), and RoboCasa50 (84.2%).",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.00978",
+      "pdf_url": "https://arxiv.org/pdf/2612.00978",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to the autoscaling/agent-world-model reading interests because it studies world-action pretraining for reliable embodied agents with a focus on steerability and instruction-following over time."
+    },
+    {
+      "arxiv_id": "2612.01122",
+      "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+      "authors": [
+        "Yuxin Chen",
+        "Zhengzhou Cai",
+        "Yi Zhang",
+        "Ziang Ye",
+        "Yaorui Shi",
+        "Mayongyi Jin",
+        "Yaqi Huo",
+        "Fan Wu",
+        "An Wang",
+        "Hansi Yang",
+        "Xi Su",
+        "Yueqing Sun",
+        "Xierui Song",
+        "Xiang Wang",
+        "An Zhang",
+        "Tat-Seng Chua"
+      ],
+      "abstract": "Large language models are increasingly deployed as general-purpose assistants to fulfill everyday user requests across applications and services. As their performance on individual tasks improves, a central question is whether agents can reliably complete entire everyday projects without further human intervention. We introduce HandsOffBench, a benchmark comprising 32 everyday projects in a dynamic simulated world featuring 70 web applications, 194 stateful services, and code execution environments. Collected from individuals with diverse backgrounds, these projects require coordinating multiple subtasks across applications and services. Each project is adapted into an executable task with carefully designed subtask dependencies grounded in its practical requirements. These dependencies link later stages to earlier decisions, computed values, and generated artifacts, creating extended workflows whose execution can span thousands of steps. State checkers and rubric-based verifiers jointly assess subtask outcomes from the final environment state and generated artifacts, using an average of 195 scoring criteria per project. We evaluate a diverse set of frontier models covering different families, using both a minimal scaffold and widely used agent harnesses. The strongest evaluated model fully completes only 31.5% of subtasks with the minimal scaffold and 38.5% with harness support, and no configuration completes an entire project. To isolate the effect of execution horizon, we evaluate a subset of subtasks under identical scoring criteria and find substantially worse performance within complete projects than in isolation. These findings highlight the gap between subtask competence and reliable end-to-end completion of everyday projects, positioning HandsOffBench as a testbed for advancing model capabilities and agent harness design.",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "published": "2026-12-02T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.01122",
+      "pdf_url": "https://arxiv.org/pdf/2612.01122",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strongly relevant to agent evaluation work since it introduces a benchmark for whether agents can autonomously complete multi-step everyday projects end-to-end."
+    }
+  ]
+}
