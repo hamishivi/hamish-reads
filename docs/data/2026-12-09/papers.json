@@ -1,0 +1,852 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T11:48:02.141373+00:00",
+  "author_papers": [
+    {
+      "arxiv_id": "2612.11982",
+      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+      "authors": [
+        "Huanming Shen",
+        "Mengyao Xu",
+        "Jiahao Wang",
+        "Yifan Zhang",
+        "Hongtao Chen",
+        "Chen Lin",
+        "Peilin LI",
+        "Ziwei Yuan",
+        "Yongwei Wu",
+        "Mingxing Zhang"
+      ],
+      "abstract": "LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in advance. To accommodate diverse future queries, existing systems tend to preserve increasingly rich memories, driving up both construction and inference costs. However, preserving access to historical information does not require retaining all of it in constructed memory. Building on this insight, we introduce FlashMem, a framework that co-designs agent memory and LLM serving. Its memory organization provides readily usable context while guiding on-demand access to original evidence. At the serving level, we observe that memory workloads repeatedly process the same text segments under varying prompt compositions, exposing substantial opportunities for computation reuse beyond shared prefixes. The serving engine exploits this property through efficient KV reuse, accelerating both the proposed and existing memory pipelines. Across LoCoMo, LME-S, and HaluMem, FlashMem achieves performance improvements of 10.9%, 33.1%, and 62.3%, respectively, while reducing inference costs by 93.4%, 91.1%, and 83.2%. Compared with state-of-the-art PIC methods, FlashMem reduces time to first token (TTFT) by 30.2%, while requiring 84.6% less persistent KV storage than RAG with PIC. Our full code and results will be released at https://github.com/kvcache-ai/FlashMEM.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.11982",
+      "pdf_url": "https://arxiv.org/pdf/2612.11982",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.12290",
+      "title": "textGrain: Entropy-Calibrated Watermarking for Language Model Text",
+      "authors": [
+        "Xiang Li",
+        "Garrett Wen",
+        "Xiaohong Chen",
+        "Qi Long",
+        "Jiayu Bai",
+        "Arzav Jain",
+        "Florent Joly",
+        "Mike Lam",
+        "Victor Snyder-Graf",
+        "Qingquan Song",
+        "Minglei Zhu",
+        "Weijie Su"
+      ],
+      "abstract": "Text watermarking enables the detection of model-generated text by embedding a statistical signal during generation. A central challenge is to achieve reliable detection while preserving generation quality and diversity. We introduce textGrain, an unbiased watermarking method that balances detection power and generation diversity through a continuously adjustable budget for entropy reduction. The method is entropy-calibrated by specifying the allowable entropy reduction at each token position as a fraction of the original next-token sampling entropy. We formulate watermarking as entropy-regularized optimal transport where the regularizer is the reduction in sampling entropy, which equals the mutual information between the sampled token and keyed pseudorandomness. This formulation directly connects the watermark signal used for detection to the reduction in sampling randomness. To reduce computational cost, we develop a construction based on vocabulary blocks and integrate it with speculative sampling. Our experiments demonstrate competitive trade-offs between detection power and generation diversity across a range of settings.",
+      "categories": [
+        "cs.CL",
+        "cs.CR",
+        "cs.LG",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12290",
+      "pdf_url": "https://arxiv.org/pdf/2612.12290",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.11986",
+      "title": "AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation",
+      "authors": [
+        "Olawale Salaudeen",
+        "Florian E. Dorner",
+        "Tom S\\\"uhr",
+        "Sang Truong",
+        "Haoran Zhang",
+        "Patrick G. Bissett",
+        "James Fox",
+        "Marzyeh Ghassemi",
+        "Tom Hartvigsen",
+        "Peter Hase",
+        "Augustin Kelava",
+        "Suhas Mahesh",
+        "Margaret Mitchell",
+        "Jamelle Watson-Daniels",
+        "Sanmi Koyejo",
+        "Angelina Wang"
+      ],
+      "abstract": "Thousands of benchmarks are used to evaluate AI systems and support consequential claims about capabilities and risks. Yet these capabilities and risks are often constructs (i.e., abstract concepts inferred from observable evidence), rather than well-specified criteria (i.e., explicit standards against which behavior and performance can be assessed). The validity of such claims relies on assumptions about relationships among constructs, their behavioral indicators, and their measurement instruments. However, these assumptions remain largely implicit in AI evaluation. Consequently, we introduce AI Construct Lexis, a versioned, interactive network that organizes definitions and over 5,800 relationships among 977 constructs, 830 behavioral indicators, and 1,694 measurement instruments, as claimed in over 8,000 published papers on large language models. The Lexis also summarizes agreements and disagreements in current practice. It provides tools to examine what instruments are claimed to measure, compare their overlap and specificity, check whether proposed construct-instrument relationships appear in the literature, and derive hypotheses for confirmatory analysis. By making the field's assumptions explicit, the Lexis enables benchmark developers to compare what their instruments are claimed to measure against existing instruments and construct definitions, researchers to empirically test measurement hypotheses, and decision-makers to scrutinize claims about AI capabilities and risks. It is a critical resource for a more rigorous and cumulative science of AI evaluation.",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.11986",
+      "pdf_url": "https://arxiv.org/pdf/2612.11986",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.12308",
+      "title": "Benchmarks as Measurement Instruments: Quantifying Signal and Noise for More Efficient AI Evaluations Under Distribution Shift",
+      "authors": [
+        "Michael Hardy",
+        "Anka Reuel",
+        "Jodi M. Casabianca",
+        "Hansol Lee",
+        "Benjamin Domingue",
+        "Sanmi Koyejo",
+        "Mykel Kochenderfer"
+      ],
+      "abstract": "AI evaluations increasingly inform model comparisons, deployment decisions, and governance, yet their scores are often interpreted without establishing how reliably they support those conclusions. We formulate evaluation reliability as a measurement problem and use Generalizability Theory to decompose variation into model signal and measurement error. We provide tooling to distinguish reliability for model comparisons from dependability of absolute performance on new, similar tasks, allowing practitioners to assess whether an evaluation can support an intended conclusion, how many tasks are needed, and whether additional effort should go toward more tasks, repeated runs, improved judging, or other evaluation conditions. Across 127 benchmarks, we find that reliability varies substantially with evaluation design and model population. In particular, reliability frequently declines as models improve and top-performing systems become more similar: among benchmarks with sufficient models, only 44% achieve $G\\geq0.9$ for comparisons among the top ten models. We also show that reliable aggregate rankings can provide much weaker evidence about performance over small numbers of future, similar tasks. Finally, we derive a signal-informed item selector for the many-item, few-model regime common in AI evaluation. When selecting only 10% of benchmark items using weaker models and applying them to stronger ones, it improves relative reliability over random selection in 46 of 51 settings, showing how evaluation cost can be reduced while preserving more reliable model comparisons.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12308",
+      "pdf_url": "https://arxiv.org/pdf/2612.12308",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.12580",
+      "title": "Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents",
+      "authors": [
+        "Zheng Jia",
+        "Mengke Chen",
+        "Kangliang Liu",
+        "Yuhan Ye",
+        "Chen Liu",
+        "Xiaohong Weng",
+        "Xinran He",
+        "Huanmin Xu",
+        "Qiutong Pan",
+        "Haiwei Wang",
+        "Min Zhong",
+        "Xianwei Xue"
+      ],
+      "abstract": "Self-evolving agents learn continually by updating persistent memory without changing model weights, yet flawed edits remain trusted across turns and compound into memory self-pollution. Existing systems rely on coarse CRUD overwrites over fixed or heuristic schemas, leaving edits irreversible and untraceable. We propose SOMem, a unified framework that guards memory validity by jointly maintaining schemas and versioned content under a single policy so both layers mutually verify and repair each other. SOMem structures memory as a three-tier hierarchy updated via a three-stage pipeline that adapts schemas and content versions incrementally while consolidating redundant structure periodically. To train this policy, we introduce Schema-Conditioned Policy Optimization (SCOPO), which evaluates intermediate memory states for semantic validity and schema health, penalizing error persistence beyond sparse terminal outcomes. On long-term memory benchmarks, SOMem surpasses competing baselines overall, with strong gains on contradiction resolution, summarization, and selective memory access. Resources will be available upon acceptance.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12580",
+      "pdf_url": "https://arxiv.org/pdf/2612.12580",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.12838",
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "authors": [
+        "Xinyu Ye",
+        "Kaiwen Xiong",
+        "Haoqin Tu",
+        "Siwei Han",
+        "Haonian Ji",
+        "Junlin Chen",
+        "Meng Chen",
+        "Jianwen Chen",
+        "Shi Qiu",
+        "Wenhao Zheng",
+        "Zhaoyang Wang",
+        "Huichi Zhou",
+        "Sicong Jiang",
+        "Haoting Zhang",
+        "Jiaqi Liu",
+        "Xingbo Du",
+        "Yanqing Liu",
+        "Nuo Yi",
+        "Peng Xia",
+        "Xiaoke Huang",
+        "Lei Cai",
+        "Fang Wu",
+        "Zijun Wang",
+        "Juncheng Wu",
+        "Siyu Lin",
+        "Yixuan Wang",
+        "Yiyang Zhou",
+        "Brian R. Bartoldson",
+        "Mingyu Chen",
+        "Sasha Cui",
+        "Haoyue Dai",
+        "Daize Dong",
+        "Jiawen Du",
+        "Zhenbang Du",
+        "Ansel Kaplan Erol",
+        "Shicheng Fan",
+        "Yangzhenyu Gao",
+        "Yifeng Guan",
+        "Qijun Han",
+        "Yuwei Han",
+        "Jinghai He",
+        "Thorben Jansen",
+        "Nanshan Jia",
+        "Yingxin Jia",
+        "Yanqiong Jiang",
+        "Bhavya Kailkhura",
+        "Chenxin Li",
+        "Hangqi Li",
+        "Jiahan Li",
+        "Kaican Li",
+        "Shangzhe Li",
+        "Yiyao Li",
+        "Yuchen Li",
+        "Zhi Li",
+        "Zhixu Li",
+        "Zhongzhi Li",
+        "Zongxia Li",
+        "Yuanze Lin",
+        "Yue Liu",
+        "Zhiwei Liu",
+        "Mengyao Lu",
+        "Yifan Lu",
+        "Nanqing Luo",
+        "Satya Sai Srinath Namburi GNVV",
+        "Junzhi Ning",
+        "Peizhi Niu",
+        "Mika Okamoto",
+        "Shu Pu",
+        "Tianhao Qi",
+        "Sucheng Ren",
+        "Chandan Singh",
+        "Haoran Sun",
+        "Jiankai Sun",
+        "Yehui Tang",
+        "Bo Wang",
+        "Chao Wang",
+        "Feng Wang",
+        "Jiayu Wang",
+        "Kangrui Wang",
+        "Tianfu Wang",
+        "Yuhan Wang",
+        "Dongxia Wu",
+        "Huaijin Wu",
+        "Xiyang Wu",
+        "Renqiu Xia",
+        "Zhiqiu Xia",
+        "Weihang Xiao",
+        "Hao Xiong",
+        "Xinyu Yang",
+        "Yaolong Yu",
+        "Long Yuan",
+        "Kaide Zeng",
+        "Congyu Zhang",
+        "Rongzhi Zhang",
+        "Tiezheng Zhang",
+        "Yuhui Zhang",
+        "Zhixian Zhang",
+        "Zongzheng Zhang",
+        "Bingchen Zhao",
+        "Haoyu Zhao",
+        "Yusheng Zhao",
+        "Jie Zhu",
+        "Rojin Ziaei",
+        "Meng Fang",
+        "Jingshen Wang",
+        "Zilong Zheng",
+        "Yu An",
+        "Hector Liu",
+        "Jiawei Zhou",
+        "Yuejiang Liu",
+        "Weitong Zhang",
+        "Xiao Wang",
+        "Ying Wei",
+        "Yao Lu",
+        "Tong Xie",
+        "Sheng Wang",
+        "Dongruo Zhou",
+        "Ningyu Zhang",
+        "Jiaheng Zhang",
+        "Manling Li",
+        "Linjie Li",
+        "Zhen-Yu Zhang",
+        "Calvin Xiao",
+        "Huan-ang Gao",
+        "Patrick Diamond",
+        "Jianqing Fan",
+        "Peter Glynn",
+        "Yun Li",
+        "Tengyu Ma",
+        "Yejin Choi",
+        "David Pennock",
+        "Jun Wang",
+        "Lei Xing",
+        "Alan Yuille",
+        "James Zou",
+        "Chaithanya Bandi",
+        "Vincent Sunn Chen",
+        "Steven Dillmann",
+        "Zhen Dong",
+        "Yuyin Zhou",
+        "Junchi Yan",
+        "Hongyi Wang",
+        "Linjun Zhang",
+        "Zeyu Zheng",
+        "Cihang Xie",
+        "Huaxiu Yao"
+      ],
+      "abstract": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to improve a working method with a self-check on visible inputs, and a separate verifier then executes the submitted method once on hidden inputs, so that the score measures whether the improvement generalizes. The tasks are contributed by more than 130 domain experts from 50 institutions, and each task passes four stages of review before it is admitted. Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100. Among the 19 model-harness systems that we evaluate, the strongest system, GPT-6.2 Astra with Codex, obtains a mean score of 48.7 out of 100, which leaves substantial room for improvement. Every system scores lower on the hidden inputs than on the visible ones, and the decrease is smallest for the Claude models. Stronger systems still improve many tasks even when starting from the strongest available submission, whereas a weaker system rarely does. Code, public tasks, and the leaderboard are available at https://rsi-exam.ai.",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12838",
+      "pdf_url": "https://arxiv.org/pdf/2612.12838",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.11981",
+      "title": "PianoPoet: Unifying Piano Transcription and Rendering via Autoregressive Modeling",
+      "authors": [
+        "Louis Bradshaw",
+        "Zhi Zhong",
+        "Shuyang Cui",
+        "Keisuke Toyama",
+        "Kin Wai Cheuk",
+        "Christian Simon",
+        "Seungheon Doh",
+        "Qiyu Wu",
+        "Wei-Hsiang Liao",
+        "Shusuke Takahashi",
+        "Yuki Mitsufuji"
+      ],
+      "abstract": "Piano transcription and rendering connect the acoustic and symbolic domains of music in opposite directions, but models that unify these tasks have historically lagged behind task-specific methods. One approach to unified modeling is to formulate both tasks as inverse sequence-to-sequence problems that share a token representation space; however, audio input and output formats appropriate for each task differ significantly. In this paper, we investigate this challenge and present PianoPoet, a single-checkpoint autoregressive framework that unifies both tasks with a shared transformer backbone. PianoPoet shares a common MIDI tokenizer for both directions while decoupling audio representations: continuous semantic audio frames for fine-grained transcription and discrete acoustic tokens from a piano-specific codec for realistic piano rendering. PianoPoet outperforms prior unified models, achieves the best results among the evaluated generative transcription methods, and outperforms specialized rendering methods on most evaluated metrics. It supports full-band stereo rendering, as well as acoustic style and stereo-position control through acoustic conditioning. Ablations show that the proposed framework allows both directions to share a common backbone while maintaining performance comparable to its single-task variants.",
+      "categories": [
+        "cs.SD",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.11981",
+      "pdf_url": "https://arxiv.org/pdf/2612.11981",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.12433",
+      "title": "Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers",
+      "authors": [
+        "Qizhuo Xie",
+        "Fang Niu",
+        "Jiaxuan He",
+        "Hui Qiu",
+        "Qi Zheng",
+        "Xiangyu Wu",
+        "Bin Chong",
+        "Tieke He"
+      ],
+      "abstract": "Looped Transformers scale test-time compute by reusing a weight-shared block, yet refreshing all context keys and values every loop costs $O(Tn^2)$ attention operations and scales autoregressive KV memory by $T$. Caching keys and values once keeps attention linear in $n$ with a single cache, but often degrades reasoning accuracy. Comparing standard looped Transformers (LT) against frozen-KV looped Transformers (FLT), we show that their expressivity boundary depends on parallel cross-loop context updates. Through parallel updates, LT matches any unshared Transformer of the same depth without extra heads, folds arbitrarily many one-layer heads into two single-head loops, and solves parity in two loops with logarithmic positional encodings. Two-loop FLT still matches LT when a few adaptive queries over the raw context suffice, as on orderedness and length-dependent parity. Under finite-precision tiled softmax, however, freezing an uncontextualized input KV cache reduces any $T$-loop FLT to a $T$-round two-party communication protocol across any input partition. This forces at least $k$ loops on $k$-hop layered pointer chasing versus $\\lceil\\log_2(k+1)\\rceil$ for LT, and linearly many loops on set disjointness versus two for LT. Contextualizing the cache with initial LT loops before freezing halves the remaining sequential FLT loops per initial loop while keeping later loops linear in $n$. Controlled experiments and exact analytical verification confirm our theory.",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12433",
+      "pdf_url": "https://arxiv.org/pdf/2612.12433",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.12149",
+      "title": "SURE-CP: Support-Driven Calibration Sharing for Grouped Conformal Prediction with Extremely Data-Scarce Classes",
+      "authors": [
+        "Ganlin Feng",
+        "Jasper Zhongyuan Zhang",
+        "Yuxi Long",
+        "Lianghong Chen",
+        "Wei Xu",
+        "Pingzhao Hu"
+      ],
+      "abstract": "Conformal prediction provides finite-sample prediction sets with marginal coverage guarantees under exchangeability. In many-class classification with only a few calibration examples per class, class-specific thresholds are unstable, whereas a global threshold ignores heterogeneous class difficulty. We propose SURE-CP, a support-driven framework for grouped conformal prediction under extreme data scarcity. SURE-CP learns a calibration-sharing structure from a separate support set, then pools calibration scores within the resulting groups to estimate group-specific thresholds while preserving the split-conformal procedure. Experiments across six balanced many-class benchmarks and three conformal scores show improved empirical class-level reliability. Across the six benchmarks, SURE-CP reduces the fraction of under-covered classes by 16.5% over Standard CP and 6.6% over Clustered CP, and reduces the mean undercoverage gap by 26.5% and 12.4%, respectively, while maintaining competitive coverage-efficiency trade-offs. These results support support-driven calibration sharing as an effective strategy for conformal prediction with extremely scarce calibration data.",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12149",
+      "pdf_url": "https://arxiv.org/pdf/2612.12149",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    }
+  ],
+  "ranked_papers": [
+    {
+      "arxiv_id": "2612.12138",
+      "title": "LLM Capability Is Not a Scalar: Measuring the Shape of Reasoning-Model Behavior with Path Consistency and Sampling Fingerprints",
+      "authors": [
+        "Akash Bonagiri",
+        "Clara Ogus",
+        "Saee Patil",
+        "Vincent Xayasak",
+        "Varsha Sivaprakash",
+        "Angelina Lai",
+        "Shlok Khare",
+        "Setareh Rafatirad",
+        "Houman Homayoun"
+      ],
+      "abstract": "Reasoning models are compared almost entirely by a single accuracy number, typically Pass@1 on a benchmark. But this number is a lossy projection: it collapses how a model produces an answer down to whether its first attempt is correct, discarding information that bears directly on deployment. We show that this lost structure is real by holding accuracy fixed and asking what still varies: two models with nearly identical Pass@1 can differ sharply in how consistently they reason across repeated attempts, and in how their accuracy scales as attempts accumulate. We introduce two complementary instruments for measuring it. Reasoning Path Consistency (RPC) quantifies how similar a model's reasoning paths are across repeated attempts, along lexical, structural, and semantic axes, with preliminary human-alignment evidence for its semantic variant. Parametric Sampling Fingerprints (PSF) fit a three-parameter curve to a model's Pass@k trajectory, summarizing how its accuracy grows with additional samples. Across sixteen models and four reasoning benchmarks, models with matched Pass@1 diverge substantially under both instruments-semantic path consistency differs by up to 0.17, and Pass@4 by up to 10 percentage points capturing distinct dimensions of behavior. We release the code and a dataset of 14,536 reasoning attempts. Capability, we argue, is not a scalar: it has a shape, and measuring that shape reveals differences that accuracy alone conceals.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12138",
+      "pdf_url": "https://arxiv.org/pdf/2612.12138",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "This is highly relevant because it proposes richer behavioral evaluation of reasoning models beyond scalar accuracy, which closely matches the projects' interest in stronger eval frameworks."
+    },
+    {
+      "arxiv_id": "2612.12582",
+      "title": "HarnessNet: From Engineered Harnesses to Unified Neural Feedback Control",
+      "authors": [
+        "ZiYi Dong",
+        "Hao Li",
+        "Weijian Deng",
+        "Yunhe Su",
+        "Liang Lin",
+        "Pengxu Wei"
+      ],
+      "abstract": "An LLM agent is shaped not only by its language model, but also by the harness that runs it: the control logic that decides what context the model sees, which proposed commands are executed, when to call the model again, and when to stop. These decisions are central to long-horizon agent performance, yet existing harnesses are typically hand-engineered or obtained through search over harness programs, and remain fixed after deployment. We introduce HarnessNet, a neural feedback controller that learns the harness while keeping the LLM frozen. At each step, HarnessNet reads the interaction history and emits one executable control: request the LLM, execute a previously proposed command, read an environment output, or finish. Controls can reference earlier replies or observations instead of regenerating them, allowing long outputs to be reused exactly. The controller is first trained to imitate an engineered harness, then improved from task success by comparing multiple attempts on the same task, without gradients through the LLM or environment. On AppWorld, HarnessNet matches and then surpasses engineered control. Imitation alone reaches 86.0% success on all 57 development tasks, matching the Meta-Harness baseline under the same budgets. Two reward-driven updates from only 48 training attempts raise success to 91.2%, outperforming both the imitation controller in the same evaluation and the engineered harness. The newly solved tasks mainly come from cases where imitation previously produced invalid controls or exhausted its interaction budget, showing that learning improves how the agent is run rather than the frozen LLM itself.",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12582",
+      "pdf_url": "https://arxiv.org/pdf/2612.12582",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Very relevant because it studies the agent harness itself\u2014control logic for context, execution, and stopping\u2014which is central to improving long-horizon agent performance and evaluation."
+    },
+    {
+      "arxiv_id": "2612.13448",
+      "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
+      "authors": [
+        "Mingxuan Li",
+        "Jingbo Zhou",
+        "Le Zhang",
+        "Dejing Dou",
+        "Hua Wu"
+      ],
+      "abstract": "Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. Prior work has focused largely on application-specific tasks such as generating slides and performing spreadsheet calculations. How to systematically train agents through reinforcement learning (RL) to make precise, user-specified edit actions across applications remains underexplored. A central challenge is to translate the intended effects of diverse Office operations into conditions that can be verified reliably in the saved file. We present OfficeRL, to our knowledge the first open RL environment for training Office-editing agents with verifiable rewards across Word, Excel, and PowerPoint. We unify editing tasks across the three applications by encoding the expected effects of Office operations as 675 executable rules over Office Open XML (OOXML) files. Then we use a synthesis pipeline that combines rules to create multi-goal editing tasks for documents retrieved from Common Crawl or generated by LLMs. A deterministic scorer applies the relevant rules and whole-file integrity checks to each submitted document. We train Qwen3.5-9B on these tasks in OfficeRL using group-relative RL (DPPO-TV). The resulting model, OfficeRL-9B, outperforms its base model on four external professional benchmarks (SpreadsheetBench Verified, PPT-Eval, WordEval, and OmegaUse-OfficeVal) and surpasses the larger Qwen3.5-35B-A3B on each benchmark's primary metric. Relative to Qwen3.5-9B, it improves the success rate on PPT-Eval by 20.0 percentage points and the pass rate on SpreadsheetBench Verified by 18.8 points. We openly release all assets at https://github.com/baidu-frontier-research/OfficeRL.",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.13448",
+      "pdf_url": "https://arxiv.org/pdf/2612.13448",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant because it directly studies training office-editing LLM agents with verified task synthesis and RL, matching your autoscaling/agentic-RL interests and likely useful as an eval/task-design reference."
+    },
+    {
+      "arxiv_id": "2612.12902",
+      "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
+      "authors": [
+        "ZhenDong Zhang",
+        "Ziqian Wang",
+        "Zhaorong Wang",
+        "Yu Jing",
+        "Zhen Shen",
+        "Gang Xiong"
+      ],
+      "abstract": "Self-evolving agents improve by rewriting the skills, prompts, memories, and workflows of the solver that generates candidate trajectories. On multi-candidate tasks with auditable environment feedback, we identify a Verification Plateau, in which oracle coverage keeps rising during solver evolution while realized accuracy lags behind. On AppWorld, the gap between them widens from 8.7 to 23.8 points over ten rounds. Replaying identical saved candidate pools through different verifiers traces this loss to correct trajectories that a fixed verifier passes over and measures how much of it is recoverable. We propose Retrospective Verifier Distillation (RVD), which turns post-commit execution, test, state, and tool evidence into within-pool ranking supervision for a lightweight verifier. The solver stays frozen, ambiguous evidence is left unlabeled, and every verifier update must pass a one-use gate slice. On identical pools, RVD improves realized accuracy over a pairwise prompted selector by a significant 4.7 points on AppWorld and 4.1 points on LiveCodeBench. Its gain over a fixed self-verifier grows after the solver evolves, and pairing RVD with solver evolution gives the highest realized accuracy on all three benchmarks, including SWE-bench Verified. Recovery increases with both the initial headroom and the fraction of evidence available for labeling candidates.",
+      "categories": [
+        "cs.AI",
+        "cs.NE"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12902",
+      "pdf_url": "https://arxiv.org/pdf/2612.12902",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "This is especially relevant because it analyzes self-evolving agents, identifies a solver-selection mismatch, and evaluates on AppWorld, which aligns closely with current interest in agent improvement and evals."
+    },
+    {
+      "arxiv_id": "2612.13504",
+      "title": "What Memory Do World Models Need?",
+      "authors": [
+        "Mingxuan Cui",
+        "Shihua Zhang",
+        "Haiquan Lu",
+        "Xinchao Wang"
+      ],
+      "abstract": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining them uniformly increases computational cost and can create competition for attention between overlapping representations of the same history. We therefore propose AptMem, an Adaptive Memory scheme that tailors each attention head's history using long-range summaries, visual detail, or both. In AptMem, the Summary Codec learns a compact key-value (KV) summary of long-range context, while the Exemplar Selector retains representative original KV entries for visual detail. At each attention computation, each head reads its assigned memory form -- exemplars, summaries, or both -- allowing different heads to draw on these complementary forms of history selectively. To select the memory structure for each attention head, we propose Response-based Head Allocation alongside Summary Codec training. For each head, we measure how exemplar-only, summary-only, and joint memory change its attention response relative to full history. These response errors and each memory form's KV storage guide candidate assignments, evaluated using whole-model response error and video quality with the backbone frozen. On WBench, AptMem achieves higher aggregate quality than the evaluated memory-reduction baselines and comparable quality to full-history KV. Separate profiling shows lower latency and peak GPU memory than full-history KV.",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.13504",
+      "pdf_url": "https://arxiv.org/pdf/2612.13504",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling/world-models reading-club themes because it directly studies memory requirements in interactive video world models, a core issue for simulation-based agents and long-horizon reasoning."
+    },
+    {
+      "arxiv_id": "2612.13513",
+      "title": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
+      "authors": [
+        "Akash Karthikeyan",
+        "Tianwei Ni",
+        "Pierre-Luc Bacon"
+      ],
+      "abstract": "Behavioral foundation models (BFMs) learn general-purpose policies and successor features from reward-free offline data, enabling agents to retrieve a policy for a given reward function without additional learning or planning. However, this policy can fail when test-time dynamics differ from those seen during pretraining. Memory-based approaches address this mismatch through in-context learning without updating model parameters. We study reward-free continual training for adaptation to unseen dynamics within a limited online interaction budget. We introduce AdaBFM, which frames pretraining as learning an adaptive prior distribution over test-time dynamics. At test time, it adapts this prior through continual fine-tuning on reward-free online experience. The zero-shot policy is conditioned on causal memory and a belief over successor ensemble members, allowing it to adapt as evidence accumulates, while predicted reductions in successor-belief entropy guide the collection of task-compatible experience for continual training. We evaluate AdaBFM across 38 navigation, locomotion, and manipulation configurations under unseen dynamics, including humanoid motion tracking and continually changing PointMaze dynamics. AdaBFM or its variant without explicit context learning achieves the highest mean performance in 28/38 configurations in the zero-shot setting and 30/38 after reward-free continual training.",
+      "categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.13513",
+      "pdf_url": "https://arxiv.org/pdf/2612.13513",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling/RL reading-club themes because it studies continual adaptation of reward-free behavioral foundation models under dynamics shift, touching offline RL, test-time adaptation, and general policy reuse."
+    },
+    {
+      "arxiv_id": "2612.12151",
+      "title": "FGA-WAM: Flexible Grounded Acceleration Across Autoregressive and Non-Autoregressive World Action Models through Joint Video-Action Signals",
+      "authors": [
+        "Jinhee Kim",
+        "Seokho Han",
+        "Dongwei Wang",
+        "Yuxi Zheng",
+        "Zijia Tang",
+        "Yudong Liu",
+        "Zishan Shao",
+        "Yuzhe Fu",
+        "Kang Eun Jeon",
+        "Yiran Chen",
+        "Jong Hwan Ko",
+        "Huanrui Yang"
+      ],
+      "abstract": "World action models (WAMs) couple video prediction with action generation, but their inference cost remains a major obstacle to high-frequency closed-loop control. This bottleneck is particularly pronounced in architectures with separate action experts, where iterative action denoising accounts for 54-77% of per-call latency. Across inference calls, an action block may rederive an update it has already computed when both its input and visual context have changed little. We refer to this as \"reasoning redundancy\" and show that detecting it reliably requires jointly accounting for changes in both the action state and visual context. Based on this observation, we propose Flexible Grounded Acceleration (FGA), which uses a lightweight cross-modal attention fingerprint to identify and skip redundant blocks. Across four autoregressive and non-autoregressive WAMs, FGA skips 51.6-60.2% of action-expert blocks while keeping LIBERO success rates within 1.6 percentage points of dense inference. FGA achieves up to a 1.45x per-chunk speedup with almost no change in closed-loop rollout length, complementing existing visual- and step-level acceleration methods.",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12151",
+      "pdf_url": "https://arxiv.org/pdf/2612.12151",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling/world-models/RL thread because it directly targets faster inference for world action models in closed-loop control, matching interests in efficient simulation and action-generation systems."
+    },
+    {
+      "arxiv_id": "2612.12429",
+      "title": "Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction",
+      "authors": [
+        "Yifei Yang",
+        "Yueyue Hou",
+        "Cheng Xu",
+        "Zhexin Zhang",
+        "Zhixin Wu",
+        "Yangyang Xu",
+        "Jiannan Li",
+        "Shengfeng He"
+      ],
+      "abstract": "World models offer an efficient path to humanoid motion tracking compared to costly model-free reinforcement learning. However, existing humanoid world models observe only the robot state, or add local ground height and clearance, which describe static terrain but not movable objects. We introduce ContactWM, a world model that represents the environment through pairwise contact tokens. Our key insight is that diverse interactions share the same physical mechanism of local body-surface contact, enabling a uniform token representation across scenes and objects. At each imagined state, a differentiable geometry query finds the nearest body-surface pairs among robot links, objects, and the scene, and encodes each pair as a token, including surfaces that are close but not yet touched. The world model can therefore anticipate contact before impact, predict robot and object states from the same tokens, and pass policy gradients through the approaching geometry. We hypothesize that contact tokens serve as a unified world-model interface across terrain, static scenes, and movable objects, while achieving substantially higher training efficiency than model-free reinforcement learning. We train one policy per dataset from scratch, using 2,031 OmniRetarget clips, 3,185 GRAIL clips, and 201 multi-object clips adapted from OmniRetarget. On OmniRetarget platform climbing, tracking success reaches 56.0% with contact tokens, compared with 38.6% with foot and pelvis clearance, 18.4% with a height grid, and 3.5% with geometry omitted from the world-model input. Across the full OmniRetarget training set, ContactWM achieves 80.3% success versus 26.4% for PPO at equal simulator steps.",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12429",
+      "pdf_url": "https://arxiv.org/pdf/2612.12429",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Very relevant because it proposes a contact-centric world model for humanoid interaction, closely aligned with interests in world models, simulation-derived tasks, and embodied RL."
+    },
+    {
+      "arxiv_id": "2612.11747",
+      "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+      "authors": [
+        "Yuncan Zhang",
+        "Yilang Tan",
+        "Wenshuang Shen",
+        "Zongze Yan",
+        "Fujun He",
+        "Wenqing Chen",
+        "Huaxiang Cai",
+        "Nianji Zhan",
+        "Zibin Zheng"
+      ],
+      "abstract": "Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents. Yet an agent call is not an independent request: its output can alter subsequent actions, state transitions, observations, and computation. Local model quality and invocation cost therefore provide only a partial view of a substitution, whose effects may propagate through the rest of the workflow. We present IMPACT, a workload-agnostic intervention methodology for measuring conditional workflow responses to single-span model substitution. Starting from a common restored pre-invocation state, IMPACT uses a four-condition protocol to separate replay fidelity, continuation variation, baseline-model resampling, and candidate substitution. It estimates substitution effects from repeated matched baseline continuations, treating the recorded trajectory as one realization of the baseline workflow. IMPACT characterizes each intervention through local behavior, downstream propagation, final task quality and collateral state outcomes, and resource use, and relates these responses to conditions available before the target invocation. We instantiate IMPACT across six cohorts spanning AppWorld, LoCoMo, and SWE-bench, four agent implementations, and 88,080 live continuations. Across these populations, baseline executions vary, local agreement and final quality often diverge, and resource savings do not consistently align with task outcomes. The resulting conditional response atlas summarizes how substitution effects vary with execution context and population and provides evidence for offloading decisions under explicit quality, risk, and resource objectives. The code is available at: https://github.com/tanylang/AgentSubBench",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.11747",
+      "pdf_url": "https://arxiv.org/pdf/2612.11747",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "This directly studies cost-quality tradeoffs in stateful LLM agents under selective model substitution, which matches the projects' focus on agent evaluation, compute constraints, and practical deployment."
+    },
+    {
+      "arxiv_id": "2612.12131",
+      "title": "Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations",
+      "authors": [
+        "Cekura Team",
+        "Dileep Chagam",
+        "Luis Ojeda Aguiar",
+        "Shashij Gupta"
+      ],
+      "abstract": "Voice-agent benchmarks now repeat trials and check tool calls, but few combine repeated live calls, exact checks of the values an agent writes, and perturbations placed consistently across systems. On a production phone line a model that completes a call four times in five is not usable, and the values it writes through its tools matter as much as what it says. Cekura Bench covers 82 scenarios in two workflows, clinic scheduling and a compliance-heavy Medicare intake line. Each is a live multi-turn audio call against an agent whose tools are mock backends, so the arguments it passes are graded exactly. Interruptions, silences and noise are attached to lines of the caller's conditional script rather than to times, so a given event is scheduled at the same point in the dialogue for every system. An audit of recordings and transcripts found the scripted interruption, silence or cough executed in 460 of 468 calls. A scenario counts only when all three of its independent calls pass an outcome judge, a deterministic tool-call check and an infrastructure check (pass^3). We evaluate 11 realtime speech configurations and a cascaded reference in one shared open-source agent, over 2,952 calls. Three configurations passing 80 to 92% of scheduling scenarios on every attempt pass 4 to 9% of Medicare scenarios, and on Medicare 86% of the realtime configurations' failed calls are calls the outcome judge accepted and the tool check rejected. With a three-second pause inside a spoken phone number, 16 of 36 calls send a different number to the lookup tool, while most other scripted events co-occur with few failures. Against a cascaded reference, three realtime configurations are within statistical noise, one of them (a system we reran) numerically ahead, and the other eight score significantly lower (seven after a Holm correction). Test cases, agent code and recordings of every call are public.",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SD"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12131",
+      "pdf_url": "https://arxiv.org/pdf/2612.12131",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "This directly aligns with the need for better eval directions by introducing a benchmark for realtime voice agents with repeated trials, exact tool-value checks, and controlled perturbations."
+    },
+    {
+      "arxiv_id": "2612.12583",
+      "title": "PatientLM: Controllable Patient Simulation for Interactive Medical Evaluation and Training",
+      "authors": [
+        "Junhao Chen",
+        "Bowen Wang",
+        "Dianxing Shi",
+        "Yuta Nakashima"
+      ],
+      "abstract": "Medical assistants are increasingly used in multi-turn consultations, where patients progressively disclose information and adapt their follow-up to assistant responses. However, existing multi-turn evaluation protocols typically rely on fixed dialogue contexts or predefined patient-side trajectories. Such protocols cannot measure how an assistant elicits information or shapes subsequent patient behavior. We introduce **PatientLM**, a patient simulator that combines a trained language model with a controller for specific medical interaction scenarios. PatientLM represents each scenario with a structured patient intent that specifies the patient role and goal, together with the clinical information and requests to disclose over the course of the dialogue. A controller governs this progression, while the trained language model expresses the currently available information naturally in response to the evolving interaction. Simulator evaluations show that PatientLM most completely communicates case-specified information and requests and achieves the strongest overall performance on naturalness and other automatic simulator-quality measures. We then use PatientLM to unify different multi-turn dialogue evaluation paradigms under a common interactive protocol, and experiments show that assistant performance is generally lower than in the original evaluations, suggesting that fixed patient trajectories can hide weaknesses that emerge when assistants must conduct the consultation. Beyond evaluation, PatientLM also provides interactions for distilling a larger teacher model into a smaller student assistant, which becomes more factual and reliable than when trained on teacher-generated dialogues. These results highlight controllable patient simulation as a promising foundation for advancing interactive medical AI.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12583",
+      "pdf_url": "https://arxiv.org/pdf/2612.12583",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Controllable patient simulation for multi-turn interactive evaluation is highly relevant to work on evaluation environments and simulated tasks for language agents."
+    },
+    {
+      "arxiv_id": "2612.12757",
+      "title": "Can LLM Interviewers Hear What Is Not Said: A Benchmark and Human Interview Corpus for Deep Listening",
+      "authors": [
+        "Guangyu Cao",
+        "Zhiyuan Huang",
+        "Xian Gao",
+        "Zhiyue Xu",
+        "Ke Wang",
+        "Houxing Ren",
+        "Shuaibing Wan",
+        "Shijie Wang",
+        "Mingjie Zhan",
+        "Xuyao Zhang"
+      ],
+      "abstract": "In interview scenarios, sensitive or guarded information is rarely elicited by a single question. Instead, it requires tracking the respondent's perspective, following implications, noticing contradictions, and deciding when to probe, wait, or redirect. Existing evaluations of LLMs as interviewers primarily measure the quality of individual questions, topic coverage, or task completion, without isolating whether an interaction surfaces deeper, implicit, or guarded information. To address this limitation, we introduce DeepListenBench, an interactive benchmark for deep listening in LLM interviewers. Built from real interview transcripts, DeepListenBench spans five interview formats, three disclosure tiers, and source-grounded questions that assess factual recall, contradiction detection, behavioral pattern recognition, subtext understanding, and memory-fact elicitation. We also conduct independent human audits to validate the reliability of the automatic scoring. Furthermore, we curate more than 73,000 quality-filtered human interviewer turns and evaluate their utility through standard full-parameter SFT of 4B and 8B models. The results show that this dataset effectively improves models' deep interviewing and deep listening capabilities. Under a fixed evaluation pipeline, the resulting 8B model achieves an overall score of 0.4121, representing relative gains of 41.9% over its base model and 13.0% over GPT-5.5. Together, the benchmark and corpus provide controlled resources for evaluating and im- proving deep listening in LLM interviewers. We will publicly release DeepListenBench.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12757",
+      "pdf_url": "https://arxiv.org/pdf/2612.12757",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "A benchmark for deep listening in interviewer agents is strongly relevant to conversational evaluation, probing behavior, and interactive-agent competence."
+    },
+    {
+      "arxiv_id": "2612.13306",
+      "title": "Explain First, Abstain Less: How Reasoning RL Bypasses Format-Bound Abstention",
+      "authors": [
+        "Yilin Huang (Tsinghua University",
+        "China)"
+      ],
+      "abstract": "We trained Qwen3-1.7B to answer factual questions or say I don't know, and then trained it with reinforcement learning (RL) on arithmetic puzzles. The model lost hundreds of net points per 1,000 factual questions, almost entirely on questions it had learned to decline, and puzzle accuracy did not reveal the loss: two checkpoints that each solved 850 of 1,000 puzzles gave 85 and 202 wrong answers on the same declined questions. We show that most of this loss is a behavioral bypass rather than forgetting. The model decides whether to abstain where it first states an answer, which before RL was the opening of the answer box. RL teaches it to explain first, and the explanation states an answer before the box is reached. Prefilling the answer box restores most of the loss, and making the start explain, without RL, reproduces most of it. Explanations that state no answer left the start 78-84% of its abstentions, whereas a stated answer left 2-8%. Forced to answer directly, the trained models still declined mainly the questions their explanations answered incorrectly, so deciding in the direct format and explaining only when answering recovered 71-109% of the lost score without retraining. A start trained to abstain after explaining lost 7 TriviaQA points under the same RL where the original start lost 247. Learned behaviors should therefore be evaluated in the response formats that later training produces.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.13306",
+      "pdf_url": "https://arxiv.org/pdf/2612.13306",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "This paper examines how reasoning RL affects abstention and factual reliability, directly relevant to current interests in RL, agent behavior, and evaluation tradeoffs."
+    },
+    {
+      "arxiv_id": "2612.13437",
+      "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents",
+      "authors": [
+        "Guoshenghui Zhao",
+        "Jinting Liu",
+        "Tan Yu",
+        "Weijie Zhao"
+      ],
+      "abstract": "Language agents often fail when intermediate errors derail execution. We introduce AgentBlackBox, which converts failed executions into replay-verified counterfactual supervision. It diagnoses failures, proposes executable repairs, and evaluates them through verified replay from appropriate restart conditions. These branches train a Counterfactual Agent World Model (CAWM) to predict outcomes and post-repair trajectories. Its primary ranking score is read before trajectory decoding. On 2WikiMultiHopQA, DBBench, and OSBench, CAWM achieves threshold-grouped average precision of .73298/.57350/.55484 and mixed-group Top-1 accuracies of .923/.796/.873. With one repair trial, CAWM recovers 84.3-92.4% of failures with a successful candidate. Across all retained failures, the corresponding rates are 15.49%, 12.16%, and 12.92%. At the same budget on 2WikiMultiHopQA, CAWM recovers 32 more failures than always applying the final-answer check.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.13437",
+      "pdf_url": "https://arxiv.org/pdf/2612.13437",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to the reading-club/agent work because it focuses on debugging and repairing language agents via counterfactual world models, closely matching interests in agent environments, failures, and improvement."
+    },
+    {
+      "arxiv_id": "2609.01526",
+      "title": "EvoSCM: Scientific Belief Revision Through Causal Model Evolution and Experimentation",
+      "authors": [
+        "Qing Zhao",
+        "Haowei Li",
+        "Weijian Deng",
+        "Sibei Yang",
+        "Pengxu Wei",
+        "Liang Lin"
+      ],
+      "abstract": "Scientific discovery depends on the ability to form hypotheses, test them through experiments, and revise them when evidence disagrees. Existing LLM agents support this process by improving their reasoning or actions, but their scientific beliefs are often scattered across free-form reasoning and difficult to update coherently. This makes it difficult to identify what failed, what should change, and whether revisions remain consistent with prior evidence. We introduce EvoSCM, a framework that maintains scientific beliefs as a persistent population of structural causal model (SCM) hypotheses and evolves them through experimentation. Competing SCM hypotheses make falsifiable predictions and guide discriminative experiments that separate alternative explanations. When observations contradict these predictions, EvoSCM distills discrepancies into correction rules, identifying which aspects of the hypotheses fail to explain the evidence. These rules guide revisions to causal dependencies, latent factors, mechanisms, and parameters. Revised hypotheses are validated against accumulated evidence and carried forward to guide subsequent experiments, allowing scientific beliefs to evolve cumulatively. We evaluate EvoSCM across physics, chemistry and materials, and biology. It consistently outperforms baseline agents and existing evolution methods, yielding more accurate explanations and predictions with more effective use of experimental budgets. The evolved SCMs also transfer across base models, indicating reusable scientific knowledge beyond any single model's reasoning process. Code is available at https://github.com/evoscm/EvoSCM.",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2609.01526",
+      "pdf_url": "https://arxiv.org/pdf/2609.01526",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strong fit for the simulation-and-derived-tasks/agentic research theme since it studies belief revision through causal model evolution and experimentation in scientific agents."
+    },
+    {
+      "arxiv_id": "2612.11854",
+      "title": "When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents",
+      "authors": [
+        "Ajitabh Kumar"
+      ],
+      "abstract": "Single-turn reinforcement learning with verifiable rewards (RLVR) is the default recipe for post-training small tool-use agents after supervised fine-tuning (SFT) on distilled trajectories. We report a controlled null result: across seven RLVR objective formulations, spanning token-, sequence-, chunk-, and multi-objective-level ratios, sharing one anchor checkpoint, reward stack, and training budget, no formulation improves over its SFT initialization beyond seed noise. Training telemetry reveals why. On-policy importance ratios degenerate to unity, within-group reward variance collapses early, and the dominant evaluation failures, multi-turn trajectory pathologies such as redundant-reload loops, never occur inside single-turn rollouts, leaving the reward blind. Raising rollout entropy extends gradient-alive windows yet moves outcomes by nothing: the bottleneck is information, not exploration. We close the loop by executing the tool loop during rollout so the same rewards observe whole trajectories. This repairs the smallest model's collapse: the 2B SFT anchor, which completes only 4.3% of evaluation trajectories, reaches 58.7% under multi-turn GRPO (p = 4.5e-129, n = 3 seeds), matching a 4B SFT agent at half the parameters; and grounded finals (answers traceable to tool payloads) rise in lockstep, 3.7% to 56.0%. Checkpoint analysis traces the gain to the pre-saturation window: 48 of 52 points land by step 25; later steps neither help nor preserve the peak. Whether credit is assigned per trajectory or per turn is secondary (p = .086, consistent across seeds): once outcome rewards saturate at structural correctness, per-turn signal is largely redundant and the binding constraint shifts to reward informativeness. Two infrastructure masquerades each moved scores 10-14 points before trace forensics exposed them. We contribute the diagnosis, the repair, and the forensic protocol behind both.",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.11854",
+      "pdf_url": "https://arxiv.org/pdf/2612.11854",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Very relevant because it investigates why RLVR fails for small tool-use agents and how to diagnose/repair it, directly connecting to autoscaling RL and practical agent training concerns."
+    },
+    {
+      "arxiv_id": "2612.12163",
+      "title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+      "authors": [
+        "Kejing Xia",
+        "Zhenbang Du",
+        "Shenglong Yao",
+        "Lucheng Fu",
+        "Hui Shen",
+        "Xutao Ma",
+        "Lixuan Wei",
+        "Mingzhe Li",
+        "Xiangchi Yuan",
+        "Dachuan Shi",
+        "Qirui Jin",
+        "B. Aditya Prakash",
+        "Wenke Lee",
+        "Renqian Luo"
+      ],
+      "abstract": "Computer-use agents (CUAs) often execute one GUI operation per model call, repeatedly processing a new screenshot and a growing interaction history. However, a single observation can suffice to plan several consecutive operations. For example, an agent can click a visible search field, type a known query, and press Enter in a single response without observing again. An agent must therefore decide when it can continue acting and when it needs to look again, a decision we formulate as learning observation boundaries. Existing training GUI trajectories do not indicate which operations can be grouped, and simply merging adjacent steps may force the agent to act before receiving the feedback it needs. To address this, we introduce BoundaryTrace, which converts single-operation demonstrations into multi-operation supervision, using step-traced evidence to identify which operations can be grouped without a new observation and recording why each chunk ends. The target model rewrites these chunks in its own style and is fine-tuned on the rewrites to learn when to observe again. We then refine this policy through cost-aware reinforcement learning in interactive rollouts, with a reward that encourages fewer model calls while charging for every tool dispatch. On OSWorld, the resulting LookAgain-CUA raises strict task success over the base model from 48.2\\% to 55.0\\% while making 31\\% fewer model calls at 46\\% lower inference cost.",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12163",
+      "pdf_url": "https://arxiv.org/pdf/2612.12163",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to agent efficiency and compute-aware evaluation since it learns when a computer-use agent should re-observe, directly targeting inference cost and long-horizon execution."
+    },
+    {
+      "arxiv_id": "2612.12229",
+      "title": "Coding Agents (Don't) Adhere to Process Requirements",
+      "authors": [
+        "Zipeng Ling",
+        "Dayi Lin",
+        "Prachi Patel",
+        "Summer Davies",
+        "Sarah Payne",
+        "Judge Hiciano",
+        "Gemma Garriga",
+        "Zhou Yang"
+      ],
+      "abstract": "Software development builds on shared processes that turn past experience into guidance for everyday work. For example, reproducing a bug before editing and checking it again after a repair helps developers establish what failed and whether their changes addressed it. As coding agents take over development tasks, they also need to follow the processes specified for their work. Yet current evaluation (e.g., checking a patch against tests) does not establish that the agent followed those processes. This motivates us to conduct a study of such process requirements and agents' adherence to them. We extract 771 process requirements from 51 instruction sources, and then mutate them by changing their semantics. We run four models with mini-SWE-agent on 100 SWE-bench Pro tasks under the original and the mutated process requirements. Our evaluation reveals substantial gaps in agents' adherence to process requirements. Even under the original ones, the four models follow only 38.4%-52.5% of the evaluated requirements on average. In our mutation experiments, removing a requirement from the prompt lowers adherence to it, but agents still adhere to it at 28.2%-42.4%, far higher than zero, while reversing a requirement lowers adherence to its revised version. Our findings motivate training AI agents to follow process requirements and correcting violations during agent runtime.",
+      "categories": [
+        "cs.SE",
+        "cs.CL"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12229",
+      "pdf_url": "https://arxiv.org/pdf/2612.12229",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strong fit for the coding-agent eval direction because it introduces an evaluation around whether coding agents follow required software processes rather than just final-task success."
+    },
+    {
+      "arxiv_id": "2612.12987",
+      "title": "ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching",
+      "authors": [
+        "Taoran Fu",
+        "Ziqian Wang",
+        "Shugong Xu"
+      ],
+      "abstract": "Autoregressive LLM agents decode one action at a time, yet their next-token objective never asks the representation to encode whether future actions remain feasible. The result is action myopia: agents walk into irreversible dead ends on tasks that demand lookahead. Diffusion language models owe part of their planning advantage to jointly predicting future tokens, and ForeAct brings this joint prediction into agent training at action granularity, without test-time search. Two objectives act on lightweight heads attached to action-boundary states. Latent Future-Action Prediction forecasts distributions over future action sketches estimated from offline teacher continuations, while Plan-Consistency Regularization keeps successive forecasts consistent as the environment branches. The heads are removed at deployment, leaving the unchanged single-pass ReAct loop. Finetuned separately on $\\tau^2$-Bench Airline and Retail, AppWorld, and SWE-bench Verified, ForeAct improves macro-average success by 8.6 points over a ReAct agent finetuned on the same demonstrations, 4.3 times the gain of a deployment-matched multi-token-prediction control. On $\\tau^2$-Bench, dead-end entry falls from 9.7% to 3.4%. The effective lookahead depth, the farthest future action whose information still changes the next decision, rises from 2.1 to 6.5 actions on Airline and from 2.2 to 6.1 on Retail, a roughly threefold gain.",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.12987",
+      "pdf_url": "https://arxiv.org/pdf/2612.12987",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to agent planning research because it directly addresses action myopia in autoregressive LLM agents by training them to represent future feasibility without search."
+    },
+    {
+      "arxiv_id": "2612.13150",
+      "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+      "authors": [
+        "Yicheng Tao",
+        "Jun Araki",
+        "Lukas Lange"
+      ],
+      "abstract": "Software issue localization is essential to bug repair, and coding agents are increasingly capable of performing it through iterative repository search and code inspection. Traditional code retrieval-augmented generation (RAG) must build an index for each repository and update it as code changes, which incurs substantial overhead. Instead, agentic code retrieval commonly runs grep directly on the current working tree, so searches reflect edits without index maintenance. However, grep returns unranked results that can introduce substantial irrelevant context and increase token consumption. We propose Agentic-Grep, a grep-centric retrieval framework with trajectory-aware context management and feedback-trained reranking. It generates candidates with grep, then uses the current trajectory context to prioritize matches, optionally expand evidence, and account for code already shown in earlier turns. To prioritize results that help the agent at its current step rather than relying on query-code relevance alone, we train the reranker using feedback from subsequent views, edits, tests, and patches. On LocBench, Agentic-Grep cuts estimated cost to 40.3% of plain grep's and model calls by 42.2% while achieving the highest NDCG among evaluated agents; on SWE-bench Verified, it resolves the most issues with 10% fewer tokens than plain grep. These results show that trajectory-aware ranking makes grep more effective and economical by reducing irrelevant and repeated context.",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-09T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.13150",
+      "pdf_url": "https://arxiv.org/pdf/2612.13150",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Very relevant to coding-agent evaluation and practical systems because it proposes a concrete retrieval-and-reranking setup for software issue localization in repository-scale agent workflows."
+    }
+  ]
+}
