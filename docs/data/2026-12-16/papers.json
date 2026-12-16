@@ -1,0 +1,559 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T11:52:02.592267+00:00",
+  "author_papers": [
+    {
+      "arxiv_id": "2612.22969",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "authors": [
+        "Anirudh Khatry",
+        "Calvin Smith",
+        "Greg Durrett",
+        "Isil Dillig",
+        "Graham Neubig"
+      ],
+      "abstract": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted edits from each cluster. Successful clusters reinforce effective behavior, while failure clusters produce guardrails and procedural corrections that are checked against supporting evidence. We evaluate SkillRefiner on spreadsheet manipulation, mathematical reasoning, and production pull-request review. SkillRefiner improves over both LLM- and human-authored skills across all settings while using 1.4-42x fewer refinement tokens than competing refinement methods.",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.22969",
+      "pdf_url": "https://arxiv.org/pdf/2612.22969",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.24740",
+      "title": "VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images",
+      "authors": [
+        "Ashkan Mirzaei",
+        "Ximing Lu",
+        "Muhammad Khalifa",
+        "Aviral Kumar",
+        "Karan Sapra",
+        "Atefeh Sohrabizadeh",
+        "Yejin Choi",
+        "Jan Kautz",
+        "David Acuna"
+      ],
+      "abstract": "We experimentally identify a limitation of static visual datasets for training multimodal reasoning models with RLVR: each image stays tied to a fixed question that provides learning signal only for some models, and only until they master it. Yet the same images and their annotations can support questions that recover that signal and increase the complexity of the reasoning task. We argue that visual datasets should be represented as a generative process over images, annotations, and reasoning operations, with questions generated during training at the policy's learning frontier, and during evaluation at increasing difficulty until the model fails. We instantiate this vision in VisualReasoningGym, a framework that repurposes existing datasets into adaptive, verifiable RLVR datasets that connect perception to reasoning. It samples atomic visual tasks per image as individual questions and composes their answers using parametric reasoning programs, ranging from algebraic expressions and recurrences to combinatorials. The model must answer each visual question from the image and carry out the reasoning operation on its own answers to get the final answer. Rollout feedback adjusts compositional difficulty dynamically. We evaluate VisualReasoningGym as (1) a source of on-policy RL training data and (2) a benchmark to measure compositional proficiency. During evaluation, even the best of 7 frontier models completes 8 difficulty levels of our benchmark on only 71.4% of images. During training, continuing RLVR from Qwen3-VL-8B raises held-out accuracy by +17.9 points and pass@5 compositional proficiency from 4.68 to 6.07 of 8 levels (within the range of the frontier models evaluated zero-shot). The gains transfer to 11/14 external benchmarks and to another model family, Nemotron-Omni (+7.6 accuracy points).",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.24740",
+      "pdf_url": "https://arxiv.org/pdf/2612.24740",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.24780",
+      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+      "authors": [
+        "Fanfan Liu",
+        "Youyang Yin",
+        "Mingxin Huang",
+        "Jinyue Chen",
+        "Xin Zhao",
+        "Kangheng Lin",
+        "Yichen Zhang",
+        "Zefeng Zhang",
+        "Shuaiyi Nie",
+        "Zhenyu Zhang",
+        "YY"
+      ],
+      "abstract": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit. To develop these capabilities, we employ a quality-guided recursive improvement framework that combines rendering-based verification, positive-negative feedback learning, and reinforcement learning. We further introduce Unlimited SVG Bench, covering 500 images across 15 visual categories with 22,796 fine-grained evaluation questions. Unlimited SVG achieves an overall score of 68.6, outperforming Claude Opus 5.5 (46.6) and Qwen4 Max (45.8) and ranking behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4). The project page is available at~https://unlimited-svg.github.io.",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.24780",
+      "pdf_url": "https://arxiv.org/pdf/2612.24780",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.23707",
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "authors": [
+        "Mickel Liu",
+        "Arman Zharmagambetov",
+        "Liwei Jiang",
+        "Jacqueline He",
+        "Luke Zettlemoyer",
+        "Natasha Jaques"
+      ],
+      "abstract": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment, in which an attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement learning (RL) on multi-turn games. In our default variant, PARRY-Shared, the attacker is a low-rank adapter on the defender's current weights, allowing it to co-evolve with the defender, with the guarantee that attacker gradients never alter the defender's weights. A turn-level guard reward with a discounted reward-to-go penalizes the early concessions that enable a later jailbreak, and a trajectory-level LLM judge penalizes over-refusal. Against X-Teaming, an adaptive multi-turn attack framework whose conversations are more than twice as long as our training games, PARRY-Shared reduces attack success rates by 31 to 47 percentage points across Qwen3-8B, Qwen3.5-9B, and Qwen3.8-27B while preserving general capability and the benign answer rate. It substantially outperforms single-turn adversarial RL and multi-turn supervised fine-tuning baselines, establishing a new state of the art in multi-turn safety as measured by X-Teaming. These results show that online self-play can train robustness to adaptive multi-turn attacks without pre-collected attack conversations or a more capable attacker model.",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.23707",
+      "pdf_url": "https://arxiv.org/pdf/2612.23707",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    }
+  ],
+  "ranked_papers": [
+    {
+      "arxiv_id": "2612.23090",
+      "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+      "authors": [
+        "Hongyu Wang",
+        "Li Wang",
+        "Zhechen He",
+        "Haotian Zhou",
+        "Haoxuan Ma",
+        "Haoran Xu",
+        "Huiming Wang",
+        "Lei Lv",
+        "Feng Hong",
+        "Mengyu Zhou",
+        "Dexin Wang",
+        "Ruihui Li",
+        "Xiaoxi Jiang",
+        "Guanjun Jiang"
+      ],
+      "abstract": "Reinforcement learning for LLM agents is costly because trajectory collection requires repeated model generation and environment interaction. Partial rollouts from historical pre-error contexts avoid regenerating prefixes and concentrate exploration near failures, but their allocation must account for learning progress across failure modes and the changing relevance of historical contexts to the evolving policy. We propose PACE, a Progress-Aware Curriculum from Execution Feedback that combines hierarchical curriculum scheduling, skill-conditioned on-policy self-distillation, and error-incidence-weighted policy updates. PACE maintains a pool of pre-error contexts grouped by task type and diagnosed error type, then prioritizes categories with larger recent reductions in diagnosed error incidence. Within each selected category, it favors contexts with lower prefix policy drift, less recent reuse, and larger predictive entropy differences relative to the task's initial context. The current policy learns jointly from fresh partial and full-task rollouts using outcome advantages and skill-derived token-level advantages, with current category error incidence scaling their combination for local updates. Full-task rollouts preserve learning from initial states and continually refresh the error statistics and context pool. Experiments on ALFWorld, WebShop, and search-based question answering across two model sizes demonstrate the effectiveness of PACE.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.23090",
+      "pdf_url": "https://arxiv.org/pdf/2612.23090",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling RL/agentic RL reading interests because it studies curriculum allocation from execution feedback to improve sample efficiency for LLM-agent reinforcement learning."
+    },
+    {
+      "arxiv_id": "2612.23467",
+      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+      "authors": [
+        "Xingdi Yuan",
+        "Chang Su",
+        "Zigeng Xu",
+        "Raphael Tang",
+        "Hyunwoo Lee",
+        "Adam Vawda",
+        "Emine Yilmaz",
+        "Zhengyan Shi",
+        "Yao Lu"
+      ],
+      "abstract": "Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones. Because these records can grow faster than people can check them, the system needs to be able to check its conclusions against the experimental evidence. We introduce FALSELEAD, a benchmark that evaluates this ability using experimental records from a real language model training project. Domain experts used AI agents to run and document experiments, then consulted these records to decide what to try next. Each of the 33 tasks presents the records as they stood at a particular point in the project. The agent must identify misleading claims and support each finding with evidence available at that time. Among the six systems in our main comparison, Claude Opus 5.5 in Claude Code scores highest, finding an average of 38.9% of the reference problems per run. It also misses nearly two thirds of the errors that the research team later corrected, even though the earlier records contain enough evidence to identify each one. Across the full benchmark, recall rises to 53.7% when we combine Opus's three runs per task, and to 84.6% when we combine all 18 runs from the six systems. Current models still miss many errors in a single audit, but the high combined recall suggests that their complementary findings could provide supervision for training more thorough auditors.",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.23467",
+      "pdf_url": "https://arxiv.org/pdf/2612.23467",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Very relevant because it focuses on auditing research records for reliable AI self-improvement, closely matching interests in long-horizon agent research, evaluation, and recursive improvement."
+    },
+    {
+      "arxiv_id": "2612.23623",
+      "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
+      "authors": [
+        "Kaizhi Xu",
+        "Xiaohan Wang",
+        "Yuliang Zhang",
+        "Yunzhe Liu",
+        "Miao Su",
+        "Jinyan Su",
+        "Guijia Zhang",
+        "Chad Shi",
+        "Jiabin Tang"
+      ],
+      "abstract": "Foundation-model agents are increasingly evaluated on long-horizon research and engineering tasks in which they must build, measure, and revise candidate solutions over hours of execution, a core ingredient of recursive self-improvement (RSI). Existing benchmarks each cover only one part of this capability and differ in software environments, hardware, budgets, and metrics, preventing direct comparison across models. We introduce RSI-Index, a living, versioned evaluation index powered by Novix-Infra, the execution infrastructure of our autonomous research platform Novix. Novix-Infra runs heterogeneous CPU and GPU task packages concurrently via composable runtime overlays and grades frozen submissions in isolated containers separate from the research workspace. Its inaugural release, RSI-Index v1.0.0, aggregates 104 long-horizon tasks from 13 benchmarks across five categories onto a difficulty-weighted 0-100 scale. Across 728 runs evaluating seven frontier models, we find that: (1) Opus 5.5 (60.89) and Sonnet 5.5 (60.75) lead a weighting-stable ranking that still masks 30-50 point divergences across individual benchmarks; (2) larger time and reasoning-effort budgets bring limited mean gains yet alter which model leads; and (3) isolated verification eliminates observed reference-answer leakage while research trajectories reveal methodological differences hidden behind tied final scores. Together, RSI-Index and Novix-Infra provide an open, continuously maintained benchmark and execution backbone for measuring frontier RSI capabilities as models and tasks evolve.",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.23623",
+      "pdf_url": "https://arxiv.org/pdf/2612.23623",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Directly relevant as evaluation infrastructure for recursive self-improvement on long-horizon research/engineering tasks, aligning with both eval-direction needs and agentic research interests."
+    },
+    {
+      "arxiv_id": "2612.23755",
+      "title": "TraceGym: Failure-Driven Environment Synthesis for Training Terminal Agents",
+      "authors": [
+        "Dingjie Song",
+        "Yutong Dai",
+        "Kai Mei",
+        "Lichao Sun",
+        "Zeyuan Chen",
+        "Ran Xu"
+      ],
+      "abstract": "LLM agents are increasingly used to solve tasks in terminal environments, yet they still make frequent mistakes. These failures are a valuable learning signal, because the same kinds of errors, such as declaring success without checking the output, recur across otherwise unrelated tasks. Prior work uses such failures as feedback at inference time, fine-tunes on corrected trajectories, or synthesizes new tasks around the capability that failed. However, none of them makes the agent revisit the situation in which it erred and learn to act correctly there. We introduce TraceGym, a fully automated pipeline that turns an agent's failures into executable training environments, each placing the agent back in a situation where it made a wrong decision so that it can learn the right one. It has three stages. Failure diagnosis distills the agent's errors into failure contracts, reusable specifications of a wrong decision and its correct alternative. Environment synthesis recreates each contract in tasks drawn from a separate training pool, through a minimal change that leaves the task's objective and verifier intact. Training then uses this existing verifier as the only reward, so no new reward design is needed. From failures of Qwen3.6-27B on Terminal-Bench 2.1 and a task pool disjoint from the benchmark, TraceGym produces 225 training environments. Training the same model on these environments, without teacher demonstrations, raises its Terminal-Bench 2.1 success from 48.8% to 56.2%, above the 50.3% of reinforcement learning on the same pool evaluated under the same protocol. On TerminalWorld-Verified, an out-of-distribution benchmark, success rises from 44.5% to 50.0%, and Qwen3.5-4B, a model whose failures were not used, also improves on both benchmarks.",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.23755",
+      "pdf_url": "https://arxiv.org/pdf/2612.23755",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Very relevant to terminal-agent and simulation-derived task interests, since it synthesizes terminal environments from failure patterns to train agents more effectively."
+    },
+    {
+      "arxiv_id": "2612.24033",
+      "title": "Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry",
+      "authors": [
+        "Tobias Steinbrecher",
+        "Florian E. Dorner",
+        "Fanny Yang"
+      ],
+      "abstract": "Reinforcement Learning from Verifiable Rewards (RLVR) has driven rapid LLM progress in math and coding, where verifying solutions is cheap. To move beyond these domains, RLVR is now commonly used with imperfect verifiers such as LLM judges. Yet, training with imperfect verifiers can degrade final task performance as models learn to reward hack, i.e., to exploit verifier errors rather than fully solve the task. To prevent wasting substantial compute, it is therefore desirable to predict the impact of verifier errors on task performance before RLVR training. Prior work suggests using confusion matrix statistics like Youden's index. However, we prove that when verifier errors are systematic, these statistics are insufficient even for simple log-linear policies. Motivated by this limitation, we advocate for using information about the policy's gradient geometry to improve predictions. We provide initial evidence for the potential gains of this direction through a simple gradient-based prediction procedure: we approximate the base policy's tangent kernel using sampled generations and reuse this kernel to efficiently simulate linearized RLVR dynamics across many verifiers. All simulated policies can then be assessed on the same set of ground-truth labels, so benchmarking further verifiers is cheap. For models up to 8B parameters, we show that this linearized simulation already improves task performance prediction in many settings.",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.24033",
+      "pdf_url": "https://arxiv.org/pdf/2612.24033",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling/RL reading-club interests because it studies reward hacking in RLVR and shows that gradient geometry matters when training with imperfect verifiers, which is directly useful for reasoning about evaluation and RL-based training setups."
+    },
+    {
+      "arxiv_id": "2612.24607",
+      "title": "Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents",
+      "authors": [
+        "Xudong Li",
+        "Wenqi Guo",
+        "Yingxiang Xu",
+        "Xueyuan Wei",
+        "Kaiwen Song",
+        "Xijie Yang",
+        "Junting Dong",
+        "Haoyu Guo",
+        "Chunhua Shen",
+        "Mulin Yu",
+        "Tao Lu"
+      ],
+      "abstract": "Closed-loop embodied agents that pair a large VLM brain with low-level skills must continuously answer two online questions during execution: is the current subtask complete, and has something gone wrong? Invoking a frontier VLM brain for every check takes seconds or even minutes, failing in dynamic scenes requiring rapid responses. We present Glancer, a fast, policy-agnostic 4B online judge that unifies both checks under a single probabilistic interface, running at 29.0 ms per check (34.5 FPS) on one GPU via streaming inference acceleration. To overcome the scarcity of execution-monitoring data and enable cross-embodiment transfer, we curate a training corpus combining 2.8M subtask-completion queries across 11 robot and egocentric sources with over 50K temporally labeled failure events (more than 30x the scale of prior time-annotated failure datasets) and matched successful rollouts, alongside spatial, causal, and text-only judgment data. Across offline benchmarks, Glancer substantially outperforms frontier decision APIs, large open VLMs, and specialized robot reward models on both in-distribution and unseen robots and tasks without degrading general reasoning on average, and transfers zero-shot to real-robot rollouts with far fewer false alarms. In closed-loop deployment, it bridges slow high-level reasoning and rapid online reaction, delivering substantial gains in Code-as-Policy failure recovery and real-time dynamic manipulation where slow periodic checking fails, showing that fast, high-frequency visual monitoring is essential for reliable closed-loop embodied agents. We will release the model weights, failure dataset, evaluation suite, and accelerated inference code.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.24607",
+      "pdf_url": "https://arxiv.org/pdf/2612.24607",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the embodied/agent evaluation interests in the reading list because it proposes an online judge for closed-loop embodied agents, directly addressing fast evaluation and failure detection during execution."
+    },
+    {
+      "arxiv_id": "2612.24160",
+      "title": "From Offline Trajectories to Online Adaptation: A Multimodal JEPA Pretraining Study on Pokemon Red",
+      "authors": [
+        "Stefano Campese",
+        "Alessandro Moschitti"
+      ],
+      "abstract": "We study self-supervised pretraining for reinforcement learning in a long-horizon, partially-observable environment (Pokemon Red). A multimodal JEPA encoder fusing pixels and game RAM is pretrained on offline trajectories and used as a frozen feature extractor for downstream PPO. On 48 held-out starting states never seen during training, frozen JEPA outperforms generic vision pretraining (DINOv3), random initialization, and full-encoder fine-tuning by 2--8$\\times$ in cumulative reward. Initializing JEPA from DINOv3 weights yields OOD performance comparable in mean to end-to-end DreamerV3 ($4.48 \\pm 0.15$ vs $4.19 \\pm 0.80$), with $\\sim 5\\times$ lower cross-seed standard deviation, indicating substantially higher reproducibility under a simpler two-stage pipeline. Linear probes show fine-tuning catastrophically degrades the pretrained representation: event-progression MSE rises $3.7\\times$ while map and party-HP probes lose 5--68\\%. A data ablation reveals that data diversity matters more than data expertise: trajectories collected by a biased-random policy from diverse starting states yield strictly better pretraining data than trajectories from a trained expert policy on the same start distribution.",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.24160",
+      "pdf_url": "https://arxiv.org/pdf/2612.24160",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Directly relevant to the autoscaling/RL reading club interests since it studies self-supervised JEPA pretraining for reinforcement learning in a long-horizon game environment."
+    },
+    {
+      "arxiv_id": "2612.24687",
+      "title": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL",
+      "authors": [
+        "Zijing Zhang",
+        "Xufang Luo",
+        "Zhiyuan He",
+        "Dongsheng Li",
+        "Yuqing Yang"
+      ],
+      "abstract": "Reinforcement learning (RL) has become the dominant paradigm for training LLM-based agents on tool-use tasks, yet most existing work trains under a single fixed orchestration such as ReAct throughout the RL process. Orchestrations are not neutral wrappers: they encode distinct inductive biases in problem decomposition and tool use, yielding complementary task type specific strengths. This orchestration monoculture therefore prevents agents from learning jointly from diverse reasoning strategies and limits generalization across tasks. We therefore introduce Multi-Orchestration Reinforcement Learning (MORL), which jointly trains a shared policy over a fixed pool of structurally diverse orchestrations through independent per-orchestration GRPO groups. We further observe that the training value of an orchestration drifts as the policy's capability grows, so early winners may cap the long-run ceiling or even collapse, while complex orchestrations only pay off once the policy can exploit them. We further propose D-MORL, which uses Discounted-UCB (D-UCB) to efficiently select a subset of orchestrations. D-MORL reallocates rollout budget toward currently valuable orchestrations while keeping temporarily degraded or initially disadvantaged orchestrations recoverable through exploration. On seven Search QA benchmarks, MORL outperforms a rollout-matched single-orchestration baseline by 5.3 EM points on average, with notable gains on OOD multi-hop sets (+7.8 on Bamboogle, +5.7 on MuSiQue). It also achieves consistent improvements on ALFWorld and WebShop, demonstrating strong task generalizability and robust orchestration adaptability across model sizes and domains.",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.24687",
+      "pdf_url": "https://arxiv.org/pdf/2612.24687",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Very relevant because it is an RL paper on training generalizable LLM agents under multiple orchestrations, closely aligned with the reading-club themes around agent RL, evaluation, and generalization."
+    },
+    {
+      "arxiv_id": "2612.23605",
+      "title": "An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL",
+      "authors": [
+        "Siddharth Gadepalli",
+        "Lan Dinh",
+        "Arnav Mahajan"
+      ],
+      "abstract": "Studies have shown that under certain conditions, reinforcement learning based fine-tuning of LLMs with a myopic reward policy can incentivize an LLM to reward hack. A detection probe can be trained to recognize dishonest internal activation drifts, which can then be used to harness the training process. However, a probe applies a penalty based on what it learned from its training examples, making the training source consequential in enforcement. We explore the efficacy of linear and structural probes in a comprehensive suite of GRPO-based RL fine-tuning experiments in the MBPP-Honeypot environment, crossing model family, probe type, placement site, training dataset, and placement depth. Probes were trained on specific datasets and then applied to the reward policy as static hack-detector penalties during fine-tuning. In a 144-run sweep, the 48 runs with probes fitted to the target policy's unprobed task rollouts reached 200 steps with final hack rates of 9.1%-38.5% (these probes are both in-domain and on-policy; this design cannot separate the two), while 50 of the 96 runs using general reward-hacking and diverse deception text broke (47 ended early; 3 reached 200 steps with final hack rates of 63%-77%). For probes trained on off-domain data, the outcome depended on the model and, for reward-hacking-text probes on the Qwen models, on the probe site. Probe training data and the model being fine-tuned accounted for the majority of the differences between runs in which reward hacking was suppressed and runs in which it was not. The structural probe did not suppress reward hacking more frequently than the simple probe; when both failed, the structural probe usually failed later, though not significantly so. Probe design is task specific and requires experimentation and curation.",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.23605",
+      "pdf_url": "https://arxiv.org/pdf/2612.23605",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling RL reading club and possible eval directions because it studies reward hacking detection in RL fine-tuning and directly probes internal monitoring methods for agentic failures."
+    },
+    {
+      "arxiv_id": "2612.24269",
+      "title": "Dream Exploitation in World-Model Controllers: A Controlled Study of Recurrent and Continuous-Time Memories on CarRacing",
+      "authors": [
+        "Arpit Khandelwal"
+      ],
+      "abstract": "A controller trained entirely inside a learned world model (a \"dream\") can exploit the model's errors and then fail in the real environment. We measure this on CarRacing, where we are not aware of a published baseline for dream-only controller training: the original World Models work trained its CarRacing controller in the real environment and used dream training only for VizDoom. We build a reproducible pipeline (a convolutional VAE, an LSTM mixture-density memory, a calibrated tile-reward head and a CMA-ES controller trained fully in the dream) and evaluate every controller in the real environment with paired seeds. Our findings are as follows. First, controllers trained only in the dream clearly beat constant and random policies at every sampling temperature we tried. Second, on matched start states the dream over-predicts tile pickups by a factor of 1.3 to 2.3, and the inflation is smallest at the highest temperature. Third, among the 12 controllers trained without any penalty, the virtual (dream) score showed no detectable rank correlation with real return. Fourth, disagreement among three LSTM ensemble members tracks the true latent error (Spearman 0.27 to 0.36 overall) and rises more along dreams of optimized controllers than along recorded actions, but using it as a penalty did not reliably improve real return in any of six settings we tried (three were significantly worse). Fifth, at matched parameter budgets an ODE-RNN and a Neural CDE memory did not improve on the LSTM, and the CDE's solver effort tracked latent step size, not events. Most comparisons use two or three seeds and one environment, so we present the results as a careful small-scale study, including its negative findings.",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.24269",
+      "pdf_url": "https://arxiv.org/pdf/2612.24269",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Directly relevant to the world-model/simulation-heavy RL reading-club interests because it studies dream exploitation in learned world-model controllers and compares memory architectures."
+    },
+    {
+      "arxiv_id": "2612.23441",
+      "title": "Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards",
+      "authors": [
+        "Dhanashree Lele"
+      ],
+      "abstract": "Reinforcement learning with verifiable rewards improves the mathematical reasoning of language models, but a reward that only checks whether the final answer is correct gives the model no reason to keep its reasoning short, even though longer reasoning costs more to run. A natural fix is to subtract a length penalty from the reward. In this work we study whether such a penalty makes reasoning shorter without hurting accuracy, and whether it matters which answers are penalized. We train Qwen2.5-0.5B-Instruct with Group Relative Policy Optimization (GRPO) on GSM8K under three rewards that differ only in their length term. The first has no length penalty, the second penalizes every answer, and the third penalizes only correct answers. On 500 GSM8K test problems that were never used in training, the model trained with the penalty on correct answers produced 26% fewer output tokens than the model trained without a penalty (137 vs. 185), and its accuracy was similar (43.4% vs. 42.0% under our predefined strict scoring, and 44.2% vs. 43.8% under lenient scoring). The penalty on every answer failed. Within the first ten training steps the mean completion length fell from 191 to 6 tokens, and the final model averaged only 3 tokens on the test set with no reasoning at all. It never recovered during the observed run, and its reward kept rising while its lenient accuracy fell from 37.2% for the untrained model to 3.0%. The training logs are consistent with a simple explanation based on how GRPO compares samples within a group. Early in training the correctness reward was zero for every sample, so the length term was the only part of the reward that varied. We also find that the measured gain of GRPO over the untrained model depends strongly on answer formatting, since it is 42 points under strict scoring but only 6.6 points under lenient scoring.",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.23441",
+      "pdf_url": "https://arxiv.org/pdf/2612.23441",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Directly relevant to current RL-for-LLMs interests because it analyzes reward shaping, token efficiency, and collapse risks in GRPO under sparse verifiable rewards."
+    },
+    {
+      "arxiv_id": "2612.23508",
+      "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+      "authors": [
+        "Sirui Chen",
+        "Yutian Chen",
+        "Yuting Luo",
+        "Yu Wang",
+        "Beier Zhu",
+        "Hanwang Zhang",
+        "Shengjie Zhao",
+        "Chaochao Lu"
+      ],
+      "abstract": "Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be interrupted by a timeout, malformed response, or inconsistent content. Existing tool-use training methods primarily improve general tool-use capabilities under reliable responses, leaving recovery from such interruptions underexplored. To address this gap, we introduce an operational taxonomy of tool-response interruptions comprising runtime execution, response integrity, and content consistency. Building on this taxonomy, we propose TRIAL, an interruption-aware reinforcement learning (RL) framework that jointly learns recovery from controlled tool-response interruptions and tool use from clean trajectories. Experiments across three model scales on five benchmarks spanning general tool use and recovery from tool-side perturbations show that TRIAL achieves higher average performance than the corresponding base and GRPO baselines. In the recovery-focused evaluation, TRIAL also recovers more often from perturbations and incurs lower additional interaction costs than both baselines. Across seven out-of-domain benchmarks, the TRIAL-trained models also retain general-task performance.",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.23508",
+      "pdf_url": "https://arxiv.org/pdf/2612.23508",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strong fit for agentic LLM research since it focuses on training agents to recover from tool-response interruptions, a practical robustness problem in tool-using agents."
+    },
+    {
+      "arxiv_id": "2612.24280",
+      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+      "authors": [
+        "Enhao Huang",
+        "Nanjun Zhou",
+        "Yiming Li",
+        "Mengze Hong",
+        "Benying Tan",
+        "Zhan Qin",
+        "Kui Ren"
+      ],
+      "abstract": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the decision as truth discovery over the agents' messages, we trace the failure to echo, a dependence among sources that the system creates itself: agents spend their messages on what recipients already hold, and each added agent repeats every shared fact once more, so shared facts gain weight as the system grows; scripted confederates confirm that repeating shared facts lowers accuracy while repeating a hidden fact raises it. Existing remedies decide what to say from the sender's side, without seeing who holds what. We introduce a back-channel that makes holdings visible, so that each fact reaches the decision once: agents broadcast 8-byte fingerprints of their facts and relay only what some recipient lacks. It needs no training and plugs into any protocol, textual or latent. Across four models, it raises accuracy from 30.0% to 93.8% with Gemma, above all ten baselines, and from 20.7% to 96.6% with Qwen3.6-Plus, using fewer tokens; with 17 Gemma agents, it stays above 91% while the default falls to 10.2%. The trap and the remedy carry over to orchestrator-worker systems, latent communication and real web documents. Code and data are available at https://github.com/EonHao/AgentEcho.",
+      "categories": [
+        "cs.CL",
+        "cs.MA"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.24280",
+      "pdf_url": "https://arxiv.org/pdf/2612.24280",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to the reading-club and agent research threads because it studies failure modes in LLM multi-agent systems and analyzes information aggregation dynamics when agents hold partially unique evidence."
+    },
+    {
+      "arxiv_id": "2612.23085",
+      "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
+      "authors": [
+        "Deepak Babu Piskala"
+      ],
+      "abstract": "Most language-model reasoning methods have the model write. We ask how far a frozen 4B decision model, which returns only a calibrated distribution over caller-supplied options and generates no text, can solve multi-step constraint problems. A symbolic controller owns the state, schedules queries, and locks and erases answers, but never checks a constraint or removes an option; every judgment comes from the model. It does restate the digits each Sudoku unit contains, and much of the gain depends on these unit lists. Per-solve calibration removes a label prior, and confidence-ordered decoding, masked diffusion's adaptive unmasking schedule, locks the surest answers and re-asks. On 60 held-out 9$\\times$9 puzzles this solves 15/60 (95% CI 16-37%), while one-shot prediction and Qwen3-4B reasoning under a 16k-token budget, which most of its chains exhaust, solve none. The model made no errors on locked cells whose digit can be read off the unit lists (683/683) and was right on 53% of unforced ones. Supervised readout heads raise solves to 23/60. On ZebraLogic the procedure more than doubles one-shot solves (27/200 to 61/200), but Qwen3-4B with thinking solves more on 50 puzzles (33/50 vs. 15/50).",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.23085",
+      "pdf_url": "https://arxiv.org/pdf/2612.23085",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to the reading-club and paper-reading themes around reasoning with structured controllers, since it studies non-generative decision models paired with symbolic control for multi-step constraint solving."
+    },
+    {
+      "arxiv_id": "2612.23406",
+      "title": "PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents",
+      "authors": [
+        "Lama Moukheiber"
+      ],
+      "abstract": "Code-reasoning agents trained from rollouts rely on verifiers, such as expert annotation, hand-written unit tests, or learned reward models, each of which needs human effort for every new domain. However, in domains governed by closed-form physical laws, whether the laws themselves can serve as automatic verifiers remains unclear. We propose PhysAgentGym, an agentic code-execution gym for classical mechanics of point masses, in which a language model writes a Python program that simulates a physics scenario and a rule-based verifier compiles natural-language standards into checks on the emitted trajectory. The scores are annotation-free, since physical laws supply the ground truth and neither the agent nor the verifier reads the exact solution, and an audit against these withheld solutions shows that every highly scored test trajectory from Claude Sonnet 4.5, Claude Opus 4.8, GPT-5, and our trained 7B model matches its exact solution. Fine-tuning Qwen2.5-Coder on Claude Sonnet 4.5 rollouts selected by the verifier brings the 7B model statistically on par with Sonnet 4.5 and GPT-5. It matches Sonnet 4.5 on held-out Circular Motion and comes close on held-out Damping, a phenomenon absent from training. Frontier models already reach the highest score the verifier gives in practice, but on harder composite tasks with drag, orbits, and driven and coupled oscillators, where the exact solution earns nearly the full score, the verifier separates correct from wrong physics and Claude Opus 4.8 scores measurably above Sonnet 4.5.",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.23406",
+      "pdf_url": "https://arxiv.org/pdf/2612.23406",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strong fit for the autoscaling RL reading club and agent-training interests because it proposes environment/verifier design for training code-reasoning agents using physical-law rewards."
+    },
+    {
+      "arxiv_id": "2612.23799",
+      "title": "In-Context Skill Libraries (ICSL): A Framework Study for Training-Free Skill Learning from Raw Experiences",
+      "authors": [
+        "Avishek Biswas",
+        "Lukas Judith",
+        "Suraj Narayanan Sasikumar"
+      ],
+      "abstract": "A well-written agent skill is a self-contained instruction indicating what the ideal action(s) should be given a particular environment state. We propose ICSL (In-Context Skill Libraries), a framework for extracting skill libraries from raw agent rollouts without updating any model weights. Each skill is written in prose for the actor to consult in its prompt: it names a situation, gives an action for it, and carries a lesson about how useful that action is. ICSL constructs these skills from the agent's own successful and failed attempts, reducing the considerable human effort of writing and revising them by hand. We study two skill extractors, namely HT-ICSL (Hierarchical Trajectory ICSL) and RLM-ICSL (Recursive Language Model ICSL). HT-ICSL annotates steps, distills skills from each episode, and aggregates them into a list, whereas RLM-ICSL places the raw rollouts in a Python REPL and lets the model choose what to inspect and how to manage its context before producing candidate skills. Both HT-ICSL and RLM-ICSL produce libraries that outperform the no-skills baselines on TextCraft and ALFWorld; the best skills placed directly in the actor's prompt improve task success by 0.104 on TextCraft and 0.260 on ALFWorld. On HotPotQA, the best library scores 0.825 answer F1, compared with 0.828 without skills. We compare both extractors against two concurrent training-free methods: across the three environments, under both full-library prompting and catalog-based lookup, the stronger ICSL variant leads in five of the six comparisons and ties in the sixth.",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.23799",
+      "pdf_url": "https://arxiv.org/pdf/2612.23799",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strong match for your interest in skills and raw-experience-derived agent improvement, as it builds in-context skill libraries without finetuning and studies training-free skill learning."
+    },
+    {
+      "arxiv_id": "2612.24328",
+      "title": "The Fidelity-Resolution Principle: When Fine-Grained Credit Helps or Hurts Reinforcement Learning",
+      "authors": [
+        "Giuseppe Ettorre",
+        "Cosimo Galeone",
+        "Anna Ettorre",
+        "Minsu Park",
+        "Daniele Ligorio"
+      ],
+      "abstract": "Reinforcement learning for reasoning models and agents increasingly assigns credit at fine temporal resolutions, assuming denser feedback accelerates learning. We show that this advantage depends on the fidelity of the value estimator at the resolution of credit assignment, and that no universal accuracy threshold determines when finer credit helps: errors with identical correlations to true transition values can have different structures, and the structure decides whether it helps.   In controlled MDPs, the advantage of localized credit reverses as transition-value fidelity $\\rho_{\\Delta V}$ decreases; at $\\rho_{\\Delta V}=0.05$ it is significantly worse than critic-free outcome-level training in all eight environments. Two properties of the error, not captured by correlation, govern this reversal. Persistence: errors fixed throughout training do not average away and can bias the gradient. Structure: errors shared across states the estimator treats alike nearly double the fidelity fine-grained credit needs to pay off ($\\rho_{\\Delta V}\\approx0.39$ to $0.77$). Using the GAE parameter $\\lambda$ as the resolution dial, the optimal $\\lambda$ shifts toward coarser credit as fidelity decreases in all eight environments; below the crossover, even coarse credit fails to beat critic-free training.   On mathematical reasoning, a learned critic with state-value correlation 0.52 reaches a transition-value correlation of only 0.106 (95% CI [-0.004, 0.213]), a point estimate below the crossover range. Broad Monte Carlo branching needs 3.2-29.7 times as many interactions as critic-free training to reach the same performance in stochastic tabular worlds.   Credit resolution should not exceed the fidelity the estimator can support at that resolution. The admissible resolution depends not on accuracy alone, but on the structure and persistence of the error and on the method it is compared against.",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.24328",
+      "pdf_url": "https://arxiv.org/pdf/2612.24328",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strong fit for the RL reading-club themes since it analyzes when fine-grained credit assignment helps or hurts reinforcement learning, a core issue for agent and reasoning-model training."
+    },
+    {
+      "arxiv_id": "2612.23433",
+      "title": "Semi-Privileged Critics for Real-World RL",
+      "authors": [
+        "Himanshu Gaurav Singh",
+        "Fazal Mittu",
+        "Pieter Abbeel",
+        "Jitendra Malik",
+        "Angjoo Kanazawa",
+        "Abhishek Gupta"
+      ],
+      "abstract": "We introduce RL with Semi-Privileged Critics (SPC), which uses a frontier Vision-Language Model not only to assign intermediate rewards, but also to supply asymmetric state conditioning for critic learning in real-world off-policy reinforcement learning. SPC proposes to use frontier VLMs to extract two signals for the critic: (i) binary intermediate rewards upon verified subtask completions, and (ii) text-based high-level state attributes relevant to task-progress that are appended exclusively to the critic input. Intermediate rewards simplify credit assignment by shortening the horizons over which TD learning must bootstrap, while the state attributes simplify value estimation by supplying features that the critic would, otherwise, have to learn in latent space by predicting TD targets from raw observations. We find that this semi-privileged information substantially improves real-world RL. Across a suite of long-horizon, contact-rich manipulation tasks: including loading dishes into a dishrack, extracting credit cards from thin card holders, installing phones into protective cases, cleaning up a table, and unscrewing bottle caps, SPC improves success rates and increases execution throughput by 2.64x on average. Additional details and videos can be found at https://spc-rl.github.io",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.23433",
+      "pdf_url": "https://arxiv.org/pdf/2612.23433",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to the Vibrant Labs autoscaling RL reading club because it presents a new real-world RL method using semi-privileged critics and VLM-derived rewards/state signals."
+    },
+    {
+      "arxiv_id": "2612.23691",
+      "title": "CA-VAL: Can Language Models Themselves Provide Reliable Step-Level Credit Assignment Signals?",
+      "authors": [
+        "Yingguo Gao",
+        "Zhitong Dong",
+        "Jicai Pan",
+        "Jingting Ding",
+        "Jinjie Gu"
+      ],
+      "abstract": "While reinforcement learning with verifiable rewards (RLVR) has achieved remarkable success in language model reasoning, it still lacks fine-grained credit assignment. To bridge this gap, recent methods extract self-derived credit signals directly from the policy itself, such as token entropy, on-policy self-distillation (OPSD), and answer-belief probes, as training-free proxies for token- or step-level credit. Yet can signals derived from the model itself genuinely provide reliable credit assignment? To investigate this question, we introduce \\textsc{CA-VAL}, a benchmark for systematically evaluating self-derived credit signals at the step level. \\textsc{CA-VAL} evaluates each signal along two complementary axes: (i) whether it faithfully captures a step's oracle advantage (its contribution to final-answer success, estimated via independent Monte Carlo rollouts), and (ii) whether it identifies mathematically erroneous reasoning steps. Across $\\sim$3,000 candidate steps from $\\sim$200 math problems and two models, existing self-derived signals struggle on both fronts. On our primary OLMo-3-7B common evaluation set, even the best signal reaches a within-prefix correlation of only $0.246$ with the Monte Carlo advantage estimate and at most $54.5\\%$ balanced accuracy at predicting advantage direction, while specialized credit signals do no better than plain likelihood at catching erroneous steps. Taken together, our findings suggest that the empirical gains of such methods may stem from mechanisms other than accurate credit assignment.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.23691",
+      "pdf_url": "https://arxiv.org/pdf/2612.23691",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to the RL reading-club and possible eval directions because it focuses on step-level credit assignment signals for language-model reinforcement learning."
+    },
+    {
+      "arxiv_id": "2612.23740",
+      "title": "Controlling False Discoveries via Auditing Scientific Agents",
+      "authors": [
+        "Ziang Liu",
+        "Ryan Ye",
+        "Yuan Sui",
+        "Lauren Hyoseo Yoon",
+        "Adriane Otopalik",
+        "Yisong Yue",
+        "Kristin Branson",
+        "Jennifer J. Sun"
+      ],
+      "abstract": "Scientific discovery agents can test hundreds of hypotheses on a single dataset, but the same agent typically decides what to report. We evaluate five agent systems in synthetic and semi-synthetic environments with known ground truth. Although the agents find many true candidates, 18-66% of their reported claims are false. To control false discoveries, we introduce Audited Discovery, an agent-agnostic protocol that separates exploration from reporting. The agent explores one portion of the data and registers candidate claims for an audit. The audit tests these candidates on data withheld from exploration and selects claims to report under false discovery rate (FDR) control. Across all five agents, auditing reduces observed FDR to at most 1.3%. Auditing also improves the reliability-yield frontier. At a matched observed FDR, it reports more true discoveries than correction on the exploration data or the agents' own reporting, partly by recovering true claims the agents omitted. Compared with the agents' own reports without FDR control, the audit reports 63% more true discoveries for one agent but 5.5-35% fewer for the other four. On real neuroscience data, blinded experts judge claims selected by the audit more credible than claims passing only an individual holdout test. Together, these results support audited discovery as a way to scale exploration while keeping reported discoveries reliable.",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-16T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.23740",
+      "pdf_url": "https://arxiv.org/pdf/2612.23740",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strong match for agent-evaluation interests since it audits scientific agents for false discoveries and proposes a principled framework for controlling agent reliability."
+    }
+  ]
+}
