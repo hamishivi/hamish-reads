@@ -1,0 +1,595 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:22:28.978970+00:00",
+  "author_papers": [
+    {
+      "arxiv_id": "2612.36543",
+      "title": "Overview of the FinReason Cup 2026 Task 1: Verifiable Financial Chain Reasoning",
+      "authors": [
+        "Zhuohan Xie (Steve)",
+        "Yan Wang (Steve)",
+        "Yuechen Jiang (Steve)",
+        "Xueqing Peng (Steve)",
+        "Lingfei Qian (Steve)",
+        "Yupeng Cao (Steve)",
+        "Yankai Chen (Steve)",
+        "Xue (Steve)",
+        "Liu",
+        "Preslav Nakov"
+      ],
+      "abstract": "FinReason Cup 2026 Task 1 evaluates whether systems can answer financial questions and compute the intermediate quantities needed for their answers. Each question supplies the financial facts and specifies the results to submit. We use FinChain problems covering 58 topics in 12 domains and compute the expected results with their template programs. We release 2,900 training questions and 290 development questions with answers and use another 580 for the development leaderboard. Of the 928 test questions, the public group contains 580 with new inputs for templates covered in public labeled training. The hidden group contains 348 from template families absent from that training. Across 27 participant entries, the median combined scores are 99.23% for final answers and 98.87% for reasoning steps, with 24 entries scoring at least 95% on both. Scoring each step separately reveals errors even when the final answer is correct. The Standard baseline, for example, answers 347 of the 348 hidden questions correctly and misses at least one intermediate result on 12 of those questions. For the hidden group, 15 entries score lower on final answers and 12 score higher than they do for the public group. In 22 working notes, the participating teams describe testing formulas against financial rules, comparing independent implementations, and varying inputs to see where formulas that agree on labeled examples give different results.",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36543",
+      "pdf_url": "https://arxiv.org/pdf/2612.36543",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.37620",
+      "title": "Quality- and Difficulty-Aware Data Selection for Multilingual Extraction",
+      "authors": [
+        "Duong Minh Le",
+        "Wei Xu",
+        "Alan Ritter"
+      ],
+      "abstract": "Training on translated data is widely used to improve multilingual capabilities, particularly for low-resource languages. However, translated data can contain noise, making effective data selection crucial. While data quality can help identify noisy instances, it does not indicate how informative an instance is for learning. We therefore propose selecting translated data by jointly considering data quality and example difficulty. We study this approach in extraction tasks, where predictions are made over words or phrases and must be precisely grounded in the input text. Such tasks pose a particular challenge for translation: label annotations may become invalid after translation even when sentence-level translation quality is high. We find that standard machine translation metrics fail to capture such errors, motivating the use of label transfer accuracy, which we assess using an LLM-as-a-judge. We evaluate our selection strategies by fine-tuning an LLM on English extraction tasks and their translations into 20 languages. Our results show that selection based on quality alone generally outperforms random selection, while additionally prioritizing high-quality instances within a target difficulty range yields further improvements on 8 evaluation datasets. Finally, fine-tuning on translated data remains beneficial even for LLMs with strong multilingual capabilities, outperforming few-shot prompting on 6 of 8 datasets.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.37620",
+      "pdf_url": "https://arxiv.org/pdf/2612.37620",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.37335",
+      "title": "Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic Design",
+      "authors": [
+        "Jiawei Xu",
+        "Zhuo-Yong Huang",
+        "Feng-Feng Wei",
+        "Wei-Neng Chen"
+      ],
+      "abstract": "Automatic Heuristic Design (AHD) uses large language models (LLMs) to construct heuristics for complex optimization problems. Existing LLM adaptation methods largely learn from the immediate performance of generated heuristics, overlooking the longer-term evolutionary potential revealed by their descendants. Search trees naturally preserve parent--descendant relationships and the outcomes of subsequent exploration, providing preference supervision. We propose an evolutionary-potential-aware iterative preference learning framework for LLM-based AHD that converts this information into search-feedback signals. After each MCTS expansion, newly observed descendants update the Evolutionary Potential Score (EPS) of their ancestors; pairwise order reversals in local rankings then yield search-feedback preference pairs. These pairs encode future search value and complement adjacent on-policy preferences for the immediate quality of newly generated candidates. We use both signals to fine-tune a local LLM through direct preference optimization. The updated LLM subsequently guides MCTS exploration, closing the iterative search--learning loop. With shared operator weights and a quantized 7B model, MCTS-EPPL achieves the best LLM-based AHD result in eight of nine ACO task--scale settings and converges rapidly across all four tasks. Code is available at https://github.com/xu-0502/MCTS-EPPL.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.37335",
+      "pdf_url": "https://arxiv.org/pdf/2612.37335",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.37536",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "authors": [
+        "Heng You",
+        "Jinyi Liu",
+        "Haoran Li",
+        "Yuanliang Zhu",
+        "Hao Wei",
+        "Xiaoyong Chen",
+        "Qiyu Wu",
+        "Dong Li",
+        "Yan Zheng",
+        "Jianye Hao"
+      ],
+      "abstract": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.37536",
+      "pdf_url": "https://arxiv.org/pdf/2612.37536",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.35720",
+      "title": "RateAD: Supporting Audio Description Quality Control through Structured Review",
+      "authors": [
+        "Lana Do (Alan)",
+        "Shasta Ihorn (Alan)",
+        "Charity M. Pitcher-Cooper (Alan)",
+        "Gio Jung (Alan)",
+        "Andrew Scott (Alan)",
+        "Hao (Alan)",
+        "Wang",
+        "Alexander Mario Blum",
+        "Mina Park",
+        "Vassilis Athitsos",
+        "Ilmi Yoon"
+      ],
+      "abstract": "Audio description (AD) makes video accessible to blind and low-vision audiences, but AD produced outside professional settings lacks quality control (QC) to locate and characterize issues. We introduce RateAD, a review instrument that lets reviewers flag problems at timestamps, assign categories informed by guidelines and expert consultation, and collect comprehension and enjoyment ratings. We tested RateAD on ten videos with AD from four approaches: two AI methods, AI descriptions revised by one human, and descriptions written by trained describers. We included 23 human raters (blind audience reviewers, blind QC specialists, and sighted accessibility experts) and ten vision--language models (VLMs). Human raters showed consistent flag-count rankings, and higher counts corresponded to lower comprehension and enjoyment. Several VLMs aligned with human consensus rankings; their evaluations identified issues humans missed but also raised incorrect concerns. These results show how RateAD can support structured human and VLM review while keeping judgments open to inspection.",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.35720",
+      "pdf_url": "https://arxiv.org/pdf/2612.35720",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.36000",
+      "title": "Residual Stream Expansion in Practice: Costs, Trade-offs, and Embedding Skip Connections",
+      "authors": [
+        "Natalie Abreu",
+        "Artidoro Pagnoni",
+        "Maryam Fazel-Zarandi",
+        "Mike Lewis",
+        "Shruti Bhosale",
+        "Sujan Gonugondla",
+        "Shashank Rajput"
+      ],
+      "abstract": "Recent methods such as Hyper-Connections, Attention Residuals, and Gated Residuals expand the transformer residual stream with additional capacity or explicit access to earlier layers and improve model quality. However, they add memory, memory-traffic, or compute overhead that grows with the added capacity, and keeping it low often requires substantial kernel and infrastructure engineering. We compare mHC, Block AttnRes, and Gated Residuals under a common setup, scaling models from 300M to 6B parameters, and discuss the practical trade-offs of each. In addition, we study Embedding Skip Connections (ESC), which add the normalized token embedding to every layer through one learned scalar per layer, motivated by the observation in each of the original papers that the learned connections make substantial use of the token embedding or early-layer outputs. ESC takes a few lines of code and adds negligible overhead, and on its own matches the baseline with about 11% fewer training FLOPs. It also lets residual stream expansion reach the same quality at lower computational cost: two-stream mHC with ESC matches four-stream mHC with about half the step-time overhead and 40% less memory overhead, and can similarly be composed with Gated and Attention Residuals respectively.",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36000",
+      "pdf_url": "https://arxiv.org/pdf/2612.36000",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    }
+  ],
+  "ranked_papers": [
+    {
+      "arxiv_id": "2612.35738",
+      "title": "Are We Done with Multi-Hop RAG? An Evidence-Ladder Audit of Five QA Benchmarks",
+      "authors": [
+        "Anjishnu Kumar",
+        "Rahul Atul Bhope",
+        "Piyush Behre",
+        "Omar Zia Khan",
+        "Ankur Gupta"
+      ],
+      "abstract": "A benchmark measures retrieval only if better retrieval changes its score. We test this for the five QA benchmarks used to evaluate HippoRAG 2 and later multi-hop RAG systems, using an evidence ladder that holds the reader fixed and varies only its evidence, from none through dense retrieval and the strongest pipeline we could build to gold passages. We find that most questions no longer measure retrieval quality. On three benchmarks, the strongest pipeline improves on dense retrieval by at most 3.5 F1 for two reader families, and HippoRAG 2 is indistinguishable from its own dense retriever. Questions that explicitly name every entity they need as evidence show no detectable gain from stronger retrieval. Substantial headroom remains for only one structure of question: serial chains in which two or more hops are unnamed and cannot be shortcut from the question, or in which the question implies a relation it does not state. Most published gaps between leading systems on the saturated benchmarks are too small for 1,000-question test sets to detect reliably. Future benchmarks will therefore need to become challenge sets built around this structure, and comparisons between systems will need to weigh dimensions beyond accuracy, such as compute cost and latency.",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.35738",
+      "pdf_url": "https://arxiv.org/pdf/2612.35738",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling/RL reading club and paper-reading list because it audits whether multi-hop RAG benchmarks truly measure retrieval gains, directly informing evaluation methodology for LLM systems."
+    },
+    {
+      "arxiv_id": "2612.37602",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "authors": [
+        "Wangyu Feng",
+        "Ziyu Chen",
+        "Zheyuan Yang",
+        "Caiyu Qu",
+        "Justice Ou",
+        "Arman Cohan",
+        "Yilun Zhao"
+      ],
+      "abstract": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent's hypothesis predicts held-out tests and the agent's own experiments support it. Our evaluation of 20 models highlights a significant performance gap between the best proprietary and open-weight models. An attempt is complete when the agent grounds every alien law and claims no change that the laboratory does not have. GPT-6.3-Astra completes 80.2% of instances, while the best open-weight model (i.e., DeepSeek-V4.1-Flash-1214) completes 14.7%. Error analysis and control experiments show that open-weight models often misread their images and claim changes that the laboratory does not have. Test-time scaling shows that more reasoning effort helps every model we test. These findings offer insights for developing AI scientists that discover new laws through their own experiments.",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.37602",
+      "pdf_url": "https://arxiv.org/pdf/2612.37602",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Extremely relevant to the reading-club interest in simulation-based task generation and agent evaluation, since it presents a benchmark for discovering scientific laws through experimentation in simulated labs."
+    },
+    {
+      "arxiv_id": "2612.35807",
+      "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+      "authors": [
+        "Michael Glass",
+        "Shankar Subramanian",
+        "Gaetano Rossiello",
+        "Kavitha Srinivas",
+        "Michael Katz"
+      ],
+      "abstract": "How can we tell whether a method that assigns credit to the individual steps of an agent trajectory is assigning it correctly? Credit assignment is central to reinforcement learning for LLM agents, yet the credit signals in use, from LLM judges to outcome-conditioned likelihood ratios, are validated only indirectly through downstream task success. We construct counterfactual ground truth for real tool-using agents: a recorded trajectory is replayed at the boundary between the agent harness and the language model, branched after a chosen step, and continued live by the same policy, so the empirical success rate of the continuations estimates the value of the state after that step and the difference between consecutive steps estimates the advantage of the action taken. We release CreditBench, a component-level evaluation of credit assignment methods. It comprises 980 trajectories over three benchmarks of data analysis, data-lake question answering and spreadsheet manipulation, with value, advantage and cost labels on 2,589 steps and confidence intervals. We evaluate twelve credit assigners, including nine LLM judges, and compare the resulting method ranking with the ranking induced by the human step-correctness labels of AgentProcessBench. Given the outcome, the best judges recover the sign of a decisive step's advantage on 77-79% of the steps they commit to and locate the step that decided the run in 39% of trajectories, but no judge recovers the size of an advantage, and without the outcome sign accuracy falls to chance for most judges. Human correctness labels rank the judges like our attribution metrics (Kendall 0.6) and unlike our sign-accuracy metric (0.06). Human labels are a fair proxy for choosing a culprit finder and a poor one for choosing a training signal.",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.35807",
+      "pdf_url": "https://arxiv.org/pdf/2612.35807",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling/RL reading-club interests because it directly studies credit assignment in agent trajectories for RL-style LLM agents and proposes a way to evaluate such methods with counterfactual ground truth."
+    },
+    {
+      "arxiv_id": "2612.36303",
+      "title": "When Does the Harness Matter for LLM-Driven Discovery?",
+      "authors": [
+        "Furong Jia",
+        "Xinheng Ding",
+        "Chengrui Qu",
+        "Monica Agrawal",
+        "Akash Srivastava"
+      ],
+      "abstract": "LLM-driven discovery pairs a language model with a search harness that iteratively generates, executes, and evaluates candidate solutions. New harnesses are usually evaluated on different tasks, models, and budgets, making direct comparisons difficult. We compare eleven harnesses across five tasks in mathematical construction, GPU kernel optimization, and language-model training. The harnesses span search strategies, including independent sampling, greedy refinement, tree search, evolutionary search, and agent-directed search. We benchmark all harnesses with two model backbones and shared evaluators, comparing their performance under two budget dimensions: API cost and the number of evaluated candidates. Search harnesses outperform independent sampling in most settings, and choosing a harness often matters more than upgrading the model. However, the best-performing harness is a function of both the model and the budget dimension, which are underexplored factors in existing harness comparisons. At equal API cost, some harnesses propose nearly 20 times as many candidates as others, so switching the budget unit alters the top-ranked harness in half of the task-model combinations. Switching the model reverses the order of 41% of harness pairs and determines whether greedy refinement benefits from having a coding agent, rather than a fixed pipeline, run the loop. Moreover, harnesses with similar scores often reach them with different programs, and repeated runs of one harness follow different search paths. These results call for harness comparisons that span multiple models and budget dimensions and that examine the discovered programs.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36303",
+      "pdf_url": "https://arxiv.org/pdf/2612.36303",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant because it systematically studies LLM-driven discovery harnesses, closely matching interests in evaluation, agentic research workflows, and reading-club topics around agent systems."
+    },
+    {
+      "arxiv_id": "2612.36306",
+      "title": "Feedback Is Not a Free Lunch: The Exploration Cost of Auxiliary Information in Agentic Algorithm Discovery",
+      "authors": [
+        "Shuhan Zhang",
+        "Yiyang Lu",
+        "Lu Wang",
+        "Shuang Li",
+        "Chaoyun Zhang",
+        "Qingwei Lin",
+        "Hongyuan Zha"
+      ],
+      "abstract": "LLM agents discover algorithms by writing programs, testing them, and revising them based on the results. A test gives a score and can also report truthful details about a program's behavior. We call these extra details auxiliary feedback. They may suggest useful changes, but we find that even truthful feedback is not a free lunch. In a matched study of 15 algorithmic and engineering tasks, adding auxiliary feedback improves the best-found score on some tasks but lowers it on others. To understand these results, we examine the programs agents try in a data-center control task. For each of five models, the best run with sustained auxiliary feedback earns a lower score and tries fewer new ways of using information to choose control actions than the best run without the extra feedback. This pattern suggests an exploration cost of feedback: diagnostics may help an agent refine a promising idea while repeated reliance on them limits exploration of alternatives. A controlled auxiliary-guided Bayesian optimization setting illustrates how such a trade-off can arise. In this setting, the same truthful signal improves search under moderate guidance but can lead search to miss a better region under strong guidance; removing that guidance allows exploration to resume. Fixed-history agentic continuations further suggest that removing auxiliary diagnostics can improve subsequent discovery relative to retaining them. Together, these results suggest that feedback should help agents improve promising ideas while leaving room to explore alternatives.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36306",
+      "pdf_url": "https://arxiv.org/pdf/2612.36306",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant since it analyzes how auxiliary feedback affects exploration in agentic algorithm discovery, which is central to current interests in agent evaluation and discovery-style systems."
+    },
+    {
+      "arxiv_id": "2612.37544",
+      "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
+      "authors": [
+        "Ciem Cornelissen",
+        "David Vander Mijnsbrugge",
+        "Pieter Simoens"
+      ],
+      "abstract": "World models can plan towards goals a few steps away, but a goal far away requires knowing where to go over the whole distance and how to act along the way. Existing methods answer both by training additional models. We show that two components suffice. A diffusion planner, trained on observations without actions, proposes several paths to the goal, and a frozen world model turns them into actions through standard model predictive control. Combining the two is not trivial: the planner does not know the dynamics, and the actions can move the learned state in only a few directions at a time. We address this with two signals computed while acting. How much the planner's paths disagree tells the controller which parts of a path to follow closely. The world model tells which part of the gap to the path the actions can close within their limits, which sets how far ahead to aim and which path the system is on. On four simulated tasks with goals a full demonstration away and a DROID 3D robotic manipulation benchmark in Isaac Lab, the method reaches the highest average success, recovers from mid-episode perturbations, gains further from a better world model, and runs faster than searching over actions.",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.37544",
+      "pdf_url": "https://arxiv.org/pdf/2612.37544",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling RL/world-model reading club because it directly studies long-horizon goal reaching with a world model and planning-control decomposition."
+    },
+    {
+      "arxiv_id": "2612.37697",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "authors": [
+        "Xingjian Tian",
+        "Zhehan Tan",
+        "Hongyi Chen",
+        "Guohuan Xie",
+        "Haoqin Zhang",
+        "Xinhao Huang"
+      ],
+      "abstract": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame rendering (Vox2Pix). On closed-loop end-to-end benchmarks, VoxWM cuts long-horizon revisit LPIPS by 76%-81%, retains 100% of live structural edits after extended excursions, and improves off-screen dynamic evolution IoU by 3.4x-4.4x, with component benchmarks confirming strong evolution stability, coherent 3D completion, and drift-free rendering. These results highlight explicit external 3D state paired with modular neural operators as an effective, promising design for persistent, self-evolving world models.",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.37697",
+      "pdf_url": "https://arxiv.org/pdf/2612.37697",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Very relevant to the reading club's interest in simulations and world models, introducing a self-evolving voxel world model with explicit persistent state and dynamics."
+    },
+    {
+      "arxiv_id": "2612.36176",
+      "title": "Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents",
+      "authors": [
+        "Yike Shi",
+        "Lyuxin Xue",
+        "Jiangming Yang",
+        "Wei Wu",
+        "Hua Shen"
+      ],
+      "abstract": "Tool-calling benchmarks evaluate agents with LLM simulators that homogenize user behavior into uniformly cooperative dialogues and judge mainly by final outcomes. In practice, real users raise concerns, withhold approval, revise constraints, and request verification during dialogue. Agents degrade sharply under these shifts, so homogenized simulators mask real failures. Prior non-collaborative benchmarks test only fixed traits such as impatience rather than modeling how users react across turns. Meanwhile, final outcomes alone miss intermediate failures that degrade interaction quality. Grounded in real human-agent conversations, we formalize a six-dimensional user interaction state unifying dynamic user simulation and turn-level evaluation. Adding seven fixed-goal user dynamics to $\\tau^3$-bench reduces task success across five agents by 7.97-14.95 percentage points. Turn-level evaluation exposes an illusion of task success: 71.0-91.8% of successful dynamics runs contain at least one local failure, showing that final outcomes alone are insufficient. Finally, fine-tuning solely on homogenized ordinary dialogues does not reliably improve dynamic performance and can even degrade it. By contrast, supervised fine-tuning (SFT) on dynamics trajectories raises single-trial dynamics success ($pass^1$) by 6.49-8.80 points and reduces local failures by 23.5-33.9% (relative). A 4B model then surpasses a base 27B model and outperforms ordinary SFT even on ordinary tasks.",
+      "categories": [
+        "cs.CL",
+        "cs.HC"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36176",
+      "pdf_url": "https://arxiv.org/pdf/2612.36176",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant because it directly targets evaluation and training of tool-calling agents under more realistic human user dynamics rather than simplistic simulators."
+    },
+    {
+      "arxiv_id": "2612.36261",
+      "title": "RLPgR: Reinforcement Learning from Dependency-Aware Progress Rewards",
+      "authors": [
+        "Shaofan Liu",
+        "Tingyi Yang",
+        "Shihan Dou",
+        "Zhiheng Xi",
+        "Junlin Shang",
+        "Yuming Yang",
+        "Shaowen Wang",
+        "Jiayi Chen",
+        "Jiazheng Zhang",
+        "Guoqiang Zhang",
+        "Huaibing Xie",
+        "Pluto Zhou",
+        "Tao Gui",
+        "Qi Zhang",
+        "Xuanjing Huang"
+      ],
+      "abstract": "Group-relative policy optimization (GRPO) provides a stable recipe for outcome-based RL on language model reasoning, but its credit assignment is coarse: it broadcasts a single trajectory advantage to every token, regardless of how individual steps contribute to the outcome. We call this the uniform-broadcast failure mode and address it with RLPgR, a dependency-aware rescaling of the existing GRPO advantage. RLPgR parses each rollout into a Progress Dependency Graph (PDG), where each node groups a contiguous span of steps into a milestone-level unit with a locally validatable artifact, and directed edges connect a node to the artifacts it depends on. Using the PDG, RLPgR rescales the group-relative advantage by a small, bounded, sign-preserving factor at the node level. This preserves the outcome-governed rollout direction while each step's update better reflects its dependency role, avoiding the reward-hacking drift of densely shaped process rewards. To reduce PDG construction cost, we train an open Qwen3-8B progress annotator amortizing a one-time proprietary bootstrap. Across model families and sizes on five math reasoning benchmarks, RLPgR is competitive with strong outcome-RL and process-RL baselines. Three controlled studies (scaling-strength sensitivity, segment-level baselines, and PDG label perturbation) support the view that the gain comes from structured credit assignment rather than incidental tuning.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36261",
+      "pdf_url": "https://arxiv.org/pdf/2612.36261",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to the autoscaling RL reading club because it proposes a new reinforcement-learning reward shaping method for reasoning models with finer-grained credit assignment."
+    },
+    {
+      "arxiv_id": "2612.36549",
+      "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+      "authors": [
+        "Alexander Weers",
+        "Daniel Rueckert",
+        "Martin J. Menten"
+      ],
+      "abstract": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment. Cheaper alternatives to process reward models and Monte Carlo sampling use the likelihood of the correct answer as a prefix-level signal, but this likelihood also reflects spurious context and answer syntax rather than reasoning progress alone. We introduce the correct-incorrect prefix score (CIPS), which uses the likelihood of plausible incorrect answers from the same rollout group as a control for these effects. A prefix counts as progress only if it raises the likelihood of correct answers relative to incorrect ones. We show that CIPS is robust to spurious prefix content, retains the prompt-difficulty information of the group-mean baseline, and additionally distinguishes rollouts within a group and along the reasoning trace. Used as a prefix-dependent baseline in place of the group mean, CIPS requires neither a learned reward model nor additional rollouts. For many model scales, two model families, and multiple reasoning tasks, CIPS consistently outperforms outcome-only training and prior dense-credit methods. Additionally, with essentially unchanged step time, it reaches the final performance of Dr. GRPO with about 25% shorter training time. The code is available at https://github.com/aweers/cips.",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36549",
+      "pdf_url": "https://arxiv.org/pdf/2612.36549",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Very relevant to the autoscaling RL reading club notes since it proposes a baseline for RL with verifiable rewards, directly matching the RLVR/eval theme."
+    },
+    {
+      "arxiv_id": "2612.36112",
+      "title": "Does Reinforcement-Learned Reasoning Make LLM Rerankers Generalise? A Reproducibility Study of Rank-R1",
+      "authors": [
+        "Anpu Li",
+        "Wenlan Wei",
+        "Wenhe Li"
+      ],
+      "abstract": "Rank-R1 trains Setwise LLM rerankers with Group Relative Policy Optimization (GRPO) so that they reason before selecting the most relevant document. Its authors report that GRPO training matches supervised fine-tuning (SFT) in-domain with a fraction of the training data, and that it generalises better to reasoning-intensive retrieval, with a 14B model surpassing a GPT-4-based listwise reranker on BRIGHT. We replicate these experiments with the released code and checkpoints on a single 24 GB consumer GPU, examine sources of variation that the original study does not report (document order inside comparisons, code revisions, inference-server defaults, first-stage settings), and test whether the conclusions carry over to two benchmarks released after the original work: TEMPO (temporal reasoning) and RECOR (conversational reasoning). The GRPO-SFT comparisons behind both claims reproduce: in-domain, the released checkpoints are within .03 nDCG@10 of each other, and on BRIGHT the 14B GRPO model improves on SFT by .040 (reported: .038), although the original's own zero-shot results attribute only a third of this gap to RL training. Which of the two leads in-domain at 7B changes with the shuffle seed and between the two published versions of the paper; with 43 and 54 test queries, such differences remain unresolved even over ten seeds. On the new benchmarks, GRPO shows no advantage over SFT on temporal queries or on RECOR's new conversational domains; its advantage is confined to RECOR's BRIGHT-derived domains, where the SFT model falls below BM25 and often falls back to the first-shown document.",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36112",
+      "pdf_url": "https://arxiv.org/pdf/2612.36112",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Relevant because it studies reinforcement-learned reasoning for LLM reranking and generalization, which connects to current interests in eval directions and retrieval/reasoning papers."
+    },
+    {
+      "arxiv_id": "2612.36912",
+      "title": "Learning to Surpass: Training Tool-Using Agents with Anchored Feedback",
+      "authors": [
+        "John Gkountouras",
+        "Fengjun Wang",
+        "Angelantonio Castelli",
+        "Satendra Kumar"
+      ],
+      "abstract": "Training tool-using agents for planning is challenging when high-quality demonstrations exist only as final outcomes without the intermediate tool traces that produced them. A common response is to impute traces and apply imitation learning, but this approach is indirect and structurally limited to matching the reference rather than improving upon it. We propose anchored comparative feedback: rather than imitating a reference plan, we train agents to surpass it under a comparative LLM judge while satisfying hard constraints. The anchor provides a stable optimization target, and comparing two identically rendered plans neutralizes surface-level judge biases. On TripTailor, a tool-augmented travel planning benchmark, anchored GRPO achieves 80.1% final success rate compared to 43.7% for imitation learning on imputed traces, with gains on both constraint satisfaction and LLM-judged preference that persist across judge families, rubrics, and a held-out reward model. Gains generalize beyond TripTailor, with a fivefold improvement on the held-out TravelPlanner benchmark. These results suggest that anchored comparative feedback offers an effective approach for learning transferable tool-using planners from outcome-only supervision.",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36912",
+      "pdf_url": "https://arxiv.org/pdf/2612.36912",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to the autoscaling RL reading-club/agentic interests because it proposes a training method for tool-using planning agents that can improve beyond demonstrations using comparative feedback."
+    },
+    {
+      "arxiv_id": "2612.37372",
+      "title": "PANSci: Physics-Aware Neuro-Symbolic Program Synthesis for Computational Science",
+      "authors": [
+        "Vansh Sharma",
+        "Zheng Guo",
+        "Xinyu Wang",
+        "Venkat Raman"
+      ],
+      "abstract": "Scientific program synthesis requires translating physical descriptions into executable sequences of numerical operations. A substantial part of this process involves resolving implementation choices that are constrained by the physical quantities and computational procedures involved. Here we introduce PANSci, a physics-aware neuro-symbolic framework that combines language-model reasoning with type-directed symbolic search. The language model proposes a program structure and alternative implementations, while symbolic synthesis resolves physically compatible arguments, evaluates candidate programs and provides execution diagnostics for subsequent repair. Across five scientific domains, PANSci more than tripled the fraction of successful runs, from 22% to 68%, while reducing completion-token expenditure per accepted program by 89\\% under a common token budget. Across seven combustion calculations and three language models, PANSci maintained similar aggregate acceptance rates while reducing completion-token expenditure by 71-74% under the tested budgets. Reconstructing the candidate spaces revealed that 14 of 17 unsuccessful searches exhausted all available implementations. Furthermore, in 57% of successful runs involving multiple candidate executions, the first numerical result already satisfied all reference tests. These findings demonstrate that physical constraints and symbolic enumeration can substantially improve the efficiency of scientific program synthesis, even when numerical errors provide little guidance towards a correct implementation.",
+      "categories": [
+        "cs.SC",
+        "cs.AI",
+        "cs.CL",
+        "physics.comp-ph"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.37372",
+      "pdf_url": "https://arxiv.org/pdf/2612.37372",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Very relevant to the interest in simulations and deriving tasks from them, as it introduces a neuro-symbolic framework for scientific program synthesis grounded in physical constraints."
+    },
+    {
+      "arxiv_id": "2612.35844",
+      "title": "Think in Language, Act in Code: Searching Programmatic Policies via Natural Language",
+      "authors": [
+        "Hamid Reza Dehbashi",
+        "Kiarash Aghakasiri",
+        "Elia Piccoli",
+        "Michael Johanson",
+        "Levi H. S. Lelis"
+      ],
+      "abstract": "Programmatic policies offer an appealing representation for reinforcement learning because they can translate the general knowledge encoded in foundation models into functions that issue low-level actions in the environment. However, synthesizing effective programs through interaction with an environment is challenging, as the space of possible programs is vast and small syntactic changes can lead to large and often unpredictable changes in behavior. We tackle this challenge by searching in an abstraction of the program space through LLM-proposed natural language programs, using feedback from environment interactions to guide the search. Each natural language program specifies a candidate strategy and is translated into an executable policy through iterative Python code synthesis. This creates a two-level search process in which natural language guides the exploration of strategies while program synthesis grounds these strategies into executable policies. Experiments on a set of MiniHack tasks, Montezuma's Revenge, and MicroRTS show that searching through natural language programs improves both the efficiency of programmatic policy search and the quality of the policies discovered.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.35844",
+      "pdf_url": "https://arxiv.org/pdf/2612.35844",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Relevant because it combines natural language, code, and reinforcement learning to search for programmatic policies, aligning well with interests in agentic RL and simulation-derived tasks."
+    },
+    {
+      "arxiv_id": "2612.36183",
+      "title": "Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents",
+      "authors": [
+        "Hongbo Jin",
+        "Junfu Pu",
+        "Zixiang Liu",
+        "Guangzhi Wang",
+        "Yiran Wang",
+        "Cheng Cheng",
+        "Honghao Chen",
+        "Jiayu Ding",
+        "Jingqi Tian",
+        "Ying Shan"
+      ],
+      "abstract": "Supervising decision-time reasoning in embodied agents faces a fundamental information asymmetry: an offline annotator of a recorded demonstration observes the executed action and its outcome, whereas the acting policy must decide from pre-action context alone. In Minecraft, where agents coordinate first-person visual observations, interface cues, and interaction history over long horizons in a partially observed world, unrestricted retrospective annotation risks teaching rationales that presuppose future outcomes rather than observable decision cues. We present Minecraft-CoT, a framework and dataset that decouple retrospective explanation from decision-time chain-of-thought (CoT) supervision. Minecraft-CoT selects sparse candidate decision points at control transitions, uses a forward teacher pass to draft structured thoughts strictly from pre-action observations and interaction history, restricts hindsight feedback from a reviewer pass to a closed-vocabulary cue category that prompts re-inspection of pre-action evidence, and applies a dedicated verifier pass to check pre-action visual grounding and action compatibility, preserving the original action-only target whenever verification fails. Applying this pipeline to OpenHA demonstrations yields the Minecraft-CoT dataset (199,748 trajectories, 5.58M action steps, and 390,754 verifier-retained thoughts). Under matched backbone, data, and optimization budgets, MC-CoT-SFT improves All-task success over the action-only TextVLA baseline from 26.2% to 29.2% on Embodied tasks and from 9.8% to 11.4% on Combat tasks, while online reinforcement learning (MC-CoT-RL vs. TextVLA-RL) amplifies these gains from 35.1% to 44.5% (+9.4 percentage points) on Embodied and from 20.8% to 29.8% (+9.0 points) on Combat.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36183",
+      "pdf_url": "https://arxiv.org/pdf/2612.36183",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant because it studies reasoning supervision for embodied agents in Minecraft, directly connecting to agent training, evaluation, and RL-style sequential decision making."
+    },
+    {
+      "arxiv_id": "2612.36344",
+      "title": "How Much of Agent-Benchmark Progress Is Certifiable?",
+      "authors": [
+        "Ayan Chatterjee"
+      ],
+      "abstract": "Agent benchmarks are used both to build systems and to report them, so a reported gain is a gain after selection. We charge selection in bits and ask which claims survive. A benchmark score can support two claims: that a system does better on new tasks from the benchmark's own environments, and that it does better in new environments. For the second claim, selection costs far more. With $n$ environments and $b$ bits of selection, the smallest gain that can be certified when every environment shows it is exactly $c(2^{(b+\\log_2(1/\\delta))/n}-1)$, where $c$ is the largest loss an environment may suffer. A product e-value attains this limit, and every valid certifier pays the same $b/n$ term on some instance. On SWE-bench Verified the best score rose by 74.8 points. For new tasks the rise is certified: its sign survives 369 bits of selection with no assumption on task difficulty, 61.9 points survive the 15.0 bits that pay for any comparison among the public submissions, and 35.3 survive 100 bits. Adjacent records are not separated at 15.0 bits. For new repositories, Verified's 12 repositories pay for at most 7.7 bits of selection unless one bounds how much a repository can lose. More environments remove the obstacle. On SWE-bench Multilingual (41 repositories) every model gain of 25 points or more is certified for new repositories (11 of 91 pairs, all against the weakest model). In a pre-registered study on 72 ALFWorld scenes, configurations that gained 22 to 32 points were certified in all six runs and held on sealed scenes. Gains near 10 points were not certified, so the registered target of 7 of 9 runs was missed. In an exploratory analysis, spreading the same 72 tasks over more scenes raises the certified fraction from 0 to about 70%. We release the accounting tool, code and data at https://github.com/ChatterjeeAyan/certifiable-agent-progress.",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36344",
+      "pdf_url": "https://arxiv.org/pdf/2612.36344",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Very relevant because it examines how much reported progress on agent benchmarks is actually certifiable, directly aligning with ongoing interest in eval methodology."
+    },
+    {
+      "arxiv_id": "2612.36606",
+      "title": "Is Optimal Status Enough? Incremental Polyhedral Diagnostics for Optimization Modeling with LLMs",
+      "authors": [
+        "Qing-Yuan Shi",
+        "Congcong Bo",
+        "Zhi-Hui Zhan"
+      ],
+      "abstract": "A solver can return OPTIMAL for a wrong optimization model. Existing large language model (LLM) methods assemble complete scripts in text space and check only the terminal status, missing silent errors and failing to localize faulty constraints: 71.4% of zero-shot failures return a wrong finite optimum, and iterative repair fixes none of them. We introduce OR-Kernel, a training-free kernel that shifts diagnostics from text review to the polyhedral structure of the evolving model. From a base skeleton and constraint plan, OR-Kernel pushes blocks onto a live push/pop stack and uses standard solver queries (LP cut margins, extreme rays, and irreducible inconsistent subsystems) for local repair. An event-driven gate triggers terminal auditing only on formal alerts (Big-$M$ bleed, non-convex cones, or missing integrality), with a no-regression guard preserving valid solutions. Across eight benchmarks and six LLMs, OR-Kernel (1) reaches 82.1% Macro and 85.5% Micro Pass@1 on DeepSeek-V4.1-Flash, outperforming all baselines; (2) uses 1.16x output tokens while skipping terminal audit calls on 83.9% of instances; and (3) improves six backbones by +6.0 to +15.9 Macro points, with Qwen3.5-9B matching fine-tuned SIRL (32B).",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36606",
+      "pdf_url": "https://arxiv.org/pdf/2612.36606",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Very relevant because it targets evaluation and debugging of LLM-generated optimization models beyond final success signals, which strongly matches current interest in better eval directions."
+    },
+    {
+      "arxiv_id": "2612.36734",
+      "title": "Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning",
+      "authors": [
+        "Augusto B. Corr\\^ea",
+        "Luckeciano C. Melo",
+        "Andr\\'e G. Pereira",
+        "Levi H. S. Lelis"
+      ],
+      "abstract": "LLMs have recently improved in their planning capabilities. The biggest improvements have occurred since reasoning models came into play. However, the reason for this improvement is not fully understood. Training recipes used for frontier models are rarely available to the public, and their data mixtures are often kept secret. In this paper, we present empirical results with open-weight models to better understand how LLMs can improve their planning capabilities. We focus on reinforcement learning (RL) post-training, the training stage most frequently credited with improvements in reasoning tasks for LLMs. We study three different recipes for RL post-training. First, we study its use for training expert models, where one model is trained for a single domain. This is analogous to the most common approaches in planning, where we try to learn a heuristic function, a policy, or another source of knowledge targeted to a single domain. Second, we analyze the possibilities of training generalist models that are trained over multiple domains at once. Lastly, we study the recent multi-teacher on-policy distillation (MOPD) approaches. The idea is to combine the two previous approaches: we first train expert domain models and then we distill these models into a single generalist model. We run an empirical study of these three recipes on domains of the IPC 2023 Learning Track using two open-weight models, Gemma 4 E4B and Ministral 3 3B Reasoning. In our results, both the generalist and the distilled models outperform the experts across all tested comparisons, including when normalizing for compute and the number of training updates. Between the two, MOPD offers a low-cost way to unify existing experts while preserving shorter reasoning traces, while joint RL post-training generalizes further, especially on larger tasks and fresh unseen domains.",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36734",
+      "pdf_url": "https://arxiv.org/pdf/2612.36734",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Directly relevant to the RL/planning project thread since it compares reinforcement-learning post-training recipes for planning in open-weight LLMs."
+    },
+    {
+      "arxiv_id": "2612.36767",
+      "title": "Certified Directional Re-Screening for Real-Time Planning With Learned World Models",
+      "authors": [
+        "Gen Zhang",
+        "Yingying Wang"
+      ],
+      "abstract": "Sampling-based model predictive control with a learned world model scores a library of candidate action sequences, keeps a few survivors, and may receive several state updates before the next cycle. Re-scoring only the survivors can miss a better pruned candidate; re-scoring the whole library repeats most of the work. We ask when a pruned candidate can be discarded without changing the decision. We first show that norm-based triggers are ill-suited to this task: near a safety boundary, an isotropic trigger that never misses a switch fires with probability tending to one as the dimension grows, even when scaled by the gradient norm. We then propose certified directional re-screening. Each trajectory cost is split into a smooth part and monotone, possibly discontinuous, barrier terms, and trajectory sensitivities computed once per cycle give lower bounds after the update. A deterministic certificate based on layerwise curvature bounds of tanh networks returns the full re-scoring decision; a split-conformal variant does so with probability at least 1-alpha and remains effective for the deeper and higher-dimensional models we test, including a latent world model with learned cost and clearance heads. On five benchmarks with state or latent dimension up to 16, the conformal certificate re-evaluates 1.5-17.4% of the pruned candidates without missing a switch and needs 1.9-14.8 times fewer rollouts than its isotropic counterpart. End-to-end CPU latency falls by up to 2.5 times; in closed loop on the unicycle, decisions match full re-planning and, after a per-cycle preparation, each update is answered about three times faster.",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36767",
+      "pdf_url": "https://arxiv.org/pdf/2612.36767",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Very relevant to the reading-club focus on planning and world models, as it studies real-time planning with learned world models and gives formal guarantees for efficient replanning."
+    },
+    {
+      "arxiv_id": "2612.36903",
+      "title": "Beyond Initial Skills: Contrast-Guided Skill Evolution for Robust Learning in LLM Agents",
+      "authors": [
+        "Yizhong Zhang",
+        "Haotian Zhang",
+        "Ao Yu",
+        "Zhenya Huang",
+        "Qi Liu",
+        "Shijin Wang"
+      ],
+      "abstract": "Large language model (LLM) agents can learn continually by accumulating and updating external procedural skills while keeping their model parameters frozen. Existing approaches typically evolve these skills by revising prior skills based on interaction experiences collected from new tasks. However, we find that their learning gains vary substantially with initial skills, even under the same sequence of subsequent training tasks, resulting in unstable or even negative skill evolution. Further analysis shows that initial skills influence both the experiences collected through agent interactions and the subsequent skill updates, causing their effects to persist throughout the evolution process. To enable robust skill evolution beyond initial skills, we propose Skill-CoE, a Contrast-guided skill Evolution framework that explores alternative skill update directions and leverages their complementary strengths for effective updates. Specifically, given the same interaction experience, Skill-CoE constructs two evolution candidates by revising the current skill and reconstructing a new skill, respectively. It then compares their executions on the same tasks using a pairwise preference objective, with the current skill serving as a fixed reference to identify complementary strengths. Guided by these comparisons, Skill-CoE recombines the candidates to incorporate useful new procedures while preserving effective existing experience. Experiments on ALFWorld, AppWorld, ScienceWorld, and SpreadsheetBench show that Skill-CoE consistently achieves stable learning gains across all evaluated initial skills and outperforms existing methods in final test performance. Code is available at https://anonymous.4open.science/r/Skill-CoE-2737.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-23T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.36903",
+      "pdf_url": "https://arxiv.org/pdf/2612.36903",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strongly relevant to agent-learning interests because it studies continual skill evolution for frozen-parameter LLM agents and robustness beyond initial skill quality."
+    }
+  ]
+}
