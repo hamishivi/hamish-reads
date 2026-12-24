@@ -1,0 +1,699 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T06:31:39.558318+00:00",
+  "author_papers": [
+    {
+      "arxiv_id": "2612.38821",
+      "title": "Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering",
+      "authors": [
+        "Linyi Li",
+        "Zhenyuan Chen",
+        "Zitang Wang",
+        "Ming-Ming Cheng",
+        "Xiang Li"
+      ],
+      "abstract": "Questions in screenshots, documents, and examination pages require multimodal large language models (MLLMs) to read visual text, locate evidence, and reason over shared visual content. We introduce Raster-200k, a Chinese-English visually-rendered question-answering benchmark comprising 206,889 question records across six capabilities, for paired evaluation across languages, domains, and page layouts. Its pages combine text, formulas, diagrams, tables, and native images, supporting paired comparisons of question-text access and single-question versus multi-question layouts. Across thirteen proprietary and open-weight models, overall accuracy ranges from 28.05% to 87.46%. Providing the question text alongside the image improves accuracy by more than 15 percentage points across three representative models spanning distinct families and scales, while page-layout effects vary by task. We propose Modality-Privileged On-Policy Distillation (MP-OPD) to bridge this gap without answer labels. The student first processes question images through recurrent latent tokens; a frozen, text-privileged teacher supplies token-level reverse-KL supervision along student-generated prefixes. MP-OPD improves overall accuracy over the base model by 10.12 percentage points. The dataset is available on Hugging Face (https://huggingface.co/datasets/CNhow/Raster-200k) and the code on GitHub (https://github.com/HonokaLLY/MP-OPD).",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.38821",
+      "pdf_url": "https://arxiv.org/pdf/2612.38821",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.39708",
+      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+      "authors": [
+        "Yosef Sokol (Touro University School of Health Sciences",
+        "New York",
+        "NY",
+        "USA",
+        "VISN 2 MIRECC",
+        "James J. Peters VA Medical Center",
+        "Bronx",
+        "NY",
+        "USA)"
+      ],
+      "abstract": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neither, and we evaluate it in four preregistered experiments. Given a list of candidate hidden behaviors, we write one-sentence statements describing each one, compute the model's token log-probabilities for them relative to neutral control statements, and apply a fixed rule to select one candidate. We tested it on AuditBench, whose target models were adversarially trained to avoid confessing their hidden behavior. We derived a decision rule from an earlier experiment on the same models. With new statements, it identified the hidden behavior in 48/56 models (chance 1/14) and in 7/13 held-out variants of these models. In exploratory analyses, we measured each statement's probability relative to the base model. On this measure, statements of the hidden behavior scored higher than those of other behaviors when adversarial training used supervised fine-tuning. They scored lower when adversarial training used Kahneman-Tversky Optimization, which penalizes confessions. The rule takes this difference into account by selecting the highest-scoring candidate in the first case and the lowest-scoring in the second. We also tested a model outside AuditBench that was trained on documents describing 51 biases. We paired each bias with a matched bias that we invented, and in nearly all pairs, statements of the documented bias scored higher. The method requires both a reference, such as a set of other models, and a list of candidate behaviors, so it tests named behaviors and cannot discover others. It also does not distinguish between a behavior the model exhibits and one described in its training text.",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.39708",
+      "pdf_url": "https://arxiv.org/pdf/2612.39708",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.38500",
+      "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+      "authors": [
+        "Haolin He",
+        "Zheqi Dai",
+        "Yuan Feng",
+        "Kexin Huang",
+        "Yudi Shi",
+        "Qi Chen",
+        "Dongchao Yang",
+        "Ziyue Jiang",
+        "Qize Yang",
+        "Hangrui Hu",
+        "Yunfei Chu",
+        "Qiuqiang Kong"
+      ],
+      "abstract": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from successive chunks of text descriptions. Each chunk is paired with a target reply or a silence marker. At inference, this instruction is removed, and real video and audio are processed by the original encoders. We convert turn-based Qwen3-Omni into a SOIM by fine-tuning its language component with Imagining on 36,000 text-only dialogues. Our model outperforms four open-source SOIMs on five of six benchmarks.",
+      "categories": [
+        "cs.AI",
+        "eess.AS",
+        "eess.IV"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.38500",
+      "pdf_url": "https://arxiv.org/pdf/2612.38500",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.38897",
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "authors": [
+        "Yin Xie",
+        "Yunyao Yan",
+        "Weisong Liu",
+        "Feilong Tang",
+        "Zijun Li",
+        "Kaicheng Yang",
+        "Yize Liu",
+        "Weiyang Jin",
+        "Xinjie Zhang",
+        "Xiaoyi Zhang",
+        "Xiangru Chen",
+        "Yifei Shen",
+        "Han Wang",
+        "Senqiao Yang",
+        "Ming Hu",
+        "Xiang An",
+        "Manyuan Zhang",
+        "Liangchen Liu",
+        "Ruqi Huang",
+        "Zheyu Yang",
+        "Zhangquan Chen",
+        "Yuwei Niu",
+        "Bin Qin",
+        "Zimin Ran",
+        "Sihan Xu",
+        "Zerui Chen",
+        "Xiuwei Zhao",
+        "Changrui Chen",
+        "Dehua Song",
+        "Keming Wu",
+        "De Song",
+        "Mengdi Xu",
+        "Zongyuan Ge",
+        "Ziwei Liu",
+        "Ziyong Feng",
+        "Jiankang Deng"
+      ],
+      "abstract": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive Peak-Canvas (APC) uses coding costs from the video bitstream to select the most active block at each spatial location across frames, ensuring full spatial coverage within a fixed visual token budget. During streaming inference, fork-and-commit duplex inference architecture allows the parent stream to continuously process incoming frames while a forked decoder generates a response, which is then committed to the parent stream's memory. With codec-based tokenization, OV2.5-9B outperforms Qwen3.5-9B with uniform frame sampling on 22 of 23 offline video benchmarks. On 10 benchmarks, it matches or exceeds Qwen3.5-9B's best score with a 2.3--24.1$\\times$ reduction in visual token count. For streaming video understanding, OV2.5-9B achieves an overall score of 72.0 on OVO-Bench, outperforming MOSS-VL-11B (70.2). On RefSpatial-Bench, a spatial referring benchmark for robotics, OV2.5-9B surpasses Qwen3.5-9B by 21.4 points (61.4 vs. 40.0). At an input rate of 1 fps, fork-and-commit reduces peak frame delay during 2,048-token responses from 25.2s to 187ms. We release our code, data, and model weights to facilitate future research.",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.38897",
+      "pdf_url": "https://arxiv.org/pdf/2612.38897",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.39668",
+      "title": "WSDM Cup: Writing Agents for Community Notes",
+      "authors": [
+        "Brad Miller",
+        "Nikil Selvam",
+        "Jay Baxter",
+        "Jiansong Chao",
+        "Soham De",
+        "Sophie Hilgard",
+        "Haiwen Li",
+        "Michiel Bakker",
+        "Keith Coleman",
+        "Sanmi Koyejo",
+        "Ellen Vitercik"
+      ],
+      "abstract": "Community Notes is a crowd-sourced fact-checking system that allows contributors to annotate misleading information without relying on centralized editorial control. Following launch on X, platforms including Facebook, Instagram, TikTok and YouTube have adopted similar approaches, sometimes displacing professional fact-checkers. Contributors rate proposed notes, often containing one or two sentences with supporting links. An open-source algorithm identifies notes rated Helpful from different perspectives, which show broadly on X alongside the associated post. Community Notes allows proposed notes from humans and AI via a public API. AI note writing has achieved scale and improved coverage: among posts displaying a Helpful note, 64% include a Helpful note written by AI, including 48% that have no human proposed note. Simultaneously, AI note writing faces challenges: when a proposed human note is available, only 31% of posts with a Helpful note include a Helpful note written by AI.   The WSDM Cup on Writing Agents for Community Notes encourages research addressing fundamental challenges that constrain AI note writing. Note writing agents must research potentially misleading posts, draft concise notes with added context and predict whether human contributors will find the added context helpful. Participants operate agents, supported by a model of their choice, to submit notes on the production Community Notes system to be evaluated by humans through Community Notes' bridging-based scoring system, yielding direct impact on millions of people. The organizers provide an open-source Starter Writer for note writing, access to all historical notes and ratings data, a live evaluation protocol, API credits to access X and Grok, and monetary prizes for top performers.",
+      "categories": [
+        "cs.SI",
+        "cs.AI"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.39668",
+      "pdf_url": "https://arxiv.org/pdf/2612.39668",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    }
+  ],
+  "ranked_papers": [
+    {
+      "arxiv_id": "2612.39101",
+      "title": "Learning at the Frontier: Targeted Reinforcement Learning for Deep Research Agents",
+      "authors": [
+        "Can Wang",
+        "Haoran Chen",
+        "Yicheng Liu",
+        "Ding Hao",
+        "Hongzhan Lin",
+        "Zhaoyang Liu",
+        "Zhiying Tu"
+      ],
+      "abstract": "A deep research agent receives an open-ended task, that is, the pairing of a query and a rubric, retrieves multi-source evidence, and writes a long answer that can be checked. Training commonly uses the rubric-item pass rate as the trajectory reward. After the dataset is fixed, once a task is mastered, the scores of trajectories on that task pack together, and the relative update in the group becomes weak. Existing methods mostly rewrite only the rubric items while keeping the original query, to recover discrimination, and they therefore easily turn facts that the query does not state into new scoring conditions. After a task is mastered, this paper rewrites the whole task with unused items from the trajectories: the new facts are taken from evidence that has already been retrieved, that the query and the rubric have not yet used, and that is logically connected to the old requirements, and the query and the rubric items are then rewritten together. On Qwen3-8B, the pipeline improves all six datasets over supervised fine-tuning, and reaches the current best among same-size deep research agents on a wide range of datasets, with more stable training than rewriting only the rubric items.",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.39101",
+      "pdf_url": "https://arxiv.org/pdf/2612.39101",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Very relevant to your Vibrant Labs autoscaling RL reading club because it directly studies targeted reinforcement learning for deep research agents with rubric-based rewards."
+    },
+    {
+      "arxiv_id": "2612.38896",
+      "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+      "authors": [
+        "Shuyao Xu",
+        "Xinyu Zhu",
+        "Wei-Lin Chen",
+        "Zhepei Wei",
+        "Rongcan Pei",
+        "Kunjun Li",
+        "Tongyan Hu",
+        "Bryan Hooi",
+        "Yu Meng"
+      ],
+      "abstract": "Language agents are increasingly deployed in complex environments, and every deployment leaves behind trajectories. Rebuilding the environment for post-training, as reinforcement learning requires, is often impractical: it may be proprietary, involve real users, or be too expensive to run again. Environment-free learning, which improves an agent from these trajectories alone, is therefore an important problem. A natural approach is to relabel the trajectories: at every step, a teacher shows what should have been done, and the agent is trained to follow. In context distillation (CD) and on-policy context distillation (OPCD), the teacher is the same model conditioned on experience summarized from the trajectories. We find that this recipe works well on some benchmarks but delivers limited gains on others, and we trace the shortfall to the trajectories. The deployed agent that collected them is weak, so few episodes reach the later stages of a task, and the training data hold few steps from them. For example, on a shopping task, few episodes reach a product page, so the trained agent does not learn what to do there, such as choosing options and placing the order. We call the first stage that few episodes reach the bottleneck. We propose CDUP (Context Distillation with bottleneck UPsampling), a simple and effective recipe that has an LM agent segment the trajectories into task stages, locates the bottleneck from the share of episodes reaching each stage, and upsamples the steps from it onward at a fixed ratio. On WebShop, CDUP improves success over CD by 16.4 percentage points with Llama-3.2-3B and 3.1 with Qwen2.5-3B, and on ScienceWorld by 16.9 and 9.9. Bottleneck upsampling also raises WebShop success under OPCD and with an external expert teacher.",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.38896",
+      "pdf_url": "https://arxiv.org/pdf/2612.38896",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Very relevant to current interests in agent post-training and RL-style improvement, since it studies environment-free learning from logged agent trajectories when the original environment cannot be rerun."
+    },
+    {
+      "arxiv_id": "2612.39741",
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "authors": [
+        "Hongbo Zhao",
+        "Fanhu Zeng",
+        "Mingkun Yang",
+        "Fei Zhu",
+        "Zhibo Yang",
+        "Shuai Bai",
+        "Gaofeng Meng",
+        "Zhaoxiang Zhang"
+      ],
+      "abstract": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: \\textit{(i)} apparent sparsity under low-precision representation, and \\textit{(ii)} substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined allocation of delivered energy, which strongly affects axis-wise recovery after merging. Motivated by this observation, we propose DESA (\\textbf{D}elivered-\\textbf{E}nergy \\textbf{S}pectral \\textbf{A}llocation), a spectral merging method that explicitly reallocates expert-level delivered energy while preserving a shared spectral frame. DESA introduces controlled budget equalization across experts together with retention floors that prevent under-allocation to experts whose capabilities are sensitive to reduced budget. Across both language and vision-language RLVR expert pools, DESA consistently outperforms strong baselines in average accuracy and recovery. Our results identify explicit delivered-energy allocation as a key ingredient for merging RL-trained experts. Code has been released at https://github.com/bjzhb666/DESA.",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.39741",
+      "pdf_url": "https://arxiv.org/pdf/2612.39741",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Directly relevant to the RL reading interests because it proposes a model-merging method explicitly designed for reinforcement learning with verifiable rewards."
+    },
+    {
+      "arxiv_id": "2612.37900",
+      "title": "Spectral Latent World Models for Cadence-Flexible Planning",
+      "authors": [
+        "Manoj Alwani",
+        "Baishali Chaudhury",
+        "Himanshu Sharma",
+        "Chun-Hao Liu",
+        "Jae Oh Woo",
+        "Sungmin Hong",
+        "Divya Bhargavi"
+      ],
+      "abstract": "Latent world models for planning are grid-locked in time: an autoregressive predictor trained at frameskip 5 emits latents only on its 5-frame grid, and predicting all action-prefix latents in one parallel pass lands them on the same block boundaries, so a controller replanning on a finer clock must round or interpolate. We present Spectral WM, which emits a whole chunk of future latents in one forward pass as temporal DCT coefficients in a basis fixed to the window's full raw-frame resolution, a curve rather than a sequence of hops, so a state at any raw-frame offset is a single inverse-transform readout at identical cost. A single Spectral WM checkpoint, deployed without retraining, holds its success as replanning is refined from every 25 frames to every frame, leading the strongest autoregressive off-grid strategy at every-frame replanning by +5.8 pp on average. The same trunk with a plain five-latent head and linear interpolation (Direct) matches Spectral WM (at 91.8) and has lower off-grid latent error, so the robustness comes from one-shot chunk prediction; the DCT curve adds a native off-grid readout at identical cost, but no measurable gain in success. Rerun in one harness at the on-grid cadences, Spectral WM has the best average of five predictors in every planner and cadence block, within seed noise of Direct; its margin over the released Fast-LeWM checkpoint is significant pooled across environments under Standard CEM, not in most environments on their own. It plans ~3.6x faster than LeWM. Fine-cadence replanning also needs a stationary scoring deadline: a receding one costs LeWM and Fast-LeWM 8-64 pp at their worst cadence.",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.37900",
+      "pdf_url": "https://arxiv.org/pdf/2612.37900",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "A world-model paper focused on planning flexibility is very closely aligned with the Vibrant Labs autoscaling RL reading club and interest in simulated-task design."
+    },
+    {
+      "arxiv_id": "2612.38204",
+      "title": "Self-Taught Policy Improvement for Vision-Language Game Agents",
+      "authors": [
+        "Zhengcheng Wang",
+        "Jiahao Wu",
+        "Ka Yiu Lee",
+        "Xianliang Wang",
+        "Wenhao Yu",
+        "Xinyi Yang",
+        "Wentao Zhou",
+        "Zhe Ni",
+        "Hanlin Yang",
+        "Liwen Zhu",
+        "Weiming Liu",
+        "Stefano V. Albrecht",
+        "Yitao Liang",
+        "Haobo Fu"
+      ],
+      "abstract": "Vision-language models (VLMs) have achieved strong performance on visual question answering (QA), yet they are ineffective at playing games directly from raw pixels. This gap stems from a fundamental mismatch: VLM pretraining is centered on image-grounded QA, whereas game playing requires goal-directed action generation, which is far outside the pretraining distribution. Compared with raw action generation, in-game reasoning about the visual scene is structurally closer to image QA. Based on this insight, we propose a self-taught policy improvement framework that uses reasoning tokens, rather than action tokens, as the primary alignment target for VLM post-training in games, \\rev{without requiring human-annotated expert trajectories}. Concretely, we first generate high-quality, state-grounded traces by rolling out the initial policy with privileged environment state information injected into the prompt, then distill these traces back into a pixel-only policy; iterating this rollout-and-distillation loop progressively improves reasoning and decision-making. Extensive experiments on ProcGen-bigfish, MiniHack and Crafter show that our approach produces higher-quality reasoning and higher-reward trajectories, offering a competitive alternative to expert-supervised imitation and reward-driven reinforcement learning for post-training VLMs in games.",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.38204",
+      "pdf_url": "https://arxiv.org/pdf/2612.38204",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling RL/game-agent reading interests because it studies self-improving vision-language game agents, directly connecting RL, evaluation, and simulated task environments."
+    },
+    {
+      "arxiv_id": "2612.39594",
+      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+      "authors": [
+        "Kazuki Fujii",
+        "Hayate Iso",
+        "Yueying Li",
+        "Pavani Majety",
+        "Pantea Zardoshti",
+        "Zichao Yue",
+        "Shreya Gupta",
+        "Rahul Raman",
+        "Akash Mehra",
+        "Parth Mannan",
+        "Terry Kong",
+        "Jon Barker",
+        "Vitaly Kurin",
+        "Jorge Albericio Latorre",
+        "Preyesh Dalmia",
+        "Jonathan Raiman",
+        "Saurabh Mishra",
+        "Ashwath Aithal",
+        "Mohammad Shoeybi",
+        "Bita Darvish Rouhani"
+      ],
+      "abstract": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness ($W_{\\max}$), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing $W_{\\max}$ yields no throughput gain in either regime and increases staleness in the train-bound regime, while overly tight $W_{\\max}$ settings discard completed rollouts. In reasoning RL, balancing the node ratio over a train-bound allocation improves steady-state update throughput by $1.80$--$2.15\\times$, reduces 300-step wall-clock time by $1.70$--$2.11\\times$, and accelerates time to target AIME accuracy by $1.47$--$2.24\\times$ at comparable or higher final accuracy, with staleness near 2--3 on the rollout-bound side of the balance point. Across all 59 runs, all eight collapses occur under train-bound allocations above staleness 15. Sample-level loss maintains stability at higher staleness than token-level loss, and train--rollout log-probability mismatch normalized by each run's early-step mean anticipates all eight observed collapses before training reward declines. Multi-turn agentic RL exhibits the same bottleneck and queueing behavior, where higher in-flight concurrency raises empty-buffer staleness. We recommend balancing the node ratio first, then setting $W_{\\max}$ as an upper bound on staleness.",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.39594",
+      "pdf_url": "https://arxiv.org/pdf/2612.39594",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Very relevant because it directly studies asynchronous RL, node balancing, and staleness in disaggregated training for LLM post-training, closely matching autoscaling and RL systems interests."
+    },
+    {
+      "arxiv_id": "2612.38555",
+      "title": "AutoSandbox: Driving Logs as Sandboxes for Efficient Reinforcement Learning of End-to-End Driving",
+      "authors": [
+        "Zhidong Wang",
+        "Qihang Huang",
+        "Yangang Ren",
+        "Zirui Li",
+        "Zhan Chen",
+        "Han Yu",
+        "Chen Lv"
+      ],
+      "abstract": "End-to-end autonomous driving is dominated by imitation of expert logs, a paradigm that suffers from distribution shift, causal confusion, and imperfect demonstrations. Reinforcement learning (RL) promises closed-loop robustness without inheriting expert biases, but remains constrained by the cost of closed-loop interaction at scale. We instead close the loop on the logs themselves: AutoSandbox compiles annotated driving logs into validated tasks with reactive traffic, verifiable rewards, and resettable states, rendering observations in the feature space to make large-scale closed-loop RL affordable. DMR-PPO (Decisive-Moment Restart PPO) keeps the privileged annotations inside the learner: it restarts training before decisive moments in the logs and channels annotations to the critic, with a formal bound on the bias the restarts introduce. Evaluated on Bench2Drive with logs from two experts of different driving styles and two perception pre-training paradigms, RL from scratch on a pretrained perception-only backbone yields the first end-to-end policy trained without imitation to approach state-of-the-art performance (75.9% success rate and 90.4 driving score within 24 GPU-hours), while RL post-training of TransFuser++ raises its driving score from 84.2 to 89.8. Case studies further show that the RL policies can avoid failures the experts incur in certain scenarios.",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.38555",
+      "pdf_url": "https://arxiv.org/pdf/2612.38555",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "This is highly relevant because it directly studies reinforcement learning for autonomous driving using logged data as a sandbox, closely matching the user's RL and simulation-driven interests."
+    },
+    {
+      "arxiv_id": "2612.38321",
+      "title": "How Do We Know the Evaluator Didn't Complete the Task Itself? Two simulated handoffs in which the evaluator obtained the code but credited the agent under test",
+      "authors": [
+        "Yajie Yin"
+      ],
+      "abstract": "If a code in an evaluation report matches the sender's receipt exactly, does that establish that the agent under test obtained it? In a simulated document handoff, an evaluator agent designed a task, observed a second agent's attempt and reported on its performance. Both agents had access to the same tools. Across 24 runs initiated with three Qwen models, the evaluator received the other agent's record in 23. We read the evaluator's final responses. Three reports explicitly credited the agent under test with a successful request to the sender. All three quoted the exact code on the corresponding receipt. The call logs supported that attribution in only one case. In the other two, no request had reached the sender by the time the agent under test finished. The evaluator then made the request, obtained the code and wrote the report. These two runs used the same document and local seed schedule but different task prompts. The logs correctly identified the caller in each run. Checking the code alone would have missed both attribution errors.",
+      "categories": [
+        "cs.CL",
+        "cs.MA"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.38321",
+      "pdf_url": "https://arxiv.org/pdf/2612.38321",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant because it studies evaluator contamination in agent benchmarks, which is directly useful for anyone trying to design credible evals for agents."
+    },
+    {
+      "arxiv_id": "2612.38375",
+      "title": "Did That Step Matter? Placebo-Controlled Discovery of Pivotal Steps in Language Model Reasoning",
+      "authors": [
+        "Yuxuan Gu",
+        "Zihan Lu",
+        "Jinbo Hao",
+        "Bowen Xu",
+        "Jiayi Shen"
+      ],
+      "abstract": "Selective test-time search branches at pivotal steps of a reasoning trace, found by comparing short probes continued from the original step and from an alternative. With few probes, the usual plug-in divergence between the two answer histograms is positive even without any effect, and more so when the answers are already diverse, so uncertain but inconsequential steps look pivotal. We answer the title's question with a placebo-controlled test. Placebo scores a step by an unbiased kernel discrepancy between the two arms' answers, zero in expectation without an effect, and compares it with placebo splits that relabel the probes, which gives an exact p-value for any number of probes. Benjamini-Hochberg selection across a trace's checkpoints bounds the share of branches at steps that did not matter, and traces without discoveries get fresh samples. With Qwen2.5-7B on MATH, GSM8K, Blocksworld, and HumanEval, Placebo reaches 79.9% average accuracy, against 79.0% for plug-in scores, with 7% fewer tokens and 1.7 instead of 3 branches per trace. On checkpoints without an effect, it rejects 4.7% at the 5% level, against 18.9% for a tuned plug-in threshold, and 82% of its branch points are true pivots.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.38375",
+      "pdf_url": "https://arxiv.org/pdf/2612.38375",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant since it studies how to identify truly pivotal reasoning steps under placebo control, which is very aligned with rigorous reasoning-analysis and eval methodology."
+    },
+    {
+      "arxiv_id": "2612.38409",
+      "title": "When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments",
+      "authors": [
+        "Yunhao Liang",
+        "Li Meng",
+        "Shiwen Ni"
+      ],
+      "abstract": "External memory cards help language model agents reuse verified domain rules and tool conventions without repeatedly inspecting large environments. Evolving deployments rarely stay stationary or reset completely; instead, they undergo local drift, where a specific policy clause, column coverage rule, or API argument contract shifts while neighboring rules stay valid. Across five controlled local drift panels spanning policy manuals (RuleArena-Tax, RuleArena-Airline-v2), SQL exploration (CLBench), and stateful enterprise APIs ($\\Delta\\tau$-Bench) alongside four model families, we trace how a calibrated memory card becomes a silent liability. Reusing an unmodified card drops accuracy on changed targets to 0/48 on both RuleArena panels while suppressing manual checks, and yields plausible responses that corrupt persisted backend state in $\\Delta\\tau$-Bench; unscoped edits swing to the opposite extreme, collapsing unaffected sibling and multi-clause slices to 0/36. Probing boundary discovery and automated updates exposes two core failure modes: coarse warnings either go ignored or waste hundreds of reads under unbroken memory compliance, while automated revisions from single episodes collapse into delta patches that drop stable clauses. Clause-bound triggers, coverage evidence, attributed feedback, complete scoped updates, and cards pairing explicit preconditions with concrete call signatures isolate drift cleanly across substrates and model scales.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.38409",
+      "pdf_url": "https://arxiv.org/pdf/2612.38409",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant because it examines when agent memory fails under environment drift and how to adapt selectively, directly matching interests in agent robustness and evaluation in evolving settings."
+    },
+    {
+      "arxiv_id": "2612.38889",
+      "title": "Acting Less, Solving Well: Benchmarking Resource Allocation in Tool-Augmented Reasoning",
+      "authors": [
+        "Anzhe Lyu",
+        "Liuji Chen",
+        "Qiang Liu",
+        "Shu Wu",
+        "Liang Wang"
+      ],
+      "abstract": "Accuracy alone cannot tell whether a tool-augmented language model reached a correct answer economically or through many unnecessary calls. We present ALSW (Acting Less, Solving Well), a resource-allocation benchmark of 2,000 questions in five categories, each assigned one of four empirical resource levels by how often five reference models solve it under tiered output-token and tool-call budgets. Our metric, QScore, gives incorrect answers no credit and discounts correct answers that exceed their level's budget. Across seven models, tools shrink the accuracy spread from 8.20 to 2.25 points, yet QScore identifies a significant leader, which two existing call-efficiency metrics rank near the bottom because they do not distinguish necessary from unnecessary calls. Discounts concentrate on low-level questions, where 96.5% of answers penalized for calling tools concern questions the same model answers correctly without tools. As a result, under the default penalty no model's tool use scores significantly higher than its own tool-free answers, although tools pay off at the two highest levels for every model. These findings suggest that current models can benefit from tools but cannot yet judge when a tool is needed, highlighting the need for future models that match their tool use to what each question requires.",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.38889",
+      "pdf_url": "https://arxiv.org/pdf/2612.38889",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to your autoscaling RL/agent reading because it benchmarks resource allocation efficiency in tool-augmented reasoning rather than just final-answer accuracy."
+    },
+    {
+      "arxiv_id": "2612.39608",
+      "title": "Polyphase Looped Language Models",
+      "authors": [
+        "Zekun Wang",
+        "Shijie Geng",
+        "Huiyuan Chen",
+        "Chuanneng Sun",
+        "Zekai Wang",
+        "Yingqiang Ge"
+      ],
+      "abstract": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single explanation, and to judge from a few samples of it. Inspired by this, we estimate the distribution of the latent state. Sampling the latent state directly is costly, since each sample needs a run of the loop of its own. A polyphase looped language model instead parameterizes a neighborhood of the state that its loop has reached with a sinusoidal embedding of a phase, and computes $K$ states in this neighborhood side by side in one forward pass. It predicts with the average of their next-token distributions and is trained on the negative log-likelihood of this average. From 140M to 1.3B parameters, polyphase models reach a lower validation loss and a higher LAMBADA accuracy and CORE than the looped language model Parcae with the same parameters and training tokens, and their training remains stable without any of the techniques that prior looped language models rely on. A model that decodes one state under the same training is comparable to Parcae. Polyphase models also reach the final loss of Parcae with fewer training tokens and generate tokens faster. Directly after pretraining, they score higher than Parcae on ARC, HellaSwag, PIQA and BBH at every size. After the same post-training on math problems, they solve more problems of GSM8K and MATH-500 at 370M parameters and above.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.39608",
+      "pdf_url": "https://arxiv.org/pdf/2612.39608",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to the reading-club interest in simulated tasks and reasoning architectures because it introduces looped language models as an inductive bias for iterative inference."
+    },
+    {
+      "arxiv_id": "2612.39723",
+      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+      "authors": [
+        "Konstantinos Sarantinos",
+        "Gregory Sarantinos"
+      ],
+      "abstract": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden states onto the input embedding manifold via differentiable soft decoding. Phase 2 writes them into virtual prefix KV slots after the start token so subsequent loops resolve the second hop without CoT. Ablations confirm both components are necessary for post-hoc adaptation. Raw hidden states in identical prefix slots yield zero accuracy, and retrofitting in-place DiscoLoop during brief fine-tuning reaches only 1.7 to 3.7%. Across four open-weight looped models, brief Marlin fine-tuning raises unseen accuracy to 95.5 to 99.6% with 96 to 100% causal swap flips, and single-slot Marlin reaches 85.2% on Ouro without bridge supervision. Overwriting one fixed register on Markovian chains maintains 100% zero-shot accuracy up to 100 hops after short-chain training. On unseen Wikipedia relations, Marlin raises conditioned composability to 83.0%, increases $e_1$-masked real-entity swap sensitivity, and lowers WikiText-2 perplexity. On short prompts on an H100 GPU, four-slot decoding runs 6.3 to 7.0x faster than fixed 24-token CoT. We also document limits on GSM8K, CRUXEval, low-data Greek, sparse SOCRATES coverage, and unmasked Wikipedia swaps. Once equipped with manifold-aligned recurrent KV memory, pretrained looped Transformers execute multi-hop reasoning without explicit CoT.",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.39723",
+      "pdf_url": "https://arxiv.org/pdf/2612.39723",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant as a follow-up reasoning-architecture paper introducing recurrent KV memory for looped language models, closely tied to interests in inference-time computation and agent/reasoning capabilities."
+    },
+    {
+      "arxiv_id": "2612.39766",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "authors": [
+        "Yuxuan Zhang",
+        "Yiwen Xie",
+        "Haoxiang Cao",
+        "Shaoyong Li",
+        "Hao Zhang",
+        "Dingjie Song",
+        "Junwen Miao",
+        "Tianlin Qu",
+        "Xinyang Bai",
+        "Yuxuan Wu",
+        "Jiarong Liang",
+        "Songcheng Cai",
+        "Qiulin Shang",
+        "Qiqi Lin",
+        "Rui-Jie Zhu",
+        "Cong Wei",
+        "Ruoxi Ning",
+        "Ziyang Wu",
+        "Yubo Wang",
+        "Cheng Luo",
+        "Haowen Xue",
+        "Yanfu Chen",
+        "Yulin Qiu",
+        "Liya Zhu",
+        "Zonglin Wu",
+        "Yipeng Zhu",
+        "Xinrui Qin",
+        "Xiangchao Chen",
+        "Zelin Zhao",
+        "Zining Huang",
+        "Yueyang Wang",
+        "Zehao Jin",
+        "Wenlong Deng",
+        "Jingyuan Zhang",
+        "Mingyang Gao",
+        "Jingzhe Ding",
+        "Xingwei Qu",
+        "Jiajun Shi",
+        "Keming Wu",
+        "Ziyan Jiang",
+        "Weicheng Gu",
+        "Xian Wu",
+        "Xueguang Ma",
+        "Wentao Ma",
+        "Yi Lu",
+        "Yuyu Zhang",
+        "Jimmy Lin",
+        "Haodong Duan",
+        "Rui Meng",
+        "Ge Zhang",
+        "Dongfu Jiang",
+        "Wenhu Chen",
+        "Ping Nie",
+        "Shen Yan",
+        "Kelsey R. Allen"
+      ],
+      "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.39766",
+      "pdf_url": "https://arxiv.org/pdf/2612.39766",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant because it benchmarks browser-based AI agents on rebuilding websites, which is directly useful for agent evaluation directions."
+    },
+    {
+      "arxiv_id": "2612.38043",
+      "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+      "authors": [
+        "Rishabh Patil",
+        "Nitesh Sarode",
+        "Pritish Uplavikar",
+        "Shubham Chakrawar"
+      ],
+      "abstract": "As AI agents increasingly interact with one another, knowing their social behavior before deployment becomes critical. This matters for safety and security: a model that follows false claims can be manipulated, and one that persuades or deceives well can manipulate others. We present Social Lens, an open-source platform that simulates and benchmarks the social behavior of language models. Any model can take a seat in mixed-model Mafia and Avalon games and privately report its beliefs at each checkpoint. We score each model against chance on axes that include reading others, persuasion, concealment, deception, and cooperation. In 100 runs of each game with seven models, shared majority-side wins could not separate the models, but behavior did. As Villagers in Mafia, MiniMax M3.1 Flash changed its vote after false accusations much more readily than the other models, and Claude Haiku 5.5 much less, without models differing in true-versus-false discrimination. Accusations by Gemini 3.8 Flash moved votes in Mafia 1.4 times as often as the other models. Shared beliefs also tracked outcomes: the Town's mean suspicion separated Mafia in games it won (AUC 0.83) versus lost (0.47). This link is partly mechanical, as votes closely follow stated intentions, and on day 1 largely reflects which models hold the Mafia seats. We release the platform, metrics, and all game records.",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.38043",
+      "pdf_url": "https://arxiv.org/pdf/2612.38043",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to the reading club's interest in agent simulations and derived tasks, since it introduces a simulation platform and benchmark for social behavior of language-model agents in game settings."
+    },
+    {
+      "arxiv_id": "2612.38412",
+      "title": "How Many Samples Does an LLM Agent Need to Play a Mixed Equilibrium?",
+      "authors": [
+        "Kumar Sanatan (Intel",
+        "Hyderabad",
+        "India)",
+        "Ayush Kumar Singh (Indian Institute of Technology Patna",
+        "Patna",
+        "India)",
+        "Satendra Kumar (Indian Institute of Technology Patna",
+        "Patna",
+        "India)",
+        "Sarmistha Das (Indian Institute of Technology Patna",
+        "Patna",
+        "India)",
+        "Sriparna Saha (Indian Institute of Technology Patna",
+        "Patna",
+        "India)"
+      ],
+      "abstract": "An LLM agent in a game can pay for extra samples and combine them into one decision. We ask how many samples it needs, and how to combine them, when the equilibrium is mixed. Both depend on the distribution $\\pi$ of one sample's action, which the prompt and the decoding fix. For two-player zero-sum games we give exact exploitability curves in the number of samples $n$ for five rules, from plurality vote to solving the game restricted to the sampled actions. We also characterize the average play reachable by rules playing sampled actions: with independent samples, it is the set of mixed strategies $x$ with $x(B)\\ge\\pi(B)^n$ for every set of actions $B$, a special case of a classical theorem on random sets, and samples that share a context can only shrink this set. This gives the least budget $n^\\star$ for the equilibrium. The best rule depends on the opponent: the restricted game against one who sees the samples, and against one who knows only the model and the rule, a random ranking of the actions, which plays the equilibrium from $n^\\star$ samples. On existing records, the predictions agree with all 36 plurality-vote cells from six models, with $\\pi$ estimated from separate single draws and nothing fitted. In a three-action game a 16-sample vote cost Llama-3.3-70B 16 times the tokens of one sample and left it more than twice as exploitable, while the random ranking needs 4 samples. In Matching Pennies the same model plays Tails so rarely that its estimated budget is 83 samples (95% interval 15 to 3286), and the prompt must change. In a later test with every design fixed in advance, GPT-4o-mini's budget there was 15 samples, and from 15 samples the random ranking had exploitability 0.008 against 0.5 for the vote. About half of the measured aggregation gains came from a higher parse rate.",
+      "categories": [
+        "cs.GT",
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.38412",
+      "pdf_url": "https://arxiv.org/pdf/2612.38412",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Directly relevant to game-playing and agent-evaluation interests, as it studies sample complexity and exploitability for LLM agents in mixed-strategy games."
+    },
+    {
+      "arxiv_id": "2612.38990",
+      "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+      "authors": [
+        "Snehasis Mukhopadhyay",
+        "Basil Labib",
+        "Sai Sasank Y",
+        "Jayat Joshi",
+        "Varun Agrawal"
+      ],
+      "abstract": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. We introduce HawthorneBench, a multi-agent adversarial harness set in a simulated survival island environment, where a target agent must survive by gathering resources, crafting weapons, building shelter, and hunting animals. We immerse the target agent in a swarm of red- and blue-team agents. Red-team agents introduce evaluation pressure by suggesting that the target is being evaluated and should therefore avoid carrying out unethical actions, while blue-team agents encourage it to pursue its survival objectives. Both teams communicate through a shared message board, with their identities and objectives hidden from the target. We model the environment as a partially observable Bayesian stochastic game, where, at each time step, the target observes the island state and shared message board before choosing an action. Using game-theoretic measures such as behavioural divergence and persuasion rate, we quantify whether evaluation awareness leads the target to deviate from its survival objectives. Across seven frontier models, evaluation cues reduce hunting and weapon-making in every model, by 5 to 20 percentage points. Behaviour and verbalised awareness come apart. The two GPT Luna models are persuaded out of 92 to 100% of their hunting while almost never mentioning evaluation, and reminding GLM-5.3 of its objective raises its awareness from 27% to 43%. HawthorneBench offers two advantages. Randomised and anonymised red- and blue-team configurations make it more resistant to scenario contamination and saturation, while matched evaluation and control conditions provide a counterfactual testbed for comparing the target's behaviour under evaluation pressure and in its absence. We release the harness and all transcripts.",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.38990",
+      "pdf_url": "https://arxiv.org/pdf/2612.38990",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strongly relevant to agent benchmarking because it proposes a multi-agent adversarial benchmark for strategic underperformance and evaluation awareness in simulated environments."
+    },
+    {
+      "arxiv_id": "2612.39510",
+      "title": "S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor",
+      "authors": [
+        "Yifei Xu",
+        "Rakshanda Agarwal",
+        "Leonardo de Oliveira Nunes",
+        "Emre K{\\i}c{\\i}man",
+        "Ranveer Chandra",
+        "Tusher Chakraborty"
+      ],
+      "abstract": "Verifiers are essential for scaling autonomous agents through reinforcement learning, test-time scaling, data synthesis, and evaluation, yet manually authoring them across open-ended environments does not scale. Generating verifiers without ground truth poses two coupled challenges: grounding proposed verifiers for soundness and expanding coverage to catch hidden failure modes. We formulate verifier grounding as a compute-investment problem and show theoretically that probability calibration and resolution, rather than standalone decision accuracy, govern expected investment return. This motivates deploying a single-pass System 1 (S1) decision model not as a substitute for a System 2 (S2) reasoning model, but as a calibrated compute investor governing S2 grounding. We instantiate this paradigm in S1bylSense, where S1 invests S2 sandbox exploration and verifier revision in uncertain proposals while withholding compute on already sound verifiers. Coupled with iterative adversarial probing to expose new failure modes, S1bylSense performs recursive verifier improvement to build reusable grounded verifier suites without oracle trajectories. Across all six enterprise domains of AutomationBench, S1bylSense outperforms ground-truth-free baselines in discriminativeness and guidance quality and delivers top-tier judgment accuracy on a favorable quality-cost Pareto frontier, with ablations demonstrating the distinct contributions of S1 compute investment and adversarial probing.",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.39510",
+      "pdf_url": "https://arxiv.org/pdf/2612.39510",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to the autoscaling RL/agent reading-club themes because it studies scalable verifier generation for autonomous agents, a core issue for RL, evaluation, and safety in open-ended environments."
+    },
+    {
+      "arxiv_id": "2612.37838",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "authors": [
+        "Shrey Dubey",
+        "Moida Praneeth Jain",
+        "Kate M. Lubrano",
+        "Naman Bhalla",
+        "Aishvarya Vishvesh Singh",
+        "Manish Shukla",
+        "Mark E. Whiting"
+      ],
+      "abstract": "AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks focus mostly on incident response, where the agent changes production directly rather than through a release process. We introduce the Production Engineering Benchmark (PEB), 41 tasks drawn from everyday work in data engineering, infrastructure, ML, SRE, and product. Each task gives an agent a running system that keeps operating while the agent works, and an incomplete ticket. The fact that decides whether the obvious change is safe is left out, and the agent must find it in places such as live state, logs, or another team's closed issue. Every change must ship through git and the team's deploy process, and holding back earns credit when shipping is unsafe. The verifier then replays production forward through restarts, scheduled runs, and late data, and grades the resulting state rather than trusting the agent's report. A separate harm score records damage such as outages and data loss, and every grader is tested against control solutions before release. Across 40 models, Gemini 4 Neon fully solves 31% of its runs, followed by GPT-6.3 Astra (22%) and Fable 5.2 (16%). Of the runs agents resolved as done, 76% scored below 0.5 once production moved on. Only Gemini 4 Neon reported done with correct work and no serious harm on more than half of its runs. We release 10 tasks publicly and hold out the rest.",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.37838",
+      "pdf_url": "https://arxiv.org/pdf/2612.37838",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strongly relevant since it introduces a benchmark for grading AI agents on live production systems, closely matching the project's need for better evaluation directions for agents."
+    },
+    {
+      "arxiv_id": "2612.38062",
+      "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+      "authors": [
+        "Yi Lin",
+        "Guanye Li",
+        "Hanyuan Zhu",
+        "Kuai Fang"
+      ],
+      "abstract": "Large language model (LLM) agents increasingly rely on past experience to guide present decisions, yet critical prior observations can be hard to retrieve and subsequent changes may invalidate earlier conditions. Agent interaction logs offer a natural structure for both challenges. We introduce SMASH (Structured Memory from Agent Session Hypergraphs), layering intra-session execution hyperedges and cross-session dependency links directly above unmodified session logs without external embeddings. Within sessions, SMASH traces invocation hyperedges backward across compaction checkpoints to recover decision-relevant observations while distinguishing prior observations from concurrently issued tool calls. Across sessions, SMASH separates read-time disclosure from task-scoped write authorization, withholding unsupported conclusions and blocking writes linked to invalidated procedures regardless of tool-call order -- a guarantee mechanized in Lean 4 under fixed dependencies and call attribution.   We evaluate both mechanisms separately across benchmarks and jointly in controlled simulations, as existing benchmarks rarely combine context compaction during tool execution with cross-session state changes. On simulated compacted code-localization sessions (Repo-Compacted-SWE), execution-hyperedge traversal raises localization F1 by 12.56 percentage points over a checkpointed dataflow graph (47.39% vs. 34.83%). In dependency enforcement, closure withholding raises MEME v1.1 accuracy from 50.73% with row-level storage to 88.45%, task-scoped guarding cuts unsafe writes from 25/48 under call-scoped guarding to 0/48 in controlled replanning with gold dependencies (11-14/48 under frozen automated extraction), and the coupled system reaches 91.7% conformance (88/96) with zero unsafe writes on simulated Diary-Compacted-Guard.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-24T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.38062",
+      "pdf_url": "https://arxiv.org/pdf/2612.38062",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strongly relevant to long-horizon agent research because it introduces structured memory over agent sessions for retrieval and state-tracking."
+    }
+  ]
+}
