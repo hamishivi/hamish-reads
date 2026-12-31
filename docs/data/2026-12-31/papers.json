@@ -1,0 +1,667 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:59:48.968941+00:00",
+  "author_papers": [
+    {
+      "arxiv_id": "2612.48737",
+      "title": "OpenPerspectiveAPI: Open Distillations of the Perspective API",
+      "authors": [
+        "Hewen Xu",
+        "Joel Mire",
+        "Maarten Sap"
+      ],
+      "abstract": "Perspective API (P-API) has long served as a standard tool for measuring toxicity and other conversational attributes in text, but it is a closed service and is scheduled to shut down at the end of 2026. We present OpenPerspectiveAPI (OpenP-API), an open model distilled from P-API that predicts 20 of its attributes: 6 toxicity attributes in all 18 languages that P-API supports, and 2 sexual/romantic, 7 bridging, and 5 divisive attributes in English, the only language in which P-API provides them. We build a dataset of 38.5M instances from 147 datasets, each scored by P-API, and train a 140M-parameter mmBERT-small model on it. On held-out test data, OpenP-API reproduces P-API's scores with a micro-averaged mean absolute error (MAE) of .030 across all 20 attributes, remains close to P-API on datasets unseen during training, and ranks texts far more similarly to P-API than existing open toxicity classifiers. Evaluated against human toxicity labels, it is as accurate as P-API itself (macro AUC .846 vs. .845). To inform responsible use, we report performance across languages, domains, and attributes, and we release the model on Hugging Face, along with two variants trained on more permissively licensed data and a drop-in API wrapper.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.48737",
+      "pdf_url": "https://arxiv.org/pdf/2612.48737",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.48746",
+      "title": "CoTs as Probabilistic Programs: A Programmatic View of Thinking Step-by-Step in Language Models",
+      "authors": [
+        "Kyle Richardson",
+        "Yu Feng",
+        "Poorva Garg",
+        "Junyan Cheng",
+        "Guy Van den Broeck",
+        "Dan Roth"
+      ],
+      "abstract": "Chain-of-thought (CoT) prompting has fundamentally changed how language models are used, evaluated, and developed. CoT now touches many areas of contemporary research beyond prompting, from advanced test-time inference and model tuning to interpretability, yet much of this work treats CoT traces in task-specific ways, without a shared formal account of what they are or how they compose and support inference. We argue that probabilistic programs -- ordinary programs extended with stochastic choices and probabilistic conditioning -- provide a natural framework for modeling CoT reasoning. To demonstrate this, we derive Copper, a small discrete probabilistic programming language for CoT in which reasoning steps are stochastic choices, branches encode dependencies, trace likelihoods score executions, and answers are return values. Even with a minimal reachability-based semantics, Copper enables a first-principles analysis of trace likelihood, exposing why likelihood alone can be a misleading model of reasoning. Motivated by this limitation, we add differentiable operators for composing scores and feedback over CoT traces. The resulting framework links several uses of CoT -- scoring, evidence aggregation, feedback propagation, model tuning, and step-level sensitivity analysis -- within a single probabilistic program. Through case studies, we show how this approach yields novel test-time inference strategies and new analysis techniques, offering a promising direction for programming-language-based approaches to language-model reasoning.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.48746",
+      "pdf_url": "https://arxiv.org/pdf/2612.48746",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.47254",
+      "title": "Machine Studying",
+      "authors": [
+        "Jacob Xiaochen Li",
+        "Rick Battle",
+        "Omar Khattab"
+      ],
+      "abstract": "We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how efficiently they convert such compute into accuracy. But how can we measure expertise in a new domain where human experts are not readily available? We leverage three sources of asymmetry (information, structure, and compute) to automatically build StudyBench, an open-book benchmark for measuring expertise across seven code repositories. We then compare simple approaches to studying (reading, memorization, practice, and scaffolding) and find that practice shows the clearest improvement in expertise. Despite that, most of its gains transfer across corpora, suggesting that the agent might largely be learning domain-agnostic open-book skills. Every tested method remains far below the ceiling of StudyBench, leaving Machine Studying an open problem.",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.47254",
+      "pdf_url": "https://arxiv.org/pdf/2612.47254",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.47284",
+      "title": "Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information",
+      "authors": [
+        "Souradip Chakraborty",
+        "Noah Ziems",
+        "Furong Huang",
+        "Meng Jiang",
+        "Amrit Singh Bedi",
+        "Omar Khattab"
+      ],
+      "abstract": "Typical LLM post-training algorithms operate $\\textit{on-policy}$, and can therefore be notoriously sample-inefficient on tasks beyond the LLM's capabilities. They rely on $\\textit{privileged information}$ (e.g., labeled final answer or execution feedback) to $\\textit{evaluate}$ rollouts but not for $\\textit{finding}$ rollouts worth learning from in the first place. Can we leverage privileged information to actively sample the rollouts that on-policy RL wants to stumble upon through sheer compute? We introduce Pedagogical RL, a simple recipe for training LLMs to convert access to privileged information into self-teachable rollouts, i.e. correct attempts whose every step is reachable by the model without privileged information. This outperforms on-policy RL and on-policy self-distillation on reasoning and agentic tasks that are difficult for the LLMs being trained, in most cases improving 3B--14B models by over $\\textbf{10--40%}$ in regression, coding, and competition math and by over $\\textbf{170--200%}$ in molecule generation and agentic search.",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.47284",
+      "pdf_url": "https://arxiv.org/pdf/2612.47284",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.48168",
+      "title": "Flow Map Credit Assignment for Diffusion Reinforcement Learning",
+      "authors": [
+        "Ke Hu",
+        "Lingxiao Yang",
+        "Chengru Song",
+        "Peiqin Sun"
+      ],
+      "abstract": "Online reinforcement learning aligns diffusion and flow models to terminal rewards, but accurate step-level credit assignment remains noisy and costly. We argue that step-level credit assignment should exploit the generative model's own trajectory structure, rather than relying on expensive trajectory groups. We propose Flow Map Policy Iteration (FMPI), an online framework that uses a flow map as a critic for diffusion alignment. By mapping any noisy state directly to its clean deterministic endpoint, a flow map satisfies the Bellman equation under terminal rewards and reduces policy evaluation to flow map distillation. This critic enables zeroth-order policy improvement via reverse-SDE perturbations, yielding standard policy gradients with step credit without prompt groups or value models. Our experiments show that FMPI converges faster, achieves stronger alignment than existing baselines, and jointly produces an aligned few-step flow map. Our results point toward a unified paradigm where online alignment and few-step distillation directly reinforce each other.",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.48168",
+      "pdf_url": "https://arxiv.org/pdf/2612.48168",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.49109",
+      "title": "Learning When to Forget at Long Contexts",
+      "authors": [
+        "Jatin Prakash",
+        "Aviv Bick",
+        "Luke McDermott",
+        "Rajesh Ranganath",
+        "Albert Gu",
+        "Nimit Sohoni"
+      ],
+      "abstract": "Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail. However, this bias also makes the model forget distant information, hurting recall at long contexts. At the other extreme, removing the position encoding entirely (NoPE) keeps every token reachable, but without any recency bias language modeling suffers. Neither approach suits every query token: some need local context, others need distant information. Since attention keeps every past token in the cache already, each query could set its own decay at read time. To do just that, we introduce Query-Dependent Decay (QDecay), a controller that sets the strength of the decay for each query: keeping it to favor recent tokens, or removing it entirely to recover NoPE. Applied to ALiBi, QDecay keeps perplexity stable through 16x the training length, where every other tested encoding degrades. On RULER recall tasks, it beats every baseline by at least 17 absolute points at 32K and 64K, and after context extension to 128K, it more than doubles the recall of the strongest baseline. These gains come at no cost at short context, where QDecay matches the best tested encodings and outperforms RoPE. QDecay adds under 0.1% parameters, and is fully compatible with fast FlashAttention-style algorithms. Our efficient kernels are available at https://github.com/bicycleman15/qdecay",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.49109",
+      "pdf_url": "https://arxiv.org/pdf/2612.49109",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.47800",
+      "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+      "authors": [
+        "Chak-Wing Mak",
+        "Zewen Yang",
+        "Xiaojie Zhang",
+        "Guanyu Zhu",
+        "Yuhan Rui",
+        "Yu-Kai Wang",
+        "Yinyu Wu",
+        "Chuyao Fu",
+        "Kuangzhi Ge",
+        "Shengjie Gao",
+        "Kevin Zhang",
+        "Xiaowei Chi",
+        "Yike Guo",
+        "Sirui Han",
+        "Shanghang Zhang"
+      ],
+      "abstract": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. Built on repeatable Jenga structures, TOWER defines six configurable task families spanning bimanual coordination and tool use across twelve two- and three-layer configurations, with 6,000 teleoperated real and 6,000 scripted simulated demonstrations. A measurement-grounded Real2Sim pipeline calibrates scene geometry, camera views, robot dynamics, and contact friction to construct aligned simulated counterparts for scalable evaluation. Evaluating four policy architectures across 48 paired real-sim settings (960 human-scored rollouts), our progress and disturbance metrics uncover substantial partial completion (11.9%-77.5%) hidden by zero binary task success, lower progress in five of six tasks at greater height, and strong real-sim correspondence (Pearson r = 0.880, normalized MMRV 0.1217). TOWER provides a unified, reproducible testbed for studying how policies respond to interaction-induced structural change and supports systematic policy evaluation across reality and simulation. Project materials are available at https://tower-benchmark.com.",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.47800",
+      "pdf_url": "https://arxiv.org/pdf/2612.47800",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    },
+    {
+      "arxiv_id": "2612.48107",
+      "title": "Wavelet-Domain Multi-Scale Enhancement and Spectral Regularization for Semi-Supervised Ultrasound Image Segmentation",
+      "authors": [
+        "Xinwei Zhang",
+        "Junyu Wu",
+        "Chunyi Yue",
+        "Jax Luo",
+        "Xiangyu Meng",
+        "Guoping Xu"
+      ],
+      "abstract": "Ultrasound image segmentation is essential for computer-aided diagnosis owing to its non-invasive, low-cost and real-time advantages. However, accurate segmentation remains challenging due to variable anatomical scales, ambiguous boundaries, speckle noise and limited pixel-level annotations. This work proposes a frequency-decoupled semi-supervised framework named WMSR (Wavelet Multi-Scale Enhancement and Spectral Regularization) to improve cross-scale feature learning and generalization under scarce labels. Built on a teacher-student weak-to-strong consistency scheme with a frozen pre-trained Vision Transformer encoder and a Dense Prediction Transformer decoder, WMSR integrates the Wavelet Low-Frequency Multi-Scale (WLMS) module to aggregate multi-receptive-field features in the low-frequency sub-band of 2D-DWT, together with 2D Spectral Wavelet Dropout (SWD) at the bottleneck to randomly mask high-frequency sub-bands and suppress speckle artifacts. Evaluated on three public ultrasound datasets (BUS-BRA, TN3K, CCAUI), WMSR outperforms eight semi-supervised baselines under both 1% and 5% labeled settings and achieves favorable zero-shot cross-organ generalization. Ablation studies verify the complementary roles of WLMS and SWD. The results show that the joint wavelet-based low-frequency enhancement and high-frequency spectral regularization improves structural completeness and boundary precision for semi-supervised ultrasound segmentation. Our code will be released at [https://github.com/xwdevai/WMSR](https://github.com/xwdevai/WMSR).",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.48107",
+      "pdf_url": "https://arxiv.org/pdf/2612.48107",
+      "is_author_match": true,
+      "relevance_score": 0.0,
+      "relevance_reason": ""
+    }
+  ],
+  "ranked_papers": [
+    {
+      "arxiv_id": "2612.48987",
+      "title": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
+      "authors": [
+        "Weijun Zeng",
+        "Jiani Li"
+      ],
+      "abstract": "Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task generator, and grader to one capability or benchmark, limiting reuse, while mining only historical records narrows the tasks derivable from real environments. Expanding verifiable capabilities is therefore central to agent training data.   We present LOOM, a general-purpose data system for verifiable tasks that decouples execution environments, synthesis steps, and task definitions so agents can build environments, generate tasks, and verify them at scale. The environment pipeline turns each GitHub repository into a Super Docker image restoring multiple revisions; once validated offline, one image supports many tasks. All task types share one synthesis and verification process. Agents encode a target capability or benchmark in a versioned evaluation adapter specifying the deliverable, verification conditions, and quality requirements. Existing adapters scan new repositories for tasks, and adding a capability requires only a new adapter.   We instantiate LOOM for repository-level software engineering with ten adapters, including bug repair, feature development, refactoring, dependency migration, and test engineering. Across 1,000 paired repositories, Super Docker raised 24-month continuous offline build coverage from 32.0% to 82.1% over latest-commit images. We delivered 1,284 verifiable tasks from 358 repositories across nine languages at an estimated DeepSeek V4.1 Flash API cost of USD 0.067 per repository recipe and USD 1.51 per task (USD 1.57 with solver trials), and designed LoomBench, a multilingual benchmark holding out repository families across all ten capabilities.",
+      "categories": [
+        "cs.SE",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.48987",
+      "pdf_url": "https://arxiv.org/pdf/2612.48987",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Very relevant because it focuses on verifiable environments, reusable task generation, and capability evaluation for agents, aligning strongly with eval-direction and autoscaling/agent research interests."
+    },
+    {
+      "arxiv_id": "2612.47436",
+      "title": "Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO",
+      "authors": [
+        "Bojun Long",
+        "Zonghao Yan",
+        "Xuanlu Zhao",
+        "Zhonghao Sun",
+        "Hanbo Ma",
+        "Liuhaichen Yang",
+        "Ningwei Bai",
+        "Zezhi Tang"
+      ],
+      "abstract": "When a world model depicts successful task completion, will the recorded actions succeed if replayed from the same initial state? We evaluate 4,500 action sequences selected by a vision-language-action policy under visual feedback from WoVR. We replay each sequence in LIBERO and independently evaluate the same policy with simulator feedback. Among sequences classified as successful by a visual reward model, 27.0% failed on replay (95% scene bootstrap CI, 25.2%-28.8%). From the starting states of these failed replays, the policy succeeded in 71.3% of trials when allowed to respond to simulator observations. We also observed replay failures among visually accepted OpenSora rollouts. Human observers often predicted success for sequences that failed, even when they could subsequently identify discrepancies in paired videos. We therefore tested whether prior executions of the same task provide additional evidence before replay. On LIBERO-Goal, task-specific logistic regression and nearest-neighbor voting with 60 historical trials per task detected more failures at held-out initial states, at the cost of rejecting some successful sequences. Evidence of improvement was weaker on LIBERO-Spatial. These findings distinguish the reliability of a recorded action sequence from the ability of a policy to complete a task under feedback.",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.47436",
+      "pdf_url": "https://arxiv.org/pdf/2612.47436",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling/RL reading club and simulation-derived task interests because it studies world-model rollout reliability versus action replay in embodied control, directly probing evaluation methodology for agentic robot systems."
+    },
+    {
+      "arxiv_id": "2612.48312",
+      "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
+      "authors": [
+        "Rongkang Chen",
+        "Yuchen Kang",
+        "Lei Yi"
+      ],
+      "abstract": "3D simulation environments are essential infrastructure for embodied AI, where rapid iteration demands generating environments at scale. Yet expanding coverage across diverse inputs, multi-room layouts, and long-tail domains often breaks prompt fidelity, functional organization, or task feasibility. We present AVeG, an agentic framework for verifiable and task-aware environment generation whose quality and feasibility judgments rest on explicit criteria, recorded check results, and traceable evidence. Its stage-aware generator extracts traceable requirements and reference visual cues into a Functional Scene Program, guiding decisions across eight construction hooks while layouts remain adjustable, from single rooms to multi-story buildings. Building on this generator, scene families vary layout, object, appearance, and difficulty factors under shared task invariants, rebinding and revalidating every variant. A generator-independent evaluator integrates geometric rules, multi-view visual-semantic assessment, and task-geometry checks for AVeG and external scenes, while a semi-automatic Miner converts recurring findings into human-reviewed Scene Skills. Across 28 ordinary and long-tail prompts, AVeG without Skills surpasses adapted SAGE and SceneSmith baselines on all three layers; on nine held-out prompts in three specialized domains, structured Skills exceed delayed textual guidance by 32.6 visual-semantic points. The evaluator detects 39/45 controlled defects and reaches 84.0% pairwise agreement with human majority preferences. Across 72 family members (6 bases, 66 variants), rebinding lifts valid bindings from 53/66 to 66/66 variants; on the 39 seat-approach scenes, simulated G1 navigation success declines monotonically with planned difficulty (73.8% to 38.5% under local navigation; 35.4% to 7.7% under walking and turning).",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.48312",
+      "pdf_url": "https://arxiv.org/pdf/2612.48312",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Very strong fit because it focuses on agentic generation of verifiable, task-aware simulation environments for embodied AI, closely matching the reading-club interest in creating simulations and deriving tasks from them."
+    },
+    {
+      "arxiv_id": "2612.47408",
+      "title": "Outcome Testing and Grounding for Action-Conditioned Video World Models",
+      "authors": [
+        "Sajib Acharjee Dip",
+        "Rakibul Hasan Rafi",
+        "Adrika Zafor",
+        "Xuan Wang",
+        "Liqing Zhang"
+      ],
+      "abstract": "A robot can check an action by watching the future that a video world model imagines. This works only if the outcome, such as a dropped object, shows in the video. Current tests score how frames look or compare loosely matched cases. However, no test checks whether an imagined video shows the outcome of one specific cause. We introduce hazard twins. Each twin is two simulated clips from one saved state that differ only in the action dimensions causing a drop, slip or push. A model that ignores the cause cannot score above the random level. Four video world models, three fine-tuned by us with LoRA and one run zero-shot, place the object no better than random. Eight times more training of one model gives no clear gain, and FVD barely changes when the outcome is reversed. As a probe, outcome grounding feeds the video model an object path predicted by a contact model. A track-based critic then reads the outcome at AUROC up to 0.81, against 0.87 on real clips. Giving each clip its twin's path reverses the outcome. For drops the gain holds on unseen tasks. It does not hold for slips. The predicted path alone also reads better than the video.",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.47408",
+      "pdf_url": "https://arxiv.org/pdf/2612.47408",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling RL/world-model reading club because it studies action-conditioned video world models and proposes evaluation of whether imagined trajectories capture causally correct outcomes."
+    },
+    {
+      "arxiv_id": "2612.49114",
+      "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+      "authors": [
+        "Thomas Bi",
+        "Carmelo Sferrazza",
+        "Raffaello D'Andrea"
+      ],
+      "abstract": "A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU. Most existing methods do so by backpropagating through a learned world model or a differentiable simulator. In this report, we show that model-free off-policy reinforcement learning can do the same without a world model or simulator gradients. We present QMimic, which scales up HE-FastSAC, a recent off-policy method, and uses a simplified motion sampler. On the 129,514 motions of BONES-SEED, QMimic learns to track every motion with a simulated Unitree G1 in 10 minutes on one RTX 5090 GPU. Its accuracy is on par with that of MimicNow, a recent world-model-based method.",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.49114",
+      "pdf_url": "https://arxiv.org/pdf/2612.49114",
+      "is_author_match": false,
+      "relevance_score": 9.0,
+      "relevance_reason": "Highly relevant to the autoscaling/RL reading interests because it presents a scalable model-free RL method for humanoid motion tracking with strong empirical results and simulator-centric methodology."
+    },
+    {
+      "arxiv_id": "2612.47551",
+      "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+      "authors": [
+        "Seongyun Lee",
+        "Gangwoo Kim",
+        "\\c{C}a\\u{g}atay Demiralp",
+        "Suvodeep Majumder",
+        "Konstantinos Kanellis",
+        "Song Feng"
+      ],
+      "abstract": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate uncapped comparison against fixed-breadth TAPE yields a larger mean accuracy gain of 4.2 points at 0.65 times its token cost. Replaying 100 AppWorld decisions shows why selective repair can help. Replanning raises success by 12 points where DECAF requests it and by only one point where it continues.",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.47551",
+      "pdf_url": "https://arxiv.org/pdf/2612.47551",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strongly relevant to autoscaling and agent research because it explicitly studies budget-constrained dynamic planning, balancing search cost against execution cost in agentic systems."
+    },
+    {
+      "arxiv_id": "2612.47719",
+      "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
+      "authors": [
+        "Sugam Panthi",
+        "Muhaiminul Yeamin",
+        "Siyan Luo",
+        "Rabab Abdelfattah"
+      ],
+      "abstract": "LLM agents act on what their tools return, and a tool can fail silently: it returns a wrong value in its normal format. An agent that recovers may have found another route to the value, or the model may already have memorized the answer. We show that this parametric knowledge can make agents look better at recovery than they are. We use fault injection to plant silent failures in ToolHop's multi-step tool-use tasks and in a fictional copy in which every name is invented. We make later tools accept wrong values, such as supplying a birth year for the wrong film star. With a named backup tool and no message, three models together succeed in 45% of the real runs versus 6% of the fictional runs. Without failures, success is 88% on real tasks and 82% on fictional tasks. The difference in success without a message shrinks when later tools expose the failure. Agents can recover on the fictional copy: when a short message, a flag, tells them which result is wrong, they win back most of the lost success. A flag does the same in ALFWorld household tasks and HotpotQA search, but wins back little in ToolMaze when a retry does not work. Error recovery in tool use should therefore be tested on tasks the model cannot answer from memory, as with tools that serve private or recent data. We release the fictional tasks, the code that builds them and all ToolHop runs.",
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.47719",
+      "pdf_url": "https://arxiv.org/pdf/2612.47719",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strong fit for agent evaluation interests because it analyzes recovery from silent tool failures and disentangles true recovery from apparent success due to memorized knowledge."
+    },
+    {
+      "arxiv_id": "2612.47899",
+      "title": "When to Skip the Target in LLM Agents: Reversibility-Aware Speculative Cascade for Tool Execution",
+      "authors": [
+        "Zihe Song",
+        "Wenting Zhao",
+        "Ye Liu",
+        "Liangwei Yang",
+        "Weizhi Zhang",
+        "Yuanjie Zhu",
+        "Philip S. Yu"
+      ],
+      "abstract": "Tool-using LLM agents query a large target model at every step. A speculative cascade reduces this cost: a small draft model proposes each tool call, and when its samples agree, the agent executes the call without querying the target. Skipping the target, however, changes the trajectory, and in a stateful environment some changes cannot be undone. We find that the accuracy cost of a speculative cascade concentrates on irreversible actions: a confidence gate allows drafted writes (message sends, record edits, order cancellations), which make up about 30% of the calls it offloads. We propose RASC, a reversibility-aware speculative cascade that defers every drafted write to the target while still executing confident reads directly. On two $\\tau^2$-bench domains, RASC improves task success over a confidence-only cascade by 11.7 and 17.0 points under repeated execution, recovering 87-89% of the accuracy lost to skipping. On BFCL multi-turn, a rate-matched control shows that the recovery depends on which steps are protected rather than how many, and across five targets, skipping can help or hurt, with gains for our weak target and losses for our strong target. A cost model identifies the drafting-cost requirement for per-step savings.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.47899",
+      "pdf_url": "https://arxiv.org/pdf/2612.47899",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant because it studies when agents can safely skip expensive model calls under a speculative cascade, directly connecting to compute-aware agent execution and autoscaling."
+    },
+    {
+      "arxiv_id": "2612.48189",
+      "title": "TraCo: Trajectory Compilation for Recognizing Emerging Information Needs in LLM Agents",
+      "authors": [
+        "Qiutong Chen",
+        "Tingjie Wu",
+        "Xinrui Yang",
+        "Jianing Geng",
+        "Zheli Liu",
+        "Carl Yang",
+        "Qingkai Zeng"
+      ],
+      "abstract": "Despite efforts to satisfy the information needs of large language model (LLM) agents, search itself can give rise to new needs that go unrecognized. Our analysis shows that dependencies across search steps can reveal these needs before agents actively pursue them. Many approaches rely on LLMs to infer these dependencies from interaction histories, but LLMs often struggle to integrate evidence scattered across long contexts. A similar challenge arises in incremental program analysis, where compilers trace dependencies after a local edit to identify and recheck affected code elsewhere. Drawing on this principle, we propose TraCo, which organizes search trajectories around cross-step dependencies to recognize emerging information needs. Structural analysis links new findings to earlier ones that may warrant reexamination, while semantic analysis reassesses them together to determine what to verify and why. Across three benchmarks and two LLMs, TraCo consistently outperforms the strongest baseline on the primary task metrics by up to 10.45 percentage points. Further analysis shows that TraCo can recognize new reasons for revisiting the same question.",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.48189",
+      "pdf_url": "https://arxiv.org/pdf/2612.48189",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strong fit for the reading-club themes around agent trajectories and emergent tasks because it focuses on recognizing new information needs from LLM agent search trajectories."
+    },
+    {
+      "arxiv_id": "2612.48821",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "authors": [
+        "Yuhan Guo",
+        "Pengfei Wang",
+        "Qiankun Shi",
+        "Feng Ji",
+        "Wang Qi",
+        "Yidong He",
+        "Sicong Xie",
+        "Guannan Zhang",
+        "Xin Jin",
+        "Wenjun Zeng"
+      ],
+      "abstract": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps. SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks.",
+      "categories": [
+        "cs.CL"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.48821",
+      "pdf_url": "https://arxiv.org/pdf/2612.48821",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to your agent-focused work because it studies real-time computer-use agents, fast action prediction, and explicit reasoning tradeoffs that connect directly to evaluation and systems directions for agentic RL/autoscaling."
+    },
+    {
+      "arxiv_id": "2612.48948",
+      "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
+      "authors": [
+        "Yiming Liu",
+        "Ziyue Zhang",
+        "Kepeng Zhou",
+        "Xin Yu",
+        "Chongle Pan",
+        "Jie Cao"
+      ],
+      "abstract": "Tool-using agents often take a second look at a proposed action before it executes, but end-to-end evaluations do not show when this check helps or what it should show. We separate the two questions in controlled experiments with five open-weight models on the Berkeley Function Calling Leaderboard (BFCL) and $\\tau$-bench, randomizing when a look happens and varying what it shows. A look helps before the first error and far less after it, but finding the wrong calls is not enough. On BFCL, a look that adds no information at exactly those calls raises task success by 3 points, whereas replacing them with correct ones raises it by 39. When the environment would reject a call, showing its error message in advance helps, but when a wrong call would run without error, none of the deployable cues we tested helps reliably across models. A check built from these findings raises Qwen3-8B's BFCL success from 18.1% to 39.3%. Without any modification, the same check also raises the official score on ToolSandbox and on two of the three $\\tau^2$-bench domains, although the gain on retail is not reliable. This suggests that tools should explain their rejections and allow trial runs, and that checks should be judged by where they look and what they show.",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.48948",
+      "pdf_url": "https://arxiv.org/pdf/2612.48948",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strongly relevant because it analyzes when pre-execution checking helps tool-using agents, offering concrete evaluation insights for agent reliability that seem aligned with your current eval-direction discussions."
+    },
+    {
+      "arxiv_id": "2612.47817",
+      "title": "CREST: Self-Evolving LLMs via Reference-Solution-Free Optimization Environments",
+      "authors": [
+        "Kevin Phuong"
+      ],
+      "abstract": "A central challenge in recursive self-improvement (RSI) is providing reliable feedback when language models generate their own training problems. When verification requires an answer key, a model is limited to problems it already knows how to solve. We introduce CREST (Continuous Reference-free Environment Self-Training), a self-training framework built on self-generated, continuously scored optimization environments requiring no stronger teacher, reference solutions, or external document corpus. The key insight is that a model can specify how to measure an improvement before it can demonstrate one. A proposer writes each problem, a feasible baseline, and an executable verifier that checks constraints and scores candidate solutions. In our first instantiation, CREST-Frozen, the proposer stays fixed while the solver learns through reinforcement learning (RL) to beat these baselines, promoting its own discoveries into progressively harder targets. Empirically, CREST-Frozen improves Qwen3-8B across external optimization and coding benchmarks, lifting AlgoTune speedups past Qwen3-Coder-30B-A3B-Instruct, more than tripling valid CUDA kernel generation on KernelBench-40, and transferring to discrete pass/fail coding on APPS and LiveCodeBench (+7.4 percentage points), whereas RL on human-authored APPS problems degrades every other benchmark we tested below the base model. Controlled ablations further show that dropping reference solutions yields 2.8x as many active training tasks, and that crediting only strict improvements over the baseline prevents the degradation seen under unthresholded group-relative rewards on hidden optimization tasks. CREST therefore offers a practical, teacher-free and reference-free path toward scaling self-training without external training corpora.",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.47817",
+      "pdf_url": "https://arxiv.org/pdf/2612.47817",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "CREST is highly relevant to the autoscaling/RL reading club because it studies self-improvement through optimization environments without reference solutions, connecting directly to RL-style training and environment design."
+    },
+    {
+      "arxiv_id": "2612.47830",
+      "title": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+      "authors": [
+        "Payal Fofadiya",
+        "Darshan Fofadiya",
+        "Kartik Jain",
+        "Sunil Tiwari"
+      ],
+      "abstract": "Tool-using language-model agents often fail because of one early misstep that every later step faithfully builds on. We ask whether a small model reading only the agent's own trace can spot such a misstep before it turns into a failure. For step labels with known consequences we build AgentSlips: 12,000 simulated tool-agent episodes in four domains with injected errors of nine types and emergent outcomes. We propose STITCH, a sub-million-parameter causal transformer that scores every proposed action before it executes, and four algorithms around it: a schema-agnostic encoding for unseen tools, a conformal alarm threshold with a guaranteed false-alarm rate calibrated from successful runs alone, late fusion with a feature model, and transfer to real traces. STITCH detects erroneous actions before execution with 0.975 AUROC and 0.982 when fused; the schema-agnostic encoding raises held-out-domain AUROC by up to 0.20; and acting on alarms in closed loop raises task success from 64.1% to 77.6%. On two public benchmarks of real agent failures, small detectors trained on a few dozen traces localise the decisive step on Who&When in 39.9% of algorithm-generated logs, against at most 16.6% for zero-shot GPT-4o, and on TRAIL's GAIA traces reach a joint location-category accuracy of 0.211, against 0.183 for Gemini-2.5-Pro. Frontier models remain better at naming the responsible agent and the error category, and pretraining on simulated errors does not transfer to real traces: there, feature models trained on the real folds are the stronger choice. Simulator, data, models and code are released.",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.47830",
+      "pdf_url": "https://arxiv.org/pdf/2612.47830",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "This paper is very relevant because it studies detecting early errors in tool-using LLM agents, closely matching your interest in agent evaluation and failure analysis."
+    },
+    {
+      "arxiv_id": "2612.48205",
+      "title": "Uncertainty-Aware Risk Control for AI Agents",
+      "authors": [
+        "Michail Spitieris",
+        "Massimiliano Ruocco",
+        "Per Gunnar Auran"
+      ],
+      "abstract": "In multi-step AI agents, errors introduced at an early stage can propagate through subse- quent decisions and lead to an incorrect final answer, even when the remaining steps are locally correct. We introduce ucagent, a framework for controlling final-answer error in multi-step language-model agents. At each step, the controller weighs the expected reduction in final- answer error against the cost of resampling, backtracking or requesting review. We evaluate each policy on the trajectories it generates, counting errors that persist after intervention. For a fixed pipeline and independent calibration tasks drawn from the deployment distribution, Learn-then-Test bounds the probability of selecting a policy whose population error exceeds a specified target. Across three short reasoning benchmarks with simulated expert review, a calibrated threshold was competitive with the full controller when one reliable reviewer was available. On MuSiQue, the threshold policy cost 57% less than random review at a nominal 10% target. Observed error rates were 8.5% and 7.0%, respectively. How well an uncertainty score ranked step errors did not by itself predict the cost of the resulting policy.",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.48205",
+      "pdf_url": "https://arxiv.org/pdf/2612.48205",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "This paper directly addresses uncertainty-aware control of multi-step AI agents, making it strongly relevant to agent reliability, intervention, and evaluation."
+    },
+    {
+      "arxiv_id": "2612.48820",
+      "title": "FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers",
+      "authors": [
+        "Angqing Jiang",
+        "Jianlyu Chen",
+        "Changxiong Liu",
+        "Peisheng Jin",
+        "Mengyi Hu",
+        "Jingjing Yang",
+        "Rui Tang",
+        "Junwei Lan",
+        "Longzhang Liu",
+        "Yufei Ye",
+        "Zhihao Sun",
+        "Haoyi Zhao",
+        "Ziyu He",
+        "Enhong Chen",
+        "Defu Lian"
+      ],
+      "abstract": "Scientific discovery depends on high-quality ideation targeting open knowledge gaps. Yet as literature expands, conventional search over unstructured collections narrows exploration, especially for AI research agents that must repeatedly synthesize fragmented sources within finite context windows. Here we introduce FrontierScholar, a hierarchical literature wiki that shifts agents from paper-centric retrieval to knowledge-centric exploration. Offline, it distills papers into structured pages, organizes them into a multi-level research tree, and synthesizes cross-paper progress and open gaps. Online, agents navigate this hierarchy through a lightweight interface, moving from broad domains to specific research lines and underlying papers. Compared with web search and specialized baselines, FrontierScholar improves paper-search recall, report citation coverage, and the novelty of proposed ideas. Human-validated re-evaluation shows that search benchmarks omit valid papers and that hierarchical navigation recovers relevant literature missed by existing retrieval methods while maintaining high precision. FrontierScholar thus provides a stronger foundation for autonomous scientific discovery.",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.48820",
+      "pdf_url": "https://arxiv.org/pdf/2612.48820",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant because it is about mapping research frontiers and organizing literature for AI research agents, directly overlapping with the user's paper-reading and research-navigation needs."
+    },
+    {
+      "arxiv_id": "2612.48915",
+      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+      "authors": [
+        "Yan Zhan",
+        "Ziteng Feng",
+        "Yuxiang Xie",
+        "Zhenyu Cui",
+        "Mengkai Hou",
+        "Wanting Zhang",
+        "Tingyuan Zhu",
+        "Xin Wang",
+        "Yunze Song",
+        "Shaobo Liu",
+        "Zhijun Gao"
+      ],
+      "abstract": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We introduce EviMap, a shared memory for optimizing the prompts, tools, and control logic of language agents. EviMap uses task histories to guide edits and assesses overall gains separately from individual fixes. Across three searches per method, EviMap improves mean test accuracy over the Meta-Harness baseline in VERSE by 6.3 percentage points on OfficeQA and 8.6 on BrowseComp-Plus. The two methods perform similarly on AppWorld. Even when the evaluator uses these histories, replacing the proposer's diary with the map and its guidance raises mean OfficeQA accuracy from 62.6% to 64.8%.",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.48915",
+      "pdf_url": "https://arxiv.org/pdf/2612.48915",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant since it proposes evidence-based memory for self-improving LLM agent harnesses, closely matching interests in agent evaluation, improvement, and experimental setup."
+    },
+    {
+      "arxiv_id": "2612.49083",
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "authors": [
+        "Anikait Singh",
+        "Chelsea Finn",
+        "Aviral Kumar",
+        "R\\'emi Munos"
+      ],
+      "abstract": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a gap at deployment time from a small amount of environment interaction and use this gap to aid policy adaptation? We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function, represented as a natural-language rubric, which can accurately assign credit to guide policy behavior at deployment time. In this framework, a rubric generator infers task-specific evaluation criteria, and an LLM judge applies these criteria to produce scalar scores and criterion-level feedback for candidate trajectories. The generator and judge are jointly optimized with RL over branched rollouts so that induced scores recover oracle reward orderings on held-out trajectories. At deployment time, this inferred reward can rank candidate responses or supply a signal for lightweight policy optimization with RL. We evaluate Meta-Rubrics on user simulation in Human-LM and curating data for a language model for an unseen task with a fixed fine-tuning budget. In both settings, Meta-Rubrics outperforms the highest non-oracle adaptation approaches such as in-context learning, evolutionary search, and rubric-based fine-tuning baselines.",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.49083",
+      "pdf_url": "https://arxiv.org/pdf/2612.49083",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant as it addresses deployment-time rubric discovery for task adaptation in LLM agents, directly related to evaluation and open-ended agent capabilities."
+    },
+    {
+      "arxiv_id": "2612.47670",
+      "title": "Enabling LLM-Guided Algorithm Development in a Production MIP Solver",
+      "authors": [
+        "Yuan Chiang",
+        "Qianlong Wang",
+        "Annan Li",
+        "Jianmin Wu",
+        "Dawei Yin",
+        "Dou Shen",
+        "Wenhui Fan"
+      ],
+      "abstract": "Automating the development of mixed-integer programming (MIP) solvers requires revising interacting search rules that are often intertwined with solver state management. We present a framework for large language models (LLMs) to iteratively improve these rules and implement it in HiGHS. We expose eight decisions across branching, node selection and cut management as replaceable C++ functions that execute without model inference at solve time. A four-stage curriculum progressively expands the search space by introducing new decisions, exposing additional solver state and revisiting interacting rules jointly. End-to-end solver performance determines which programs advance, while the LLM receives measurements of tree size and LP work per node as feedback. On the 240-instance MIPLIB 2017 benchmark, a single set of evolved rules outperforms unmodified HiGHS at all five solver seeds, reducing the shifted geometric mean of capped solve times by 4.88% and solving 4.6 more instances per seed on average. On the 104 instances outside the fitness set, the mean reduction is 6.30%. From our experience with HiGHS, we identify three key elements for adapting the framework to other systems: editable decision points, access to local and shared state, and system-level evaluation criteria.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.47670",
+      "pdf_url": "https://arxiv.org/pdf/2612.47670",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Highly relevant to the autoscaling/RL-and-agents reading interests because it studies LLM-guided iterative algorithm improvement in a real production optimizer, closely matching interests in using LMs to design and refine decision procedures."
+    },
+    {
+      "arxiv_id": "2612.47763",
+      "title": "From $\\mathcal{A}$ to $(\\mathcal{A} \\mid \\boldsymbol{s})$: State-Conditioned Optimization Algorithm Design with Large Language Models",
+      "authors": [
+        "Hao Guo",
+        "Wenjie Qiu",
+        "Yue-Jiao Gong",
+        "Jianfeng Wang",
+        "Qingfu Zhang"
+      ],
+      "abstract": "Large language models (LLMs) have reshaped automated algorithm design by evolving executable solvers for optimization. Yet most existing approaches search for an unconditional algorithm $\\mathcal{A}$ rather than a state-conditioned algorithmic policy that adapts to the evolving optimization state $\\boldsymbol{s}$. Such fixed, monolithic solvers may have limited adaptability to unfamiliar landscapes, dimensions, or tighter budgets. We introduce $\\text{Meta}^2$, a bilevel framework for co-learning a compact library of search operators and a state-conditioned algorithm design policy. This moves the LLM one level higher, from designing a single solver to evolving the algorithm design space within which the policy learns to select operators, allocate budgets, and tune parameters. Our design enables a single trained policy to tailor algorithms to individual problem instances and adapt them as the optimization state evolves, with a shared blackboard preserving search continuity across operator switches. $\\text{Meta}^2$ achieves the highest mean score among 19 methods on all test suites, including two zero-shot transfer benchmarks, while averaging $0.31$ s per task at test time. These results demonstrate the potential of state conditioning to overcome the generalization limits of static LLM-generated algorithms.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.47763",
+      "pdf_url": "https://arxiv.org/pdf/2612.47763",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Strongly relevant because it moves from fixed algorithm generation to state-conditioned algorithmic policies with LLMs, which is closely aligned with RL-style adaptive decision-making and algorithm design."
+    },
+    {
+      "arxiv_id": "2612.47814",
+      "title": "AoR: Always-on Real-world Environments from Everyday Occupational Workflows",
+      "authors": [
+        "Xukai Wang",
+        "Xueyi Li",
+        "Changtao Miao",
+        "Zitian Zhang",
+        "Ke Chen",
+        "Tianle Song",
+        "Yang Pang",
+        "Wenjie Li",
+        "Jiansheng Cai",
+        "Yang Sun",
+        "Yin Wu",
+        "Zeyun Li",
+        "Xiaoxue Zhai",
+        "Lihong Wang",
+        "Yinbo Gu",
+        "Zun Deng",
+        "Bo Zhang",
+        "Zhe Li",
+        "Ying Yan"
+      ],
+      "abstract": "Work agents learn by interacting with environments, yet few reflect real workplaces. Existing methods use static demonstrations by annotators, hand-built company simulations, model-generated environments, or public files matched to expert-written workflows. Built outside operating organizations, these environments can omit real roles, business systems, operational records, cross-role handovers and downstream review. Front-line practitioners are experts in their own context, and expertise is distributed across everyday work practices. We present AoR (Always-on Real-world Environments), an Environment First framework that turns observed work into executable agent environments. First, under practitioner control, AoR captures spoken coordination via a wearable badge (AoR-Badge) and software operations via a desktop probe (AoR-Probe) during shifts, converting both offline into de-identified personal workflows. Second, a Work Environment Graph (WEG) links workflows via observed cross-role handovers to model the organization and scope reconstruction. Third, within this scope, AoR rebuilds software assets into a resettable shared-state simulator (AoR-Sim) and uses a Tri-source Rubric Generator to derive reusable workflow criteria from system constraints, professional standards and accepted or returned deliverables. AoR binds a WEG task subgraph and de-identified real case records to AoR-Sim and these criteria, validating each instance through executability and scoring checks and lightweight human-in-the-loop verification. Reusing workflows, simulators and rubric templates shifts human effort from per-task authoring to environment construction so new cases yield environments at scale. We aim to progressively reconstruct real-world work environments across domains from everyday occupational workflows, enabling work agents to explore, learn continuously and support human practice.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-31T00:00:00-05:00",
+      "abs_url": "https://arxiv.org/abs/2612.47814",
+      "pdf_url": "https://arxiv.org/pdf/2612.47814",
+      "is_author_match": false,
+      "relevance_score": 8.0,
+      "relevance_reason": "Very relevant to interests in realistic agent environments and simulation-derived tasks because it introduces always-on real-world workplace environments rather than toy or synthetic benchmarks."
+    }
+  ]
+}
